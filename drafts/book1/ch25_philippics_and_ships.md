@@ -166,53 +166,63 @@ From the quay he watched the six ships stand out. He could not see the rail at t
 
 ---
 
-# SC-68b: War of Words
+# SC-68b: Red Wax
 
-POV: Cicero · Rome / pamphlet circulation
-Date / place: Autumn 44 · desk, Curia fringe, street return
-Canon refs: Chain 6 · C7 · B3
-Info ENTER: Neutrality impossible · EXIT: Oratory war on Antony declared
-Overhear risk: Public when delivered
+POV: Cicero · his house at Puteoli
+Date / place: Late October 44 · night, the study over the bay
+Canon refs: Cic. *Att.* 16.11 (Atticus’s red wax marks on the draft of the second speech against Antony; Sicca); *Phil.* 2.118–119 (the peroration); *Phil.* 1; Antony’s attack on Cicero’s empty chair, 19 September (*Fam.* 12.2); Fufius Calenus, Antony’s man in the House
+Info ENTER: Antony has named him in the Senate as the planner of the Ides; Campania full of veterans · EXIT: He keeps the passages Atticus marked as dangerous and sends the speech to be copied
+Overhear risk: Tiro only
 
 ---
 
-By autumn Cicero had stopped pretending the middle existed.
+Atticus had sent the draft back with little blobs of red wax stuck in the margin, like a physician’s leeches, at every place where he thought Cicero would get himself killed.
 
-On the desk lay two drafts. One called Antony an enemy of the state in periods that would carry to the back of the Forum; the other called him a man who had forgotten his manners. He chose the first. He worked at a single adjective until it could cut without looking eager, and failed, and left it eager.
+There were eleven of them. Cicero had counted them twice. He had the roll open across the table in the study at Puteoli with a lamp at each end, and the shutters closed against the bay, though there was nothing on the bay at this hour but a fishing boat or two and the lights of Misenum across the water; and he went down the roll from blob to blob, reading what he had written and what Atticus had thought of it.
 
-There was ink on his fingers. He had not felt like this since his consulship, with Catiline in the city, and it was better than a summer of being polite on the coast.
+At the passage about Fulvia, a blob. At the passage about Antony being sick in the Forum, the morning after a wedding, in front of the whole Roman people, into his own lap: a blob, and beside it in Atticus’s small, tidy hand, *true, and therefore unforgivable*. At the passage about Antony’s debts, and the house of Pompey, and the auction that had never been paid for, a blob. At the passage which said that the young Caesar, and not the consul, was the man the Republic had to thank for its legions, a blob and the single word *premature*.
 
-A friend came to warn him, with the dust of the street still on his sandals. “You heard what he said in the Senate,” the friend said carefully. “Antony stood up with archers at the temple doors and named you the man who planned the Ides. Your chair was empty. Nobody in that room was brave enough to look at it.” He thought. “Except Calenus. Fufius Calenus, on the bench beside him, nodding at every line.”
+“Sicca agrees with him,” Tiro said, from the corner, where he was mending a pen. “About the vomiting. He says it is the kind of thing a man forgives in a speech and remembers in a proscription.”
 
-“Calenus nods for a living,” Cicero said. “He will stand up and answer me for Antony the day I am there to be answered. He has a good voice and a better cellar, and he thinks they are the same thing. Antony spoke to my empty chair. I will answer from his. In every house in Rome that can read.”
+“Sicca would like me to say that Antony has a fine voice and a good seat on a horse.”
 
-The friend lifted the top draft off the desk and weighed it like a brick. “And what do you call this, when the copyists ask?”
+“He has a fine voice.”
 
-“Demosthenes had Philip of Macedon at the gates and talked Athens into fighting him. *Philippics*, he called them.” Cicero took the sheet back. “Let Antony be my Philip. The copyists may have the title for nothing.” He had meant it as a joke once, at a quieter desk, before March. He liked it too much now to keep it one.
+“He has the voice of a gladiator who has learned to read.” Cicero took the first blob of wax off the margin with his thumbnail and looked at it. It was soft from the lamp. He put it back, exactly where it had been.
 
-The friend did not laugh. “Athens lost, as I remember. And Demosthenes ended drinking poison in a temple with the Macedonians at the door.”
+He had not been in the Senate on the nineteenth of September. He had been told not to go; that Antony had men with bows on the steps of the temple, Ituraeans, archers from the Lebanon who did not understand Latin and would therefore not be moved by it; that Antony had spent a whole morning on his feet, with Calenus nodding on the bench beside him at every line like a man at a puppet show, telling the House that Cicero had planned the Ides, Cicero had set Brutus on, Cicero had wanted Caesar’s blood and was too much of a coward to shed it. And the House had sat and listened to it, and had looked at Cicero’s empty place, and not one man had stood up.
 
-“Athens listened late,” Cicero said. “I intend to be early.”
+He had begun the answer that night. It was not a speech. It could not be given; he would have been killed on the steps before the first period. It was a speech in the form of a speech, as if he had stood up in the Senate the next morning and turned to Antony on his bench and said it to his face, and it would go out in copies, house by house, and be read aloud at dinners by men who would then burn their copies, and it would be the best thing he had ever written. He had already called the first of them, in a letter, half in fun, his *Philippic*, after the speeches Demosthenes made against Philip of Macedon while there was still time, and the name had gone round the dining rooms and stuck. This would be the second. He had known that since the second page. He was sixty-two years old and he had written a great many things, and he knew.
 
-“Veterans in the streets,” the friend said. “They drink Antony’s name with their pay. Your periods will not outrun a javelin if you make yourself the loudest man in Rome.”
+“Read me the end,” he said.
 
-“The Republic still has a voice,” Cicero said.
+Tiro put the pen down and came to the table and found the place, and read it, in his flat clerk’s voice that made everything sound like an inventory, which was why Cicero liked to hear his own things in it; if they lived through Tiro they would live.
 
-“The Republic has your voice. That is not the same as legions.”
+*I defended the Republic as a young man; I will not abandon it as an old one. I despised the swords of Catiline; I will not fear yours. I would even offer my body gladly, if the liberty of the state could be won by my death.*
 
-“Then it will have to be loud,” Cicero said. He waved the rest of the caution away with a gesture practised on juries.
+Tiro stopped. The lamp at the far end of the table was smoking and he reached out and trimmed it with his fingers.
 
-The boy could be pointed at Antony. He need not be loved for that. He drafted a period about Antony’s appetite and another about the state’s dignity. Then he found the sentence that would join them, and it was a good one.
+“It is good,” he said.
 
-A courier waited with copies for men who would pretend they had not asked for copies. Cicero sealed the packets himself and sent them out.
+“It is the best period I have written since the consulship.”
 
-One packet came back before dusk.
+“Yes, master.”
 
-The seal was broken. The wax had been thumb-smeared and pressed again badly: an insult, not a forgery. Across the top margin someone had scored a short line with a knife-point, deep enough to scar the wood beneath: no sentence, only the mark. A smear of something that might have been wine or might have been worse.
+“I mean it.” Cicero heard his own voice and was surprised by it; it had come out sharp, almost angry, as if Tiro had contradicted him. “You think I say it because it scans. It does scan. I worked on it for two days so that it would. But I mean it. Both things.” He sat down. He had not meant to sit. “There is nobody left in my house, Tiro, who would mind very much. My brother has his own troubles, and my son is in Athens being a disappointment to philosophy. And the one who would have minded…”
 
-The friend, still in the atrium, went pale and said nothing.
+He did not finish. Tiro did not ask him to. It was twenty months since Tullia, and there were still days when Cicero walked into a room in this house to tell her something.
 
-Cicero held the scarred tablet in both hands until they were steady. He thought of what Atticus would say, and of the Capitol on the afternoon of the Ides, which was a better day each time he described it. Then he ordered fresh copies. “Circulate it wider,” he said. “If they can mark one, let them learn there are many.”
+On the shelf behind him, where he could see it if he turned his head, was the copy of the first speech that had come back to him at the beginning of the month. A packet he had sent to a man in Capua, returned without a word, the seal broken and pressed down again badly with a thumb, and across the top margin a single deep line scored into the wood with the point of a knife. He had kept it. He had not been able to think what else to do with it.
+
+He took the blobs of red wax off the margin of the roll, one by one, with his thumbnail. He took them all off. He took out the passage about the vomiting, because Sicca was right and it was beneath him, and the line about Fulvia’s first husband, because it was not true. The rest he left. He left the house of Pompey and the debts and the young Caesar, and the swords of Catiline, and the body offered gladly. He laid the eleven little red blobs in a row along the edge of the table, as a child lays out pebbles.
+
+“Tell Atticus I have taken his advice,” he said. “In two places. He will know which.”
+
+“And the copyists?”
+
+“In the morning. As many as he can find.” He looked at the knife mark on the shelf. “If they can score one, let them learn there are a great many.”
+
+Tiro rolled up the roll and tied it, and took it away, and Cicero sat on in the study with the shutters closed and the eleven red blobs in a row, until the lamps had both gone out.
 
 ---
 
@@ -220,7 +230,8 @@ Cicero held the scarred tablet in both hands until they were steady. He thought 
 - **SC-68c (late July 44, T9):** Antony’s steward sends Nysa to count at the games for Caesar’s Victory. Matius’s edict boards (*Att.* 15.2); the gilded chair and crown turned back by a tribune in the aisle (App. *BC* 3.28; Antony absent, his men act); the boy only a still shape; a star at the eleventh hour in the north for seven evenings (Pliny *NH* 2.93–94). Its meaning stays open, in mouths only (a veteran’s “He watches”; a soul; kings die; weather; Nysa half hears “hair of the star”; see `writing/reference/octavian_games_comet.md`). Nysa gives the steward a small number (Antony laughs: underestimation fed by his own kitchen) and gives Fulvia’s silver-counting woman the true one.
 - **SC-68d (late Aug 44, Velia, T13):** the borrowed house of Acilius; the painting of Hector’s farewell; Porcia weeps for the first time Brutus has seen; Acilius quotes Andromache (*Iliad* 6); Porcia demands Hector’s loom line; Brutus: “I can’t give her Hector’s answer… She hasn’t the body to carry a sword… She has everything else” (Plut. *Brut.* 23). Next morning she goes north to Rome; he goes down to Cassius.
 - **SC-69 (late Aug 44, Velia):** Brutus sails for Athens; Cassius sees him off and stays (follows later). Brutus refuses early Asia receipts on deck (pay against purity); the mate and coil-boys laugh at “collecting”. Asia = the coast cities across the Aegean that paid Pompey, then Caesar; the factor is a Greek agent for three of them.
-- **SC-68b (autumn 44):** told after SC-69 (the Philippics postdate the sailing). Philippics paid in a friend’s question: Demosthenes against Philip, Antony as Cicero’s Philip. Antony attacks Cicero’s empty chair in the Senate (archers, the Ides blame), which is why copies, not a speech. A marked copy comes back as a risk to his body; the friend’s Demosthenes-poison jab.
+- **Full revision 2026-12-27 (independent review M2, B7, B14):** SC-68b rebuilt as one night at Puteoli in late October 44: Atticus’s red wax marks on the draft of the second speech (*Att.* 16.11); Antony’s 19 September attack on his empty chair with Ituraean archers and Calenus nodding (plants Ch 34); Tiro reads the peroration (*Phil.* 2.118–119) and Cicero says he means it, and does; Tullia unfinished; the knife-scored copy kept; he removes two passages and keeps the dangerous ones. The friend’s Demosthenes exchange cut (the title *Philippics* is not given here).
+- **SC-68b (autumn 44, superseded note):** told after SC-69 (the Philippics postdate the sailing). Philippics paid in a friend’s question: Demosthenes against Philip, Antony as Cicero’s Philip. Antony attacks Cicero’s empty chair in the Senate (archers, the Ides blame), which is why copies, not a speech. A marked copy comes back as a risk to his body; the friend’s Demosthenes-poison jab.
 - **Plants → pays:** Fulvia as the sharp reader of the house; Asia tax (Ch 36); Demosthenes (Ch 11, 35); comet ambiguity (T9).
 - **Must not:** the comet stays ambiguous; Cicero does not borrow Lanuvium. Not re-glossed: corn commissions (Ch 24), Macedonia and Syria (Ch 20), *young Caesar* (Ch 22).
 - **Decisions:** 2026-11-11 (voice pass): SC-69 rewritten in full from Cassius’s counting (ships; who was given which province); Trebonius’s letter kept; Brutus refuses the factor’s advance and Cassius asks the factor where he lodges at Smyrna. SC-68b heavy edit, ends on ordering more copies. 2026-10-23 (Reuben): SC-68c added for T9.
