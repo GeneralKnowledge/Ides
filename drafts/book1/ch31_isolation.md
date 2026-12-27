@@ -1,6 +1,66 @@
 # Chapter 31: Isolation
 
-**Scenes:** SC-82, SC-82b, SC-82a, SC-87a · late Apr → summer 43 · A10 end · T13 · T10
+**Scenes:** SC-81c, SC-82, SC-82b, SC-82a, SC-87a · late Apr → summer 43 · A10 end · T13 · T10
+
+---
+
+# SC-81c: The Book
+
+POV: Fulvia · Antony’s house in the Carinae
+Date / place: Night of the vote that made Antony a public enemy, late April 43
+Canon refs: App. *BC* 3.63, 4.29 (Rufus’s house); Nepos *Att.* 9 (Atticus stands by Fulvia when Antony is declared an enemy, lends without interest); Nic. Dam. 21 (Licinius lays the diadem at Caesar’s feet; Cassius and Casca near it)
+Info ENTER: Mutina lost; Antony over the Alps · EXIT: Fulvia begins a book of the men who called in her paper; Atticus comes himself and lends without interest; Casca and Rufus go into the book
+Overhear risk: Her own woman only
+
+---
+
+The vote was taken in the morning and by the afternoon there were men in the street outside her door who had never in their lives stood in a street.
+
+Fulvia watched them from the upper window with the shutter open a hand’s width. A steward in a good cloak. Another. A freedman she knew by sight from the Janus, with a boy behind him carrying a satchel. They did not knock, at first. They stood on the far side of the street with their backs to the wall of the house opposite and talked to each other quietly, as men talk at a funeral while they wait to be let in, and from time to time one of them looked up at her shutter, and she did not move.
+
+*Hostis.* An enemy of the Roman people. Any man in Italy might kill her husband now and be paid for it, and any man in Rome who held a note with her seal on it might go to a praetor in the morning and have her goods sold under the spear to cover it, and her husband’s goods, and this house, which was Pompey’s house, which they had never finished paying for. The men in the street knew that. They had known it before the vote. They had been waiting all spring to know it.
+
+She closed the shutter and went down.
+
+“Bring me a tablet,” she said to her woman. “A new one. A big one. And the lamp from the study, and the accounts.”
+
+She sat at the table in the small room off the atrium where she had sat on the night of the Lupercalia with her husband smelling of goat, and opened the accounts, and the new tablet beside them, and began.
+
+They came to the door one by one through the evening, and her steward went down to each of them, and came back up, and told her the name, and what was asked. She wrote the name. Then she wrote the sum. Then, beside it, she wrote the hour of the day; because the man who came at the ninth hour on the day of the vote was a different man from the one who came on the morrow, and both were different from the one who did not come at all, and she wished to be able to tell them apart in a year.
+
+A senator’s steward, for forty thousand, at the ninth hour. She had dined at that senator’s house in December. He had kissed her hand.
+
+A banker from the Janus, for a hundred and twenty thousand, at the tenth. Her steward said that the man had been courteous, and had asked whether the lady was well.
+
+Hordeonius, for sixty thousand and a fee for haste. Her steward said he had not yet sent, but that he would; he was not a man who sent on the first day. She wrote the name with a space after it for the hour, and left the space.
+
+She wrote twenty-two names before the lamp needed oil. Some she had expected. Some she had not, and those she underlined.
+
+At the second hour of the night her steward came up again, and he had a different face.
+
+“Titus Pomponius Atticus,” he said. “Himself, domina. Not his man. On foot.”
+
+She had not underlined Atticus because she had not written him. She did not know what she would have written. Atticus lent to everyone and sided with no one; he had lent to Brutus and to Cicero and to her husband, and he had sent Brutus money in the spring when Brutus had none, and been thanked for it in letters that were read aloud at dinners. She had not thought he would come to this door on this night. She had not thought anyone would come to it who was not asking for something.
+
+He came up himself. He was a small, plain, neat man of sixty or more, in a plain toga, with the face of a man who has spent his whole life listening to other people’s troubles and not repeating them, and he stood in the doorway of her little room and looked at the tablet on the table, at the column of names, and then at her.
+
+“I won’t keep you,” he said. “You will have a great deal to do. I came to say that I have heard you are buying the farm at Teanum, the one you were bargaining for before all this. The seller will want his money on the day. You will not have it on the day.” He said it as a man says that it is raining. “I will. It can be repaid when it can be repaid. There will be no interest, and I don’t want security. My freedman will bring it to your steward in the morning.”
+
+Fulvia looked at him for a long time.
+
+“Why?”
+
+“Because you asked me nothing,” Atticus said, “and you were going to have to. Good night.”
+
+He went down the stairs himself, and her steward let him out, and she heard his feet go off along the street, past the men who were still standing there against the wall, who would see him go and would know who it was, and would tell the whole Janus by morning that Atticus had been to the enemy’s wife on foot. She sat with the stylus in her hand. She did not write his name in the book. She did not know which column he belonged in, and she was not going to make a column for one man.
+
+Toward midnight, when the street was empty, she went back through the earlier leaves of the accounts, the ones from last spring, looking for something else, and found it where she had written it herself in the summer, on a scrap tied into the back: a name a bath-woman had sold her for a gold piece. *The man who put the white band into his hand at the Lupercal: a client of Publius Casca.* She had never told her husband. He had not asked again who it was, after that night; she had watched him decide not to want to know.
+
+She copied it into the new book. *Casca.* Not a sum. Not an hour. Only the name.
+
+Then, under it, because she was there and it was late and she was angry in a way that had nowhere to go but her hand, she wrote one more: *Rufus*, who had the house on the slope above hers with the terrace and the view down to the Forum, and who had twice refused to sell it to her, and who had sent nobody to her door tonight, because he did not need to. He was a neighbour. He would only have to look.
+
+She closed the book and sat with her hand flat on the cover, as her husband did on a table when he had been told something he did not want to think about. Somewhere beyond the Alps he was walking with his soldiers through the snow, eating bark, they said, drinking out of puddles, and growing a beard for mourning. She did not weep. She had buried two husbands before this one, and she had found that if she waited long enough she could always think of something to do with her hands.
 
 ---
 
@@ -257,6 +317,7 @@ He went home to Smyrna on the next ship with Cassius’s receipt for nothing, an
 ---
 
 ## Continuity
+- **Full revision 2026-12-27 (independent review M4, B8, B11, idea 5, idea 14):** new SC-81c, Fulvia’s viewpoint: the night of the enemy vote; the creditors in the street; she begins the book of men who called in her paper, with the hour of each (seen by Nysa in Ch 34–35); Hordeonius’s space left for the hour (he sends in Ch 30); Atticus comes himself on foot and lends without interest for the farm (Nepos *Att.* 9), and she will not make a column for one man (pays Ch 34); the diadem: a bath-woman sold her the name, a client of Casca’s (after Nic. Dam. 21), copied into the book; Rufus, the neighbour who would not sell (pays Ch 35).
 - **SC-82 (late Apr → Aug 43, part one):** Decimus waits at a milestone; Plancus has not come. **Cularo (S3):** June, Decimus brings his recruit legions and a few veteran cohorts over the passes to Plancus at Cularo on the Isara; Plancus’s scent; side-by-side camps (Plancus on the higher ground); joint letters to Rome (“one mind”; hold the Isara; the boy must be sent north; he doesn’t come); Plancus’s brother Plotius in Rome, same scent (pays Ch 35 SC-86b). Eporedia, late May: Labeo (see T12). End of May: Lepidus’s soldiers take Antony in across the river by Forum Julii; Laterensis falls on his sword; Lepidus blames his soldiers. a Lepidus rider returns the tablet unopened (Ch 20). Ends with Antony and Lepidus a day south across the river, not attacking.
 - **SC-82b (Porcia, late May 43; added 2026-11-04, Gate 3 reader 2):** Rome, Brutus’s house. Fever since the spring; the room kept close and the brazier in on Servilia’s doctor’s orders; fruit comes cut, pins taken (the household watches her, Val. Max. 4.6.5 / Plut. *Brut.* 53). Servilia gives the news (Mutina, both consuls dead, Antony over the Alps to Lepidus, Gaius held) and says she tells Brutus “what is true… it remembers Utica”. Porcia dictates three lines to Leda (invented maid), sealed unread for Servilia’s freedman. She sends Leda to bed; shutter closed, brazier built up; the scene ends with her watching the coals. Nothing is done on the page: illness, fumes and coals all stay open for Ch 36. SC-82a: Brutus reads her three lines that evening (they say nothing about the fever) and keeps them out of the box.
 - **SC-82a (Brutus, June 43; added 2026-10-24):** second morning of the standing mutiny Gaius Antonius has worked up; Servilia’s old freedman brings the news of Porcia; Brutus stops him before *how*; reads Cicero’s consolation (*Ad Brut.* 1.9: philosophers are watched) and looks up to find the legion watching; walks out without lictors or speech; the trumpet; the Picene centurion lifts his shield first; they moved for her, not the Republic. Gaius to the anchored ship that evening. Servilia’s letter left sealed in the cedar box (pays Ch 36 SC-88b).

@@ -1,6 +1,6 @@
 # Chapter 21: Letters and Lanuvium
 
-**Scenes:** SC-60, SC-60a, SC-60b, SC-60c, SC-61 · Apr–May 44 · *Att.* 14–15 energy
+**Scenes:** SC-60a, SC-60b, SC-60c, SC-61 · Apr–May 44 · *Att.* 14–15 energy
 
 ---
 

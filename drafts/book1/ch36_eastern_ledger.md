@@ -1,6 +1,6 @@
 # Chapter 36: Eastern Ledger
 
-**Scenes:** SC-87, SC-88, SC-88b, SC-88c · winter 43 → 42 · Chain 8 · F5 (Amyntas) · B7
+**Scenes:** SC-87, SC-87b, SC-88, SC-88b, SC-88c · winter 43 → 42 · Chain 8 · F5 (Amyntas) · B7
 
 ---
 
@@ -55,6 +55,58 @@ Decimus had always shown his hands. They were open when he talked. Cassius found
 “This sack is short,” the weigher said.
 
 “Weigh it again,” said Cassius, and did not look up.
+
+---
+
+# SC-87b: A Third
+
+POV: F5 Amyntas · Smyrna
+Date / place: Early spring 42 · the harbour; the council chamber; the treasury strongroom
+Canon refs: Plut. *Brut.* 28, 30 (Brutus and Cassius meet at Smyrna for the first time since Piraeus; Brutus asks for money; Cassius gives a third over his friends’ objection); App. *BC* 4.63
+Info ENTER: Amyntas home from Laodicea; the city has paid twice · EXIT: The two generals meet as friends; they stand at the chair; Amyntas counts out the third
+Overhear risk: The council; the generals’ staffs
+
+---
+
+The city of Smyrna had now been visited by three Roman armies in fourteen months, and Amyntas had a column in the books for each of them.
+
+The fourth was to be the meeting. Cassius was coming up the coast from the south with his legions and the fleet, and Brutus was coming across from Macedonia with his, and they had written to each other, and to the council, that they would meet at Smyrna, because it was halfway, and had good walls, and was a friendly town. The council had read that phrase aloud at its sitting, and nobody had laughed, and the old man who chaired it had put his face in his hands for a moment and then gone on to the business of the fodder.
+
+Brutus came first, by sea. Amyntas was on the quay with the council in their best cloaks when the ships came round the point, and he watched the tall man come down the plank, thin, grey at the temples, in a plain cloak, looking about him at the harbour as if it were a page he had been told about and wished to check. He was courteous to the council. He asked their names and remembered them. He asked, in very good Greek, where Gaius Trebonius had lived.
+
+Cassius came two days later, by the Ephesus road, which Amyntas would have chosen for him differently. The whole city went up on the walls to see it. He came at the head of his horse, a lean, hard man with a weather-beaten face who rode as if he had been born in the saddle, and a long way behind him on the road the dust of his legions hung in the air like smoke.
+
+Brutus had gone out to meet him at the gate. Amyntas was there, because the treasurer was always there; somebody had to see who came in and what they would want. He saw Cassius see Brutus, from some way off, and not know him, and narrow his eyes; and then know him, from the walk perhaps, and get down off his horse in the road, though they were still forty paces apart, and walk.
+
+They did not say anything. Cassius put his arms round the tall man and held on to him, there in the gateway, with his face against Brutus’s shoulder, and Brutus held him, and the officers on both sides stood about in their cloaks and looked at the walls. It went on for some time. Amyntas found that he too was looking at the walls.
+
+That night the council gave them dinner, because the council had to, and Amyntas sat at the bottom of the room and watched them, because he had to. They lay on the same couch. Cassius ate very little and drank nothing and chose things off the dishes and put them in front of Brutus without asking him, the way a man does with a brother who forgets to eat, and Brutus ate what was put in front of him without noticing that he was doing it. They talked about Athens, and about the schools there, and about a boy called Horace who wrote bad verses and good jokes. They talked about somebody’s son who had put on the man’s toga on the morning of the Ides and was now a cadet with his father’s cavalry, and who was, Cassius said, already shorter-sighted than his father and twice as rude. They did not talk about money at all, which Amyntas had never in his life seen two Roman generals manage at a dinner.
+
+Late, when the lamps were low, Brutus asked to see the chair.
+
+The council looked at each other. Then the old man who chaired it took a lamp, and led them out across the dark agora, the two generals and two officers and Amyntas, because Amyntas had the keys, and up the steps of the tribunal to the colonnade behind it where the chair had been put away. It was under a cloth. The old man took the cloth off. It was only a chair, ivory on a frame of black wood, with a cushion that had been changed.
+
+Brutus stood and looked at it. He did not say anything. After a while Cassius said, quite quietly, “He wrote to me from here. The summer after. He said the figs were as good as promised and the walls were better.” He looked at the walls, which were very good. “He said, *Bring Brutus. Do not let him bring a book.*”
+
+Brutus laughed. It came out of him suddenly, like a cough, and he put his hand over his mouth, and then he took it away and laughed again, properly, in the dark colonnade, standing by the chair; and Cassius laughed too, and Amyntas saw that both of them were weeping, and went and stood by the lamp so that the light would be on him and not on them.
+
+The money was the next morning.
+
+Brutus asked for it in the council chamber in front of everyone, because he did not know how to ask for anything privately. His legions had not been paid since Macedonia. He had stripped the cities of Greece as far as he could bear to and a little further, and it was not enough, and Cassius had the treasure of Syria and Asia and Rhodes, as everyone knew. He named a sum. It was a large sum and he said it badly, as if it were a sentence in a language he had learned late.
+
+Cassius’s officers objected. Amyntas heard them do it, standing behind their general’s chair; one of them, a Picene with a decent face, said aloud that this was money got by hard dealing and harder words, and that Brutus wanted it to spend on his own popularity with his own soldiers, being generous with what other men had been hated for collecting.
+
+Cassius let him finish.
+
+“A third,” he said. He did not turn round. “Treasurer, you will count it.”
+
+So Amyntas counted it, that afternoon, in the city’s strongroom, which held for the time being Cassius’s treasure as well as what was left of the city’s own. He counted it into chests the way he counted everything, slowly, in stacks of ten, writing each chest on a tablet as it was sealed: so many talents of Syrian silver, so many in Rhodian plate, so many in new coin with Liberty’s head on it. Brutus’s paymaster sat across the table and watched him, and Cassius’s paymaster sat beside him and watched him too, and neither of them said a word for four hours.
+
+When it was done there were nine chests by the door. Amyntas wrote the total at the foot of his tablet and showed it to both paymasters, and both of them nodded. Then, because he had been taught that a ledger which did not say why a thing had happened was only half a ledger, he wrote a line under the total, in the heading column where he wrote what a payment was for.
+
+He sat a while with the stylus over it.
+
+In the end he wrote, *From one general to another*, which was true, and was not the reason, and was all the city of Smyrna needed to know.
 
 ---
 
@@ -219,6 +271,7 @@ Cassius did not answer it. He went back to his own quarters and sat for a long t
 ---
 
 ## Continuity
+- **Full revision 2026-12-27 (independent review M7, B6):** new SC-87b, Amyntas at Smyrna, early 42: Cassius gets down off his horse forty paces off and walks; the embrace in the gateway; Cassius choosing Brutus’s food at the council’s dinner; Cassius’s son with his cavalry (pays Ch 8, 16); the two of them at Trebonius’s chair, Trebonius’s letter (“Bring Brutus. Do not let him bring a book”, Ch 25) and the laughing; the third of the treasure given over Cassius’s officers’ objection and counted by Amyntas (Plut. *Brut.* 28, 30). The Sardis quarrel now has history.
 - **SC-87 (Cassius):** liberty as a tax. An elder refuses to hand over all at once; the sack weighs short; Cassius imposes half now and sureties. His hungry legions: Syria’s garrison came over, and Dolabella’s men after Laodicea (Dolabella dead by his own soldier’s sword). West tablets, incomplete: Mutina, lists, fasces; the court in the boy’s consulship that condemned the men of March to empty benches; the three looking east (why the silver now); Trebonius killed at Smyrna before dawn (Dolabella), above Decimus in Cassius’s ledger.
 - **SC-88 (Brutus):** *EID MAR*: two daggers and the freedman’s cap, glossed by the mint-master; Brutus corrects it to Rome. His own head on the obverse against his winter jab at Caesar’s living-face coins.
 - **SC-88b (Brutus, early 42, T8):** Cicero’s letters in a cedar box. April 43: kill Gaius “out of arithmetic”; Brutus refuses, the Senate has not condemned him. Summer 43: Gaius works on the legions with wine and lictors; a three-day standing mutiny, ended without a death; Gaius moved to an anchored ship under guard, lictors ashore. August: “Do you think he would spare you?” News of Cicero’s death (details not asked) and Decimus’s. Brutus dictates the order to Hortensius: quick, without insult, burial fitting his rank (Plut. *Brut.* 26, 28). No warmth comes; the seal of Lucius Brutus who watched his sons die “seemed like a letter”. **T13:** at the bottom of the box, the two June letters (Cicero’s consolation, *Ad Brut.* 1.9; Servilia’s, still sealed), callback to Ch 31 SC-82a (trimmed 2026-10-24). Manner of death left open in three versions (illness; a shut room and brazier; coals by her own hand) (Plut. *Brut.* 53); Brutus asks no one. His hand flat on the letters; the clasp.
