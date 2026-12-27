@@ -227,7 +227,8 @@ Nysa didn’t put it in the fire. She returned it deeper against her skin.
 
 ---
 
-## Full revision 2026-12-27 (independent review C2, B3, M5, M8)
+## Continuity: full revision 2026-12-27 (independent review C2, B3, M5, M8)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** SC-35c title “A Friend at the Door” (no “schedule”).
 - Caesar’s viewpoint (SC-35b) removed. Its facts move into SC-35a from Calpurnia’s side: his thumb in his palm at grey light, Nysa brings water, the dream of the clouds and the hand (Suet. *Jul.* 81) told to her and read by her, “You have never gone against me” now unanswered, Decimus’s arrival felt in Caesar’s shoulders. SC-35c: Decimus’s hand-washing cut. SC-35d: Nysa recognises Decimus’s red boots as the visitor’s in Ch 12 and understands that the “friends” were his men talking of him; she understands in time and still does not speak, because she would have to say where she heard it and that she kept it a week.
 
 ## Voice pass 2026-11-11

@@ -202,7 +202,8 @@ The freedman held the first sale tablet ready. Octavian took off the ring, warme
 - **Must not:** Octavian ≠ Augustus; no narrator preview of the cost. Not re-glossed: Brundisium, the posted acts, the city praetor (Ch 21); adoption law (Ch 18); fasces (Ch 7); Cisalpine (Ch 20).
 - **Decisions:** 2026-10-23 (Reuben): SC-63b added for T9.
 
-## Full revision 2026-12-27 (independent review M1, B2 of `03` Antony)
+## Continuity: full revision 2026-12-27 (independent review M1, B2 of `03` Antony)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Agrippa made plain: “Late to drill”, “He collects Pompey” and “That went well” quips cut.
 - SC-63 opens late in March with Calpurnia’s chests (Ch 17) and the decision to use Caesar’s papers: Fulvia and Faberius lay the memoranda out in rows; the Deiotarus note, three lines unfinished, and the king’s ten million (Cic. *Phil.* 2.93–95); Antony drinks and does not say no; the acts go up in bronze on the Capitol (carried here from the cut Ch 21 SC-60).
 
 ## Voice pass 2026-11-11

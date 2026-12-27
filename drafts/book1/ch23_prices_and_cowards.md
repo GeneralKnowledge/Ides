@@ -183,7 +183,7 @@ He entered the sum. He entered it in the column for debts settled, on the line b
 - **Must not:** not re-glossed: the bronze acts and amnesty (Ch 17, 21); the Domus Publica (Ch 12); NOTE-1 (Ch 12); Lepidus master of horse (Ch 17); Fulvia (Ch 7).
 - **Decisions:** 2026-11-07 (storyboard fix 10): SC-64 “Laws for Sale” cut; Ch 21’s courier carries the forged acts, SC-65 the chests to Antony. 2026-10-23 (Reuben, T9/T11): Nysa moves to Antony’s kitchen.
 
-## Full revision 2026-12-27 (independent review M3, idea 3)
+## Continuity: full revision 2026-12-27 (independent review M3, idea 3)
 - New SC-66b: the Visellius turn. Paullus (Ch 10’s “friend of liberty”) pays Visellius’s debtor’s principal to Hordeonius before the debtor, Titus Paconius (invented; one of the unnamed conspirators of Basilus’s table), sails with Brutus’s people; the money comes in Visellius’s own bags under his unbroken seal. Hordeonius is nearly sure (the man could not afford a lender in his yard in the Ides week; the undated Antonian tablet was left to be found) and can prove nothing. He takes the money, which is owed to him, keeps the four broken seals, and leaves the cipher space blank. Pays Ch 33 (*acquired: unclean*) and Ch 38 (Paconius dead at Philippi; the copies burned). OPEN-0 is now ‘known, not provable’.
 - SC-65: the Ides-night chests now go with Phileros to Antony’s own hand (Ch 17).
 

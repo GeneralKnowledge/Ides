@@ -144,7 +144,8 @@ He thought, for no reason, of Spain. He had got there late and sick, after the b
 
 # Chapter 20: End matter
 
-## Full revision 2026-12-27 (independent review M1)
+## Continuity: full revision 2026-12-27 (independent review M1)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** “Caesar’s paper” → “Caesar’s acts” (O9).
 - SC-53 (Cleopatra across the Tiber) cut. Her departure is left to the courier in Ch 27; Caesar’s papers in Antony’s house are now shown from Calpurnia’s side (Ch 17) and Antony’s (Ch 22).
 
 ## Act 3 exit state

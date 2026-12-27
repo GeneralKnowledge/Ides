@@ -286,4 +286,5 @@ Cassius did not answer it. He went back to his own quarters and sat for a long t
 - **Decisions:** SC-87 rewritten in full from Cassius’s counting (fourteen elders, nine interpreters; the two men without rings; Carrhae unspoken; he counts who is left). SC-88 heavy edit (nothing added to Brutus’s money).
 
 ## Continuity audit 2026-11-11
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Cassius “heard his own voice” cut; 36.3 Cato/Utica link cut (M8).
 - **Decisions:** SC-87 place line names Tarsus, Cilicia, to match the prose. SC-88c dated summer 42 (after Rhodes and Xanthus, before the march to Abydos).

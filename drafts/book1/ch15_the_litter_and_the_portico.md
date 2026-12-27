@@ -203,6 +203,7 @@ At the door Antony looked back once. Trebonius stood alone in the corner of the 
 ---
 
 ## Continuity notes (SC-42)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Phileros afraid and rambling, not witty (liver jokes cut).
 - **Knows / learns:** Trebonius holds Antony with talk (debts, fingers, Hirtius banter, the law against blades in the Senate); Antony suspects little until the shouts and misses the blows. A tribune named Marcus. The legate’s attendant is waved off.
 - **Plants → pays:** “market day” (Ch 7, 9).
 - **Exit state:** the note unread on the route; Antony held outside; Calpurnia powerless.

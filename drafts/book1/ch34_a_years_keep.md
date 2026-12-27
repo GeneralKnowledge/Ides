@@ -233,5 +233,6 @@ Calenus did remember, now. He went out and shut the door on the draught, and wal
 - **Must not (T11):** Calenus is not a hero (he is Antony’s friend throughout); Varro’s later fate not narrated.
 
 ## Continuity audit 2026-11-11
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** “with paper” → “her own notes of hand” (O9).
 - **Decisions:** SC-85b and SC-85c dated late Nov 43 (the lists go up late November; SC-85d has Antony arrive before Cicero’s death on 7 Dec).
 - **Dramatic revision 2026-11-25 (P2):** Varro's line now his own (books, a cup) instead of a banker's (“cheaper to take the owner off the books”); Hordeonius's four maxims on Atticus's kindness cut to two sentences.

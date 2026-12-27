@@ -229,7 +229,8 @@ He gave him back. He went up to the temple portico and found Brutus already ther
 
 ---
 
-## Full revision 2026-12-27 (independent review M1, M2, O2, B2)
+## Continuity: full revision 2026-12-27 (independent review M1, M2, O2, B2)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** “heard himself speak” and Antony’s “heard his own voice” cut; Cassius’s Tiber-island exposition cut (the fact stays in SC-46).
 - SC-45: the narrator’s line about the city loving the man more than the word cut; Cassius’s Lepidus gloss cut; Brutus’s hand-washing replaced by the bound hand in his toga. SC-46: “Negotiation preserves my throat” and “Grief would come when he had time to drink it properly” replaced. New SC-46b: Calpurnia sends Caesar’s papers and money to Antony’s house on the night of the Ides (Plut. *Ant.* 15); her last scene. SC-47 (Cicero’s brokerage) replaced by Cassius at Antony’s dinner on 17 March: the amnesty and the acts told as terms brought up the hill, Cicero’s Greek word reported; the children as hostages; “Have you still got a dagger under your arm?” (Dio 44.34); Fulvia does not laugh.
 
 ## Voice pass 2026-11-11

@@ -227,7 +227,7 @@ Nysa stopped under a balcony and vomited nothing. Then she wiped her mouth, as t
 
 ---
 
-## Full revision 2026-12-27 (independent review M5, C2)
+## Continuity: full revision 2026-12-27 (independent review M5, C2)
 - SC-43a opens in the Forum and the portico: Cassius’s son’s toga at first light (pays Ch 8 SC-20); the praetors hearing cases; Casca’s scare (“Brutus has told me everything”) and Popillius Laenas’s “make haste” and his long talk with Caesar at the litter, with Cassius’s hand on his knife and Brutus reading Popillius’s face (Plut. *Brut.* 14–16); Porcia’s faint arrives as a boy at Brutus’s ear, seen from outside (Ch 21 tells the hundred breaths); Spurinna’s “come, not gone” at the steps. New SC-43c: Decimus at the door; he goes in, strikes once (Nic. Dam. 24), walks back and keeps the door, counting the senators who run.
 
 ## Voice pass 2026-11-11

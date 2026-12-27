@@ -266,7 +266,8 @@ Later he walked the wall and smelled snow coming. At the north gate he tried a h
 - **Must not:** no Cleopatra scene; no omniscient betrayal by Plancus.
 - **Decisions:** 2026-10-23 (Reuben, T9): SC-70a–c added; the chapter is no longer single-POV.
 
-## Full revision 2026-12-27 (independent review C1, B5, B13, O5)
+## Continuity: full revision 2026-12-27 (independent review C1, B5, B13, O5)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** 27.4 Hirtius/Pansa exposition reduced to the names.
 - SC-70b: Gaius comes with Laberius and Vibius and enrols first; Laberius, who came only to look, follows him (the choice costs him: he goes to the war for the man on his left, and Ch 30 pays it). The scar-lipped veteran gives his name at the table, Marcus Fadius of the Tenth (Ch 38). Gaius plans a Reate mule.
 
 ## Voice pass 2026-11-11

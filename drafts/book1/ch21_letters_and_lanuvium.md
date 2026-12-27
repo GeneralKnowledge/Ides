@@ -199,7 +199,8 @@ She went in. Brutus walked to the end of the gravel and back, and then again, an
 - **SC-60c (Cicero, 1 May 44, Puteoli):** *O my wonderful Dolabella* (*Att.* 14.15); Tiro: the dowry (third instalment overdue); Tullia married at twenty-eight, divorced while carrying his child, died at Tusculum Feb 45; copy of the paragraph sent to Dolabella.
 - **Plants → pays:** Trebonius at Smyrna and Dolabella (Ch 29); Dolabella’s death (Ch 31 SC-87a); the name war (Ch 22).
 
-## Full revision 2026-12-27 (independent review M1, M2)
+## Continuity: full revision 2026-12-27 (independent review M1, M2)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Tiro’s dowry line at the door cut (Tiro deflating Cicero kept at 6.2 and 30.4); the dowry becomes Cicero’s own thought; Tullia fourteen months dead in April 44; header no longer lists SC-60.
 - SC-60 (Cicero at Fundi with the couriers) cut. Its news is carried elsewhere: the acts in bronze from Caesar’s papers (Ch 22 SC-63, Antony and Fulvia); the boy at Brundisium and Philippus’s villa (Ch 22 SC-62); “hopeful shadow” (Ch 5, 22, 24).
 
 ## Voice pass 2026-11-11

@@ -138,6 +138,7 @@ By dusk the sum had grown in the street, and the gardens had fountains. She carr
 ---
 
 ## Continuity notes (SC-49)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** “paper” for the will replaced (O9).
 - **Knows / learns:** Suet. *Jul.* 83: read at Antony’s house; Piso (Calpurnia’s father); the Vestals; Octavius three-quarters, Pedius and Pinarius a quarter; adoption and the name; Decimus an heir in the second degree; the gardens and 300 sesterces a man. Atia. Antony prices Octavius as a paper son, not a rival. At the edges: the widow’s steward, a freedman with Caesar’s house-ring, a junior (D3). Formal and street timing deliberately blurred.
 - **Plants → pays:** Decimus as second heir pays Ch 4; the name as paper the dead can write (Ch 22).
 - **Ides trim 2026-10-24:** restatements, corridor verdicts and thesis lines cut under the narrowed protection rule (HUMAN_VOICE_RULES §1); protected core untouched. See archive/pass_logs/ides_trim_2026-10-24.md.
