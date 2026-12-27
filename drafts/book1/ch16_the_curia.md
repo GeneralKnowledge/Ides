@@ -1,6 +1,6 @@
 # Chapter 16: The Curia
 
-**Scenes:** SC-43, SC-44 · CHOREO-1 · A5 · M8 · M9 · HUMOR-1 off
+**Scenes:** SC-43a–c, SC-44 · CHOREO-1 · A5 · M8 · M9 · HUMOR-1 off
 **Place:** Curia Pompeia / Forum–Subura streets
 
 ---
@@ -8,13 +8,41 @@
 # SC-43a: The Petition
 
 POV: Cassius
-Date / place: Curia of Pompey · mid-morning 15 March 44
-Canon refs: CHOREO-1.1–4 · A5 · M8
+Date / place: The Forum at first light; Pompey’s portico; the Curia · mid-morning 15 March 44
+Canon refs: CHOREO-1.1–4 · A5 · M8 · Plut. *Brut.* 14–16 (Cassius’s son’s toga; the praetors hearing cases; Casca’s scare; Popillius Laenas; Porcia’s faint reported) · Suet. *Jul.* 81 (Spurinna)
 Info ENTER: GO; Caesar seated / arriving among them; Antony outside
 Info EXIT: First blows landed; chaos begun
 Overhear risk: Extreme inside
 
 ---
+
+He had walked his son down to the Forum at first light in the new white toga, with a dozen friends of the house round them yawning, and stood by while the boy’s name was written in the roll of citizens, and kissed him, and sent him home to his mother. The boy had held himself very straight the whole way. Cassius had not been able to see his face past the second man, and had not needed to.
+
+Then he went on to Pompey’s portico and sat down beside Brutus on the praetors’ bench, and they heard cases.
+
+That had been Brutus’s idea, and it was a good one. Two praetors sitting in the colonnade in the morning to hear petitions were the most ordinary sight in Rome. A man came about a boundary wall and Brutus heard him. A man said he would appeal to Caesar against a judgement, and Brutus told him, quite calmly, that Caesar had never yet stopped a praetor from doing what the laws required, and the man went away. Cassius heard a dispute about a shipment of hides and found for the Greek, and could not afterwards have said why. The colonnade filled. The sun came round. Caesar did not come.
+
+At the far pillar a man Cassius did not know went up to Casca, took him by the hand, and said, loud and laughing, “You kept the secret from us, but Brutus has told me everything.” Cassius saw Casca’s face go to wax. He saw Casca’s mouth begin to open on something that was not a joke. The man laughed again and clapped him on the shoulder. “So how did you get so rich so suddenly, to be standing for aedile? Tell me that.” Casca stood with his mouth open a moment longer, and then shut it, and said something about an uncle, and the man went off delighted with himself, and Casca sat down on the step as if his legs had been taken away.
+
+Popillius Laenas came by a little after, an old senator with a bad knee and a good memory, and stopped in front of the praetors’ bench, and bent down between them, close.
+
+“I pray with you,” he said, very low, “that you may carry through what you have in mind. And I urge you to make haste. It is being talked of.”
+
+He straightened, and nodded to them both, and went on into the crowd. Cassius looked at Brutus. Brutus was looking at nothing.
+
+Then a boy of Brutus’s household came running across the paving, white to the lips, and said something into Brutus’s ear. Cassius saw Brutus’s face go still in a way he had never seen it go. He saw him say something short and steady to the boy, and the boy go away again. He did not ask. Brutus did not get up. He sat on the bench with his hands on his knees and looked at the entrance to the square, and Cassius counted his breathing without meaning to, and lost count somewhere past eighty, and then the litter came.
+
+It came late, the fourth hour gone, with the crowd round it and Decimus walking at the near pole. At the steps a little man in a priest’s cap pushed in close, and Cassius heard Caesar’s voice, amused, carry over the heads: “The Ides of March have come.” And the little man, not loud: “Yes. They have come. They have not gone.” Somebody laughed. The litter went on.
+
+Then Popillius Laenas was at it.
+
+He had Caesar by the sleeve before Caesar was out of the litter. He was talking, earnestly, close, his old face pushed up to Caesar’s ear, and Caesar had bent to listen to him with his listening face, and they stood there in the sun together in front of the whole colonnade, talking, while the men who knew what Popillius had said a quarter of an hour before watched them and could not hear a word.
+
+Cassius’s hand was under his toga. It had gone there on its own. He found that he had decided, quite calmly, that if Caesar turned round from that conversation and looked at them, he would not be taken; that the knife would do for him what it had been brought for, and quicker. He saw Casca’s hand go the same way. He looked for Brutus.
+
+Brutus was watching Popillius’s face. Not Caesar’s; Popillius’s. He watched it for a long moment, as he watched a witness in his court, and then he turned his head a very little toward Cassius and moved it, once, from side to side. A petition. The old man was begging for something. You could see it in the way he held his hands.
+
+Popillius kissed Caesar’s hand and let him go.
 
 In Pompey’s Curia the marble held last night’s cold. Cassius counted exits the way other men counted clients.
 
@@ -49,6 +77,38 @@ Caesar fought them. He drove his stylus through Casca’s arm and got a hand on 
 Cassius saw Brutus on the far side of them, pale, his hand bleeding, looking at nobody. Then Caesar’s hand was on a blade and red and the marble of Pompey was closer than it should have been.
 
 Finish it, Cassius thought. Finish it before Antony comes through that door.
+
+---
+
+# SC-43c: The Door
+
+POV: Decimus · the door of Pompey’s hall
+Date / place: Same minutes · the threshold of the Curia; inside
+Canon refs: Nic. Dam. 24 (Decimus strikes) · Ch 9 (eleven feet from the chair to the plinth)
+Info ENTER: Caesar delivered to the hall; Antony held outside by Trebonius · EXIT: He has struck once and gone back to the door
+Overhear risk: Extreme
+
+---
+
+Decimus stood in the doorway with his back to the light, which was where he had told himself he would stand.
+
+Behind him in the colonnade Antony was laughing at something Trebonius had said about horses. In front of him the hall was dim after the sun, and full of the noise of nine hundred benches settling, and at the far end, on the dais, under the statue, Caesar was sitting down. Decimus could have measured the distance without looking. He looked anyway.
+
+Then Tillius had the toga, and the noise changed.
+
+It did not get louder at first. It went thin, the way a crowd goes thin when a man falls off a roof. Decimus heard one voice say *violence*, quite clearly, in a tone of surprise, as a man might say *rain*. Then the benches went over.
+
+He had not meant to go in. He had meant to keep the door. A door was a thing he could do. But the knot of men at the dais was moving, he could see it moving, sideways and back toward the plinth, the whole tangle of them, like a cart going off a road; and in the middle of it there was a red sleeve and an arm still up, and Decimus knew that arm, he had seen it lift a shield at Massilia, and he found he was walking.
+
+It was eleven feet from the chair to the plinth. He had measured it for hangings.
+
+He came at it from the side, where there was a gap. There was blood on the floor already and somebody slipped in it in front of him and went down, and Decimus stepped over him as he would have stepped over a man in a ditch, without breaking his pace, and put his hand out, and found the knife was in it, and struck once, low, under the ribs, where he had been told. He felt it go in. It went in very easily. He had expected something harder.
+
+Caesar did not look at him. He was looking at someone else.
+
+Decimus took his hand back. The knife came with it. He stood a moment with it held down along his leg, as he would have held a surveyor’s rod, and then he turned round and walked back down the length of the hall to the door, between the benches, while men pushed past him the other way and men pushed past him the same way, and he took up his place again with his back to the light.
+
+The senators were coming out now. They came past him at a run, holding up their togas, one with a sandal in his hand. He counted them as they went, because they were going through his door, and somewhere past forty he lost the count and stood aside.
 
 ---
 
@@ -166,6 +226,9 @@ Nysa stopped under a balcony and vomited nothing. Then she wiped her mouth, as t
 - **Ides trim 2026-10-24:** restatements, corridor verdicts and thesis lines cut under the narrowed protection rule (HUMAN_VOICE_RULES §1); protected core untouched. See archive/pass_logs/ides_trim_2026-10-24.md.
 
 ---
+
+## Full revision 2026-12-27 (independent review M5, C2)
+- SC-43a opens in the Forum and the portico: Cassius’s son’s toga at first light (pays Ch 8 SC-20); the praetors hearing cases; Casca’s scare (“Brutus has told me everything”) and Popillius Laenas’s “make haste” and his long talk with Caesar at the litter, with Cassius’s hand on his knife and Brutus reading Popillius’s face (Plut. *Brut.* 14–16); Porcia’s faint arrives as a boy at Brutus’s ear, seen from outside (Ch 21 tells the hundred breaths); Spurinna’s “come, not gone” at the steps. New SC-43c: Decimus at the door; he goes in, strikes once (Nic. Dam. 24), walks back and keeps the door, counting the senators who run.
 
 ## Voice pass 2026-11-11
 - **Decisions:** light line edits; the core beats are untouched.

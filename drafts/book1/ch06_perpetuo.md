@@ -118,8 +118,6 @@ Nobody said anything. The secretary looked at the floor.
 
 “I heard nothing at all,” said Cicero, and smiled at him, and saw the man’s shoulders come down.
 
-It was the best sentence anyone had made in his house that month. It had not been his, and he could not write it down.
-
 “And Parthia?” the former praetor asked, too quickly. “Does it change Parthia? If he is, if it is permanent, does he still go?”
 
 “He goes in the spring,” said the fishpond man. “Sixteen legions. My nephew is buying mules for it. You cannot get a mule in Latium.”
@@ -230,7 +228,7 @@ Hordeonius turned the tablet round so that the young man could read his own mast
 
 “Thirty years I have lent for elections,” he said. “It is honest paper. A man borrows, he lays it out among the tribes, he wins or he loses, and either way he pays, because he will want to borrow again. I have buried clients who paid me out of the province they were robbing to do it, and I spoke well of them at the pyre.” His voice had gone thick. “I did not make this list. He has sold the consulships forward like olives on the tree and left the rest of us clerks to a dead calendar, and I think it a wicked thing to do to a market. But I lent on a seal. I did not lend on an election. The seal is here.”
 
-“Dead calendar,” said a man at the next board, who had been listening without shame. He said it again to himself, more quietly, to keep it.
+“Dead calendar,” said a man at the next board, who had been listening without shame.
 
 “So you will call it,” the young man said.
 
@@ -250,7 +248,7 @@ The young man looked at the wax for some time. “I will have to ask him.”
 
 Hordeonius wrote *leather* on his own tablet, under *offices*.
 
-The young man put his copy of the list in his sleeve and went. He did not go toward the Argiletum and his master’s house. He went along the front of the basilica toward the baths. Two men got up from the next board, left their own business lying open on it, and went the same way without hurrying. One of them was the man who had liked the phrase.
+The young man put his copy of the list in his sleeve and went. He did not go toward the Argiletum and his master’s house. He went along the front of the basilica toward the baths. Two men got up from the next board, left their own business lying open on it, and went the same way without hurrying. One of them was the man from the next board.
 
 Hordeonius watched all three as far as the corner.
 

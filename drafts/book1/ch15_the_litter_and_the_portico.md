@@ -47,11 +47,11 @@ Calpurnia looked at her for a long moment. She did not search the tunic. She had
 
 Phileros, still hovering in the vestibule, heard his name and looked hurt.
 
-In the service court Dama swore the chickens were still sullen and that sullenness meant knives. A washerwoman from the next court leaned on the doorpost with the Forum’s news of the morning: Spurinna again, and a bird. “A wren,” she said. “The little one in the story that rode the eagle’s back and stole the crown. Flew into Pompey’s hall this morning with a sprig of laurel in its beak, and the other birds came after it and tore it to pieces on the step. Before the Senate even sat.” Pallas arrived with Calpurnia’s mantle.
+In the service court Dama swore the chickens were still sullen and that sullenness meant knives. A washerwoman from the next court leaned on the doorpost with the Forum’s news of the morning: Spurinna again, and a bird. “A wren,” she said. “The little one in the story that rode the eagle’s back and stole the crown. Flew into Pompey’s hall yesterday with a sprig of laurel in its beak, and the other birds came after it out of the grove and tore it to pieces on the step. And the Senate sitting there today.” Pallas arrived with Calpurnia’s mantle.
 
 “Enough,” Calpurnia said. Three mouths closed at different speeds. “Chickens are breakfast. Spurinna sells beware by the hour. I will not have this house invent his return out of birds.”
 
-“He does not sell it by the hour,” the washerwoman said, wounded. “He gave it away free. That is why it spread. And the wren was this morning. I saw the mouths that sold it.”
+“He does not sell it by the hour,” the washerwoman said, wounded. “He gave it away free. That is why it spread. And the wren was yesterday. I saw the mouths that sold it.”
 
 “Things given free are always believed,” Calpurnia said.
 
@@ -72,7 +72,7 @@ From the street came the ordinary noise of a working day. The litter was already
 ---
 
 ## Continuity notes (SC-40)
-- **Knows / learns:** aftermath only: the stay was lost in Ch 14. The entrails and liver; the king-bird (wren) told here as Ides-morning tradition; Spurinna named back to Ch 11; omen gossip unproven (AMB-3). Calpurnia gives orders by name (Nysa, Phileros). Nysa’s “I burned it” is a lie (2026-11-11: she now says only “It was five words. They did not go together”): the fragment is still on her (burned Ch 19). Calpurnia does not search her.
+- **Knows / learns:** aftermath only: the stay was lost in Ch 14. The entrails and liver; the king-bird (wren) told here, on the day before the Ides as in Suet. *Jul.* 81 (full revision 2026-12-27, review O8; Decimus’s hand-wipe in SC-41 cut, M8); Spurinna named back to Ch 11; omen gossip unproven (AMB-3). Calpurnia gives orders by name (Nysa, Phileros). Nysa’s “I burned it” is a lie (2026-11-11: she now says only “It was five words. They did not go together”): the fragment is still on her (burned Ch 19). Calpurnia does not search her.
 
 ---
 
@@ -131,7 +131,7 @@ He didn’t go in at once. The edges meant Antony, and Antony had to be kept out
 
 Caesar went into Pompey’s Curia among men who loved him, hated him, owed him. Decimus felt sick. In three days Caesar would leave for Parthia, and there would be no other morning.
 
-Decimus wiped his clean hands on his tunic, once, where no one would see, and went to find Trebonius’s eye.
+Decimus went to find Trebonius’s eye.
 
 ---
 

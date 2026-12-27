@@ -1,83 +1,81 @@
 # Chapter 5: Edge of the Ceremony
 
-**Scenes:** SC-11 (SC-10 folded in 2026-10-24) · 45–early 44 · FS01–03 · G1
+**Scenes:** SC-11 · winter 45–44 · FS01–03 · G1
 
 ---
 
 # SC-11: Apollonia
 
-POV: Octavian (sole) · Illyrian coast
-Date / place: Apollonia drill/study · early 44
-Canon refs: FS01–03 · C5 · Parthia prep
-Info ENTER: Distance with lessons · EXIT: Bond with Agrippa; far from Senate heat; still unfinished
-Overhear risk: Low–N/A
-**G1:** One POV; the temple-steps slight (former SC-10) is folded in as memory
+POV: Agrippa · Apollonia
+Date / place: Winter 45–44 · the drill ground under the town wall; the officers’ mess; the room the two of them shared
+Canon refs: FS01–03 · Suet. *Aug.* 8, 94 · Nic. Dam. 16
+Info ENTER: Two young men waiting at Apollonia for the Parthian army · EXIT: Octavian wants to be sent for, and is not; “hopeful shadow” said in the mess and not by Agrippa
+Overhear risk: Officers’ mess
 
 ---
 
-The drill ground at Apollonia lay under the town wall, with a baggage shed at one end and, on a clear day, the sea showing grey past the other. “A Greek town with Italy’s heel for a view,” Agrippa had said from the boat rail when they came in, and that was description enough. Caesar had chosen Apollonia for the army and not for him. Over the hills in Macedonia the army was gathering, and the officers who came down to the coast said the numbers the way other men said prayers: sixteen legions, ten thousand horse, the best of what Spain and Africa had left alive. Then Parthia, beyond Syria, where Crassus’s eagles still hung in some temple. Whoever brought the eagles home, the officers said, would be remembered longer than the man who had only won the war at home, and then they glanced to see whether the boy had heard.
+The letter boat came in from Brundisium on the ninth day of the month, as it always did when the wind allowed, and by noon there was a crowd of officers at the door of the camp office, laughing and breaking seals.
 
-Somewhere in that plan, Caesar had given his great-nephew a place. Octavian was to study with the army and sail for the East beside the general’s staff. He was to learn the work of a master of the horse, the second chair, the man who rode behind the dictator. Nobody at the dinners had been told. If they had been, they would have laughed.
+Agrippa saw Octavian on the far side of the drill ground, not going over.
 
-The last time the dinners had seen him at all was on the temple steps above the Forum in late summer, heat coming up through his thin shoes. Gaius Octavius, seventeen, Caesar’s sister’s grandson: near enough to be invited, far enough to be stood at the edge. A senator’s attendant had come down the steps with a reserved place nearer the rail, meant for Caesar’s kin, and offered it to Agrippa. Then offered it to Agrippa again, and did not look at Octavian at all. Marcus Agrippa was the same age, farm-bred, with a soldier’s forearms and no family name worth the price of a seat. Agrippa did not take the place. He tipped his chin a fraction toward the boy beside him, and the attendant looked, and understood, and bowed to Octavian a full breath too late and a little too low. Octavian stepped into the gap and said nothing. His ears were hot. He hoped that from the Forum it would pass for the sun.
+He was standing by the baggage shed with a wooden sword under his arm, looking at nothing in particular, and the sword was being held the way a man holds something he has forgotten is in his hand. Agrippa knew the look. He had grown up on a farm and had seen dogs do it when the cart came back from market: lie in the yard with their chins on their paws, not getting up, so that nobody could say afterwards that they had wanted anything.
 
-“They don’t know your name yet,” Agrippa had murmured.
+The officers drifted off with their letters. When the door was clear Octavian walked across to it, not fast, and spoke to the courier, who was tying up his empty bag. Agrippa was near enough to hear only the tone, which was polite and level and a little too careful, like a boy reciting a lesson he knew. The courier shook his head. He turned the bag inside out to show it. Octavian thanked him.
 
-“Good. Names that arrive early get spent.”
+He came back to the shed and gave Agrippa the second sword.
 
-He had heard it as he said it. It sounded like a boy reciting his tutor, and he looked at his shoes.
+“Nothing,” Agrippa said.
 
-Caesar’s glance had found him once that day, and moved on. In the spring, in Spain, Octavian had followed his uncle late, half-wrecked by sea and sickness, and arrived to find the battle already won. Caesar had asked, with great politeness, whether the journey had been bad. It had been the longest conversation they had ever had. Within days of the steps the same thin shoes stood on a ship’s plank, and Apollodorus, the Greek hired to turn him into a statesman, was being sick over the rail.
+“He is busy.” Octavian set his feet. “There are sixteen legions to move. I should think less of him if he had time to write to me.”
 
-At Apollonia he learned war the way he had learned his set speeches at school, in case he was the one called on.
+They drilled until neither of them had breath to talk. In the second hour Octavian went round the back of the shed and coughed for a long time, a dry noise like a saw in green wood, and came back with his face very white and asked whether they were going on. Agrippa handed him the sword. He had learned that much in Spain: if you asked how the chest was, there would be no more drill that day, and no more talking either.
 
-Agrippa drilled him with the wooden sword until neither of them had breath to talk. By the second hour Octavian’s chest hurt as it had hurt in Spain. He went round the back of the baggage shed to cough, and came back, and Agrippa, who had certainly heard, handed him the sword without remark. He asked the officers questions that sounded younger than he was, about supply, and winds, and what the older men feared when they joked about the East.
+In the mess that night the officers were loud about the East. One of them had a letter from a cousin in Balbus’s office and read pieces of it out, and somebody drew the road to the Euphrates on the table in spilt wine with his finger, and somebody else wiped it away with his sleeve and drew it better. Octavian watched the road being drawn and wiped and drawn again. He did not ask anything. Agrippa saw his lips move once, the way a man’s do when he is getting a list by heart.
 
-“What do they fear?” Agrippa asked, on the second night, while they scrubbed their gear.
+A tribune with a voice made for open ground leaned back on his couch and found him.
 
-“The bowmen. Mounted archers who shoot backwards while they run. They say you can chase them until you drop and never touch a man.”
+“And here is Caesar’s hopeful shadow,” he said, to the room, kindly enough. “When the old man sends for you, boy, put in a word for the rest of us.”
 
-“That’s not a fear. That’s a boast about the enemy.”
+They laughed. It was not a cruel laugh. Agrippa thought that was the worst of it. Octavian smiled the smile he kept for his mother’s guests, and lifted his cup a little, and his ears went red to the tips. He held the cup in front of his face until the talk had moved on to mules.
 
-“It’s both. When a man brags about how clever the other side is, he’s already asking for a bigger army.”
+Afterwards, crossing the dark yard to their room, Agrippa bumped his shoulder and said, “Cheer up. At least they know you’re there. A shad…”
 
-The officers grew loud whenever Parthia came up: the months of marching, the eagles, the map running off the edge of the table. One sketched a route in dust with a stick and erased it with his boot, laughing. Octavian copied the erased lines before the boot finished. Then he looked at the sea long enough that Agrippa followed his gaze.
+Octavian stopped walking. He did not say anything. He only looked at him, and Agrippa found that the rest of the word had gone back where it came from.
 
-“When he calls us,” Agrippa said once, meaning Caesar.
+“Fine,” Agrippa said. “Not that.”
 
-“When he calls,” Octavian agreed. He had the route in his tablet by then, and the winds by month. He had the attendant’s face from the temple steps as well, which he had not meant to keep and could have drawn.
+“Not from you.”
 
-An older officer clapped his shoulder and called him Caesar’s hopeful shadow, loud enough for the whole mess, and the officers’ letters carried it home to Rome before the winter was out. Octavian smiled the polite smile.
+“I said fine.”
 
-When the officer moved off, Agrippa bumped Octavian’s elbow. “Cheer up, Shadow. At least they remember you have edges.”
+He woke some hours later because the lamp was lit. Octavian was sitting on the end of his bed with a tablet on his knees and the brazier pulled close, writing. Agrippa lay and watched him through his lashes. He wrote a line, and read it, and smoothed it out with the flat end of the stylus, and wrote it again. After a while he took a second tablet and did the same. There was a third on the floor by his foot that he had already finished with.
 
-Octavian stopped smiling. “Don’t.”
+“Who to?” Agrippa said.
 
-“Don’t what?”
+Octavian did not jump. He must have known he was being watched. “Nobody.”
 
-“That name. Not from you.” He wiped his face with the back of his sword hand. “They can call me furniture. You don’t.”
+“That’s a lot of wax for nobody.”
 
-Agrippa looked at him for a moment. “Noted. No shadows. Only drill.” He paused. “Though you do look like a boy arguing with the sun.”
+“It is to tell him that I have learned the winds by month. And the road to the Euphrates. And that the cough is better.” He looked at what he had written. “It sounds like a boy asking to be taken to the games.”
 
-Octavian almost laughed, then turned it into a cough so the older men would not own the sound. “Keep close,” he said, and heard how stiff it came out.
+“Send it anyway.”
 
-Apollodorus found them at the end of one day, grey with dust and distaste, carrying a roll of Greek he had been trying to teach Octavian for a month. “If the young master is finished being a soldier,” he said, “there is a speech of Demosthenes that has been waiting since breakfast.”
+“He did not write to me. If I write first, it is asking.” He smoothed the wax out again, all of it this time, until the tablet was blank and shining in the lamplight. “When he sends for me, I will answer. That is different.”
 
-“What does he say?” Agrippa asked.
+Agrippa thought it was not very different, and did not say so. He had been with Octavian long enough to know which arguments could be won at night.
 
-“He says that Athens should have fought Philip while there was still time.”
+In the morning he went to the kitchen before drill and got two heels of yesterday’s bread out of a cook who had refused Octavian the same bread the day before, and brought them back, and gave him the bigger one. Octavian looked at it.
 
-“Did Athens listen?”
+“It’s stale,” he said.
 
-“No.”
+“It was free.”
 
-“Then he’s no use to us,” said Agrippa, and Octavian laughed in earnest and had to turn it into a second cough. Apollodorus rolled up the scroll and did not look at either of them.
-
-Before sleep they shared a heel of bread Agrippa had bullied from a cook who had refused Octavian the same bread an hour before. The officers had gone up to their dinner. Agrippa said it again while he tore the bread, no shadows, as flatly as he would have said whose turn it was to fetch water. Octavian got a thank-you as far as his teeth and could not make it sound like anything but an exercise. He bumped Agrippa’s shoulder instead, clumsily, and lay down sore. He dreamed that night of the reserved place offered to the wrong chest, and then of missing a drill step in front of men whose names he needed, and he woke with his jaw tight.
+“It is still stale.” He ate it all the same, standing at the door with the sea grey past the end of the drill ground, and when he had finished he brushed the crumbs off his tunic with great care, one hand and then the other, and went to get the swords.
 
 ---
 
 ## Continuity
+- **Full revision 2026-12-27 (independent review M6):** the chapter rebuilt as one short scene from Agrippa’s side, with no exposition: the letter boat with nothing for Octavian, the cough behind the shed, “hopeful shadow” said by a tribune in the mess, Agrippa stopped before he says it, the letter written and smoothed out at night (“When he sends for me, I will answer”), the stale bread. The Parthian numbers, the temple-steps slight and the Apollodorus exchange are gone; Spain stays as Ch 20’s memory. Plant kept: “hopeful shadow” (Ch 21, 22, 24); Agrippa’s “Shadow. Old habit.” (Ch 22) now pays the stopped word here.
 - **Knows / learns:** Octavian is Gaius Octavius, Caesar’s great-nephew, on the edge of things. Parthia is a clock (Crassus’s eagles, months east). Remembered at Apollonia (former SC-10, folded 2026-10-24): on the temple steps the attendant offers the reserved place to Agrippa; Octavian takes the gap no one wanted; Spain, arriving late and sick. Apollonia: ordinary days, shared bread.
 - **Plants → pays:** the nickname “hopeful shadow”, which he hates and bans (Ch 20, 22); Agrippa (FS03); adoption and the name as paper (Ch 18 will).
 - **Must not:** no destiny voice; no future winks.
