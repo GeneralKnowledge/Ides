@@ -88,7 +88,7 @@ Caesar did not look up. He signed the letter, and gave it to the secretary, and 
 
 The room laughed. It was the right answer, quick, and it ended the game, and the old senator waved his cup at the ceiling and said that was why the man was dictator and the rest of them were not. The young men by the curtain laughed loudest.
 
-Decimus laughed too. He heard himself do it, a beat after the others, and he did not know how long the beat had been. He looked down at the table in front of him. There was a fish bone on the cloth beside his plate, a long clean one, and he picked it up and laid it straight, parallel to the edge of the table, and then found that he had done it and took his hand away.
+Decimus laughed too, a beat after the others. He looked down at the table in front of him. There was a fish bone on the cloth beside his plate, a long clean one, and he picked it up and laid it straight, parallel to the edge of the table, and then found that he had done it and took his hand away.
 
 When he looked up Caesar was looking at him. Not for long. It was the look he had given a thousand times across a thousand tables, a look that said *we will talk about the bridge later*, and Decimus gave the same look back, because it was the look he had.
 
@@ -193,6 +193,7 @@ He did not sleep much after. Porcia, beside him, did not sleep at all; he could 
 ---
 
 ## Continuity
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Decimus at Lepidus’s dinner: “heard himself” cut.
 - **Full revision 2026-12-27 (independent review M2, C2, M8):** SC-32 now carries Ch 11’s Cotta beat (Tiro corrects Balbus to Cotta; “Tomorrow, master. In Pompey’s hall”; the speech begun a week before laid out for the morning); Sphaerus and the “death of the Republic” sentence cut; Tullia’s shrine gardens (Cic. *Att.* 12) begun and left as one line. SC-30 (Decimus at Lepidus’s dinner, evening of 14 March) placed between Cicero and the roster. Galba’s torn letter now told by Cassius in the roster. Brutus’s thumb across his clean palm cut.
 - **SC-34 coda (T13):** Porcia waits up; shows the thigh cut (barber’s knife from his dressing room, February; the Ch 8 headache was the wound, the fever too; the doctor thinks she fell against a chest) (Plut. *Brut.* 13). He breaks his own Ch 7 rule (“You will not tell Porcia”) and tells her all of it. “Good.” Her hand hot with fever until the window greys.
 - **Knows / learns:** Cicero is blindly calm (Atticus, Hirtius; elite rumour only). Tillius Cimber: brother in exile, the petition, the toga-tug signal. GO is chosen, not counted: Ligarius rises from his sickbed for Brutus (Plut. *Brut.* 11; pays Ch 3, added 2026-10-24 final validation), a creditor at the door, one last doubt.

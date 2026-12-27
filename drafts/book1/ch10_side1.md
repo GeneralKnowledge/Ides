@@ -154,8 +154,6 @@ Then he looked at the floor, where Sosia had been looking from the doorway since
 
 Visellius lay between the bed and the wall on his side. His throat had been opened. Whoever did it had not been good at it, and had needed more than one attempt. He had his outdoor shoes on. His satchel was under him.
 
-There was a basin on the stand with water in it. Hordeonius washed his hands. The water was not clean and he had touched nothing but the tablets. He washed them a second time.
-
 “He was a credit to his father’s manumission,” he said. His voice came out as it did at the board. “He paid on the Kalends. Six years. Do you know how rare that is, in this city of philosophers?”
 
 “He had his shoes on,” Sosia said. “He was going out, or he’d come back.”
@@ -191,6 +189,7 @@ They walked as far as the Argiletum.
 ---
 
 ## Continuity
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Hordeonius no longer washes his hands at the basin (hand-washing kept only at 9.2 fountain and 32.2 trough).
 - **Names:** this Labeo is Pacuvius Antistius Labeo (Plut. *Brut.* 12), called “Antistius Labeo” once (2026-11-07, storyboard fix 11) so he is not confused with Segulius Labeo (Ch 31–32); not “Pacuvius”, which is Antony’s officer.
 - **Knows / learns:** Brutus sounds out Favonius and Statilius at dinner as a philosophical question; Favonius: civil war worse than lawless monarchy; Statilius: a wise man does not risk himself for the foolish; Labeo argues against both and stays behind (Plut. *Brut.* 12). Statilius sees too late that it was not a game and does not go back. Basilus present (Gaul, a praetorship, no province), says little. (Replaces the retired Seius bath scene, 2026-10-24.) Visellius Ralla (35, a freedman’s son, a small lender with Hordeonius’s money) pays his interest on the Kalends and brings honey; his principal, due on the Nones, is out to a man who dines with Basilus, and Hordeonius tells him to collect it in person. Statius Paullus asks Hordeonius to let Visellius’s note run a month for “a friend of liberty”; Hordeonius refuses, to protect Visellius’s name. The body (SIDE-1): tablets point to Basilus’s circle (praetor, Gaul, denied a province) and to Bucco; the killer is unknown, with at least three theories.
 - **Plants → pays:** “Paid on the Kalends” (Ch 18, Ch 38); the copies Sosia makes (Ch 18, burned Ch 38); Bucco’s stool by the Janus (Ch 18, Ch 38). Hordeonius does not say that he refused the month or that he sent Visellius to the door.

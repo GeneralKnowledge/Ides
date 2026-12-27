@@ -89,11 +89,11 @@ Overhear risk: Extreme once leaked
 
 ### Antony
 
-Antony watched the seal break in his own house. Piso’s request: Calpurnia’s father wanted his son-in-law’s paper read. The Vestals had kept it until now beside their flame. He watched with the patience of a man watching a door that might hide either a feast or a knife.
+Antony watched the seal break in his own house. Piso’s request: Calpurnia’s father wanted his son-in-law’s will read. The Vestals had kept it until now beside their flame. He watched with the patience of a man watching a door that might hide either a feast or a knife.
 
 Piso’s people looked solemn and lawful. The room smelled of wax and wine. In the outer fringe, before the reading was done, a widow’s steward asked whether three hundred a head meant bread this Kalends or a story for wine shops. A freedman with one of Caesar’s old house-rings asked whether the freedmen were named. A junior laughed that Decimus being in the will at all would make the knife-men into a mime’s turn, and nobody laughed with him. Antony stood by the table, where he could be seen.
 
-The main lines came out one after another. Young Octavius to three parts in four of the estate, and into the name, heir, son in the Roman paper sense that made old men spit. Antony knew the law well enough to dislike it: a will could adopt, make a son from the grave, and pass him the name, the household gods and every client the dead man had. It was legal. It was also, for an eighteen-year-old great-nephew Antony had hardly noticed, a very large coat. Pinarius and Pedius, the other great-nephews, were to split the remaining fourth. The people remembered with gardens by the Tiber and three hundred sesterces a head. Then the heirs in the second degree, and among them, in the same flat reading voice, Decimus Albinus. “If the boy dies,” somebody murmured behind Antony, as if the boy might oblige. Antony looked at the door, as if Decimus might be standing in it.
+The main lines came out one after another. Young Octavius to three parts in four of the estate, and into the name, heir, son in the Roman legal sense that made old men spit. Antony knew the law well enough to dislike it: a will could adopt, make a son from the grave, and pass him the name, the household gods and every client the dead man had. It was legal. It was also, for an eighteen-year-old great-nephew Antony had hardly noticed, a very large coat. Pinarius and Pedius, the other great-nephews, were to split the remaining fourth. The people remembered with gardens by the Tiber and three hundred sesterces a head. Then the heirs in the second degree, and among them, in the same flat reading voice, Decimus Albinus. “If the boy dies,” somebody murmured behind Antony, as if the boy might oblige. Antony looked at the door, as if Decimus might be standing in it.
 
 Antony laughed once, short, in recognition rather than mirth.
 
@@ -115,7 +115,7 @@ Someone urged delay until the city cooled, polite as a man offering a cloak in a
 
 Nysa heard the will in the market, in pieces, while she was buying lentils.
 
-The gardens came first. A woman at the next stall began to cry, and said that she had always wanted to see them. Then it was money, three hundred to every citizen, and the lentil-seller stopped with the scoop in the air to ask whether freedmen counted. Then it was the boy. He was Caesar’s son now, by the paper, and his name was Octavius, or had been.
+The gardens came first. A woman at the next stall began to cry, and said that she had always wanted to see them. Then it was money, three hundred to every citizen, and the lentil-seller stopped with the scoop in the air to ask whether freedmen counted. Then it was the boy. He was Caesar’s son now, by the will, and his name was Octavius, or had been.
 
 “And Decimus Brutus,” said a scribe’s attendant, who had a satchel and was pleased with himself. “Written second. The one who fetched him.”
 

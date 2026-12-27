@@ -245,7 +245,7 @@ Decimus did not wait to be caught on the open plain. He took his legions into Mu
 
 “Which army?” the spokesman said. “Rome’s busy writing.”
 
-“Next year’s,” Decimus said. “On the Kalends the consulship leaves Antony’s hands. Caesar named the next two before he died. Aulus Hirtius, who writes better than he rides and has been sick since spring. Gaius Vibius Pansa, who governed provinces for Caesar and can get farm boys into armour faster than most men get senators into a vote. Letters can’t raise legions. Consuls can, and lead them. Those two are the only swords the Senate owns.”
+“Next year’s,” Decimus said. “The new consuls. Hirtius and Pansa.”
 
 “Hirtius and Pansa.” The spokesman worked it through aloud. “Caesar’s men. Coming to get Caesar’s…” He stopped. “Coming to get you out.”
 

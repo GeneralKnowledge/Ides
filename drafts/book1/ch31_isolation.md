@@ -78,13 +78,13 @@ Decimus left Mutina at the end of April, after the relief, with Hirtius’s grav
 
 Antony was beaten and not finished, and he was already on the road to Lepidus.
 
-Cicero’s praise arrived sweet and late. Decimus read one line of congratulation twice, then folded it into a pack already too light on grain. He wrote one more letter that tried to sound steady, gates held, honour intact. He stopped mid-sentence when his hand cramped. He didn’t send a second copy.
+Cicero’s praise arrived late. Decimus folded it into a pack already too light on grain.
 
 At Eporedia, at the foot of the Alps, in the last week of May, Segulius Labeo rode in with the dust of the boy’s camp still on him and ate Decimus’s bread as if he had been invited. Labeo went everywhere. That was his use. Over the second cup he told Decimus that he had been with young Caesar, that they had talked a great deal about Cicero, and that the boy had no complaint against Cicero at all, none, except for one saying that was going about.
 
-“*Laudandum adulescentem,*” Labeo said, “*ornandum, tollendum.*” He waited for Decimus to laugh. Decimus didn’t. “The boy says he has no intention of being lifted,” Labeo added. “In either sense.”
+“*Laudandum adulescentem,*” Labeo said, “*ornandum, tollendum.*” He waited for Decimus to laugh. Decimus didn’t. “The boy says he will not be lifted,” Labeo added.
 
-That night Decimus wrote it to Cicero exactly as he had heard it, with Labeo’s name, because a man in his position could not afford to soften news for an old man’s feelings. He wrote that the veterans were talking too, that they believed Cicero meant them harm, and that the boy’s soldiers were not a mood to be joked with. He asked again for money. He did not write what he thought, which was that the best tongue in Rome had found the one word in Latin that could not be taken back, and spent it at dinner.
+That night Decimus wrote it to Cicero exactly as he had heard it, with Labeo’s name, because a man in his position could not afford to soften news for an old man’s feelings. He wrote that the veterans were talking too, that they believed Cicero meant them harm, and that the boy’s soldiers were not a mood to be joked with. He asked again for money.
 
 The news from the coast came at the end of May, from a trader who had it from a boatman, and three days later from a letter. Antony had come down to the river by Forum Julii, where Lepidus lay in camp, and had not attacked. He had stood on the far bank in a dark cloak with the beard he had let grow since Mutina and talked across the water to Lepidus’s soldiers, many of whom had served Caesar beside him. In the night they pulled down their own palisade and brought him over. Laterensis, the legate who had sworn to hold them, fell on his sword. Lepidus wrote to the Senate that his soldiers had made him do it, and begged the fathers not to count it a crime.
 
@@ -102,11 +102,7 @@ They wrote to Rome together; that was the work of June. Decimus had read Plancus
 
 “He won’t come,” Decimus said, the first time.
 
-“Then the Senate will look foolish, and we will look patient.” Plancus sealed the letter. “Patience is very underrated in a general.”
-
-“So is arriving.”
-
-Plancus laughed, and poured, and changed the subject to his brother Plotius in Rome, who wore too much of the same scent.
+“Then the Senate will look foolish, and we will look patient.” Plancus sealed the letter, and poured, and changed the subject to his brother Plotius in Rome, who wore too much of the same scent.
 
 Decimus wrote his own letters too, shorter. He asked for pay. He asked for grain. He wrote to Cicero that the recruits were good boys and would be soldiers by the autumn if anybody fed them till then. He wrote, in one letter he did not send, that he had spent his life being trusted by men he was not sure of, and that he had never before been on the other side of it.
 
@@ -245,8 +241,6 @@ The trumpet went.
 For three breaths nothing happened. Then the centurion of the front cohort, a broad Picene with a scar through one eyebrow who had dined at Gaius’s table two nights running, lifted his shield off the ground. His men lifted theirs. Down the line, cohort by cohort, the shields came up, and the standards dipped and rose, and the legion turned the way it was meant to turn and marched off the parade ground to its drill.
 
 Brutus stood and watched it go. He knew why they had moved. It was not the Republic, and it was not his speech, and it was not the pay chest. They had moved because their general’s wife was dead and he had walked out into the sun with no words, and they could not bring themselves to make him stand there.
-
-He would have given a great deal for it to have been the Republic.
 
 That evening he gave the order for the ship. Gaius would be well treated, with his own servants and a guard, anchored off the coast and out of reach of anyone’s dinner. Brutus wrote it to the Senate as a measure for Gaius’s own safety, and it was well written.
 

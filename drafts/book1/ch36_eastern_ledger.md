@@ -188,7 +188,7 @@ The secretary read it back. Brutus listened to it and found nothing to change, a
 
 He had always thought of that as the hardest thing a Roman had ever done. It had not seemed hard tonight. It had seemed like a letter.
 
-When the secretary had gone he put the August letter back in the cedar box with the others. At the bottom of the box, under all of them, were the two from June: Cicero’s, which told him that philosophers were watched, and his mother’s, still sealed. Other letters since had told him how she died, in three different ways. An illness since the spring. A shut room and a brazier, to keep her safe, and in the morning the room very quiet. Coals from the brazier, and her own hand, after days of being watched. Her father had been watched too, at Utica. His son had taken away his sword and a Greek had sewn up the wound, and in the night Cato had opened it again with his fingers. He had read each letter once and asked no one which was true.
+When the secretary had gone he put the August letter back in the cedar box with the others. At the bottom of the box, under all of them, were the two from June: Cicero’s, which told him that philosophers were watched, and his mother’s, still sealed. Other letters since had told him how she died, in three different ways. An illness since the spring. A shut room and a brazier, to keep her safe, and in the morning the room very quiet. Coals from the brazier, and her own hand, after days of being watched. He had read each letter once and asked no one which was true.
 
 He took the top letter out again and unrolled it and held it to the lamp, and the lines would not stay where they were. He read the first sentence three times and could not have said what was in it. He rolled it up and put it back, and laid his hand flat on the letters for a moment. Then he closed the clasp. He did not think he would want to read them when he was old. He did not think, now, that he would be.
 
@@ -218,7 +218,7 @@ He did not afterwards remember who began. Brutus, probably. Brutus had been comp
 
 Brutus stopped.
 
-“You besieged a free city,” Cassius said. “Of Lycians. Who didn’t want you. And when they wouldn’t open, and you got in, and offered them terms, they burned their own houses with their wives and children inside rather than take your terms. Your mercy. Your famous mercy. They jumped into the fires off their own roofs to get away from it.” He heard his own voice going up and did not stop it. “You offered your soldiers a reward for every Xanthian saved. They saved a hundred and fifty. Out of a city. I took Rhodes’s money. You took Xanthus’s *people*, Brutus, all of them, and you wept over it so beautifully that the men call you the gentlest general in the world.”
+“You besieged a free city,” Cassius said. “Of Lycians. Who didn’t want you. And when they wouldn’t open, and you got in, and offered them terms, they burned their own houses with their wives and children inside rather than take your terms. Your mercy. Your famous mercy. They jumped into the fires off their own roofs to get away from it.” His voice was going up and he did not stop it. “You offered your soldiers a reward for every Xanthian saved. They saved a hundred and fifty. Out of a city. I took Rhodes’s money. You took Xanthus’s *people*, Brutus, all of them, and you wept over it so beautifully that the men call you the gentlest general in the world.”
 
 Brutus’s face had gone white. Cassius had seen it go white like that once before, in March, when a slave whispered in his ear in the porch that his wife was dead.
 

@@ -23,15 +23,7 @@ Phileros talked too much, which meant he was afraid. “The chickens were sullen
 
 “Someone,” Calpurnia said.
 
-“A man from the college. Or a man who knows a man from the college.” Phileros lifted his shoulders. “They always look insulted if you want them to.”
-
-“Do they?”
-
-“They do if the man holding the knife has had a bad night, domina. Livers are very sensitive to character.”
-
-“And yours?”
-
-“Mine is a servant’s liver,” said Phileros. “It has no opinions.”
+“A man from the college. Or a man who knows a man from the college. Or the boy may have said it, domina, I would have to ask the boy, and the boy has gone with the litter, and the litter has gone, so I cannot ask him until it comes back.” Phileros stopped, and found he had nothing to put after it, and wiped his mouth.
 
 Nysa passed with an armful of yesterday’s tablets, eyes down. Calpurnia had seen what the girl had tried to do at the door.
 

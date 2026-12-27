@@ -275,7 +275,7 @@ Medullina stared at her, waiting for the price.
 
 The next day it was given out that the list of women was cut from fourteen hundred to four hundred, and that men with more than a hundred thousand would pay instead. The kitchen talked about nothing else. The cook said it was the first time in living memory the three of them had taken a step back. The steward said it was arithmetic. The boy who could read said Lucius Caesar was off the lists too, and had been since before the Saturnalia. Nysa had heard the beginning of that, at a door, with a jug in her hand.
 
-She gave Fulvia’s woman the true number, as near as she could make it. Fulvia’s woman wrote it down and did not thank her. She wrote it on a tablet that already had a column on it, and Nysa, who had learned to read upside down in the Domus, slowly, saw what the column was: the names of the men who had called in the mistress’s paper in the spring, when the Senate voted the master an enemy. Near the top, in a clean hand, *Hordeonius, at the Janus*. Fulvia’s woman saw her see it and did not cover it. Nysa found she had not wanted thanks.
+She gave Fulvia’s woman the true number, as near as she could make it. Fulvia’s woman wrote it down and did not thank her. She wrote it on a tablet that already had a column on it, and Nysa, who had learned to read upside down in the Domus, slowly, saw what the column was: the names of the men who had called in the mistress’s loans in the spring, when the Senate voted the master an enemy. Near the top, in a clean hand, *Hordeonius, at the Janus*. Fulvia’s woman saw her see it and did not cover it. Nysa found she had not wanted thanks.
 
 ---
 

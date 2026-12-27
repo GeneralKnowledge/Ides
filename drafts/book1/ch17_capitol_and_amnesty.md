@@ -19,7 +19,7 @@ Overhear risk: Crowd below partial
 
 Brutus stood on the Capitol’s rock, above the Forum, where Rome could see him if Rome wished to look up. Some of the Liberators still held their blades up where the Forum could see them. Cassius kept his voice low and watched the paths up the hill. Decimus kept looking north. Casca wiped at a spot that would not leave his knuckle.
 
-Brutus spoke. He heard himself speak. The words were right (*libertas*, tyrant, law, ancestors), each one a stone from a good road. He had learned *libertas* as a schoolboy, in the same lesson as the first Brutus and the last king. Below, the Forum did not cheer. There were cheers in patches, and they died. Someone shouted for Caesar. Someone shouted for the dead man’s veterans. Someone shouted for grain.
+Brutus spoke. The words were right (*libertas*, tyrant, law, ancestors), each one a stone from a good road. He had learned *libertas* as a schoolboy, in the same lesson as the first Brutus and the last king. Below, the Forum did not cheer. There were cheers in patches, and they died. Someone shouted for Caesar. Someone shouted for the dead man’s veterans. Someone shouted for grain.
 
 “They will come round,” Casca said.
 
@@ -33,7 +33,7 @@ Brutus watched a knot of women shove a knot of men and had his first thought of 
 
 A runner brought nonsense: Antony dead; Antony marching; Lepidus burning houses; Cicero already writing the age.
 
-“Lepidus has a legion on the Tiber island,” Cassius said, without turning round. “Any rumour about him will find a buyer.”
+“Any rumour about Lepidus will find a buyer,” Cassius said, without turning round.
 
 “Cicero is writing the age?” Casca said. “Already?”
 
@@ -96,7 +96,7 @@ Antony looked at him. He wanted it too. He could feel in his arms how much he wa
 
 “They killed him,” Pacuvius said.
 
-“I noticed.” Antony heard his own voice come out flat, and did not know where the rest of it had gone. “They also left me alive. That was their first gift. I am not going to repay it by becoming their excuse.”
+“I noticed.” It came out flat, and Antony did not know where the rest of his voice had gone. “They also left me alive. That was their first gift. I am not going to repay it by becoming their excuse.”
 
 “They left you alive because they could not hold you,” Pacuvius said.
 

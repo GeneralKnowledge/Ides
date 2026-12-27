@@ -47,13 +47,13 @@ Cicero had walked over from his own house along the shore to return the boy’s 
 
 “Neither will I,” Cicero said lightly, as if it were a matter of taste.
 
-Octavian, alone for a stolen moment on the terrace, shook once, hard. Then he stopped shaking and flattened both palms on the rail until the pale band on his finger stopped moving. He practised the name under his breath, wrong once, then closer. *Gaius Julius Caesar.* A lawyer would tack the old family on the end, *Octavianus*, so the papers showed which house the son had come out of. He left it off. Nobody calling him Caesar from a doorway was going to add it. Agrippa found him there.
+Octavian, alone for a stolen moment on the terrace, shook once, hard. Then he stopped shaking and flattened both palms on the rail until the pale band on his finger stopped moving. He practised the name under his breath, wrong once, then closer. *Gaius Julius Caesar.* A lawyer would tack the old family on the end, *Octavianus*, so the records showed which house the son had come out of. He left it off. Nobody calling him Caesar from a doorway was going to add it. Agrippa found him there.
 
 “I almost said it first,” Agrippa murmured. “Shadow. Old habit.”
 
 “Break it,” Octavian said. Then, quieter, and not looking at him: “You may call me late to drill. Not that.”
 
-Agrippa’s mouth twitched. “Late to drill, then, Caesar.” He stood within reach and didn’t look away.
+Agrippa nodded. “Caesar.” He stood within reach and didn’t look away.
 
 That evening they walked the villa’s outer path where the gardeners had gone in. There were ordinary noises: sea, a dog, someone’s dinner argument about fish. Octavian counted them out of habit. Agrippa kicked a loose stone and watched it roll.
 
@@ -153,7 +153,7 @@ The praetor’s eyes went over the crowd the way a steward’s go over a store-r
 
 Antony received him three days later in Pompey’s gardens, out past the theatre on the Campus side, and made him wait at the gate long enough for the waiting to say what Antony would not.
 
-“Pompey’s gardens,” Agrippa said at the gate, looking at the gilded finials. “Pompey’s statue in the Curia. Pompey’s house on the Carinae.” He kicked a pebble off the step. “He collects Pompey.”
+“Pompey’s gardens,” Agrippa said at the gate, looking at the gilded finials. “Pompey’s statue in the Curia. Pompey’s house on the Carinae.” He kicked a pebble off the step.
 
 Octavian did not answer. Gate slaves had ears and wanted supper.
 
@@ -179,9 +179,9 @@ Antony’s eyebrows went up. He had good eyebrows for it. “With what?”
 
 Octavian found that he was standing with his weight on one hip and a hand loose at his side, as the consul stood when he stood, and he set both feet square again. He did not know how long he had been copying the man. Long enough for the friends to see it, perhaps. He bowed the exact depth owed a consul by a private citizen, no more, and went out past the gate slaves into the evening.
 
-“That went well,” Agrippa said on the road back, which was the nearest Agrippa came to a joke.
+“He kept you at the gate an hour,” Agrippa said on the road back.
 
-“It went,” Octavian said. “He told me what he has. A treasury and a laugh. Now I know what I have.”
+“He told me what he has,” Octavian said. “A treasury and a laugh. Now I know what I have.”
 
 At Philippus’s town house that night the lamps burned late. A banker’s freedman sat at the table with tablets: the Velitrae land, a house, a share in a Campanian vineyard that had come down through the Octavii, a list of slaves with their trades beside their names. Atia came in with a box under her arm and set it on the table without a word, and Octavian understood that the box was her jewels and that she had brought them herself so that no slave could be blamed for carrying them.
 

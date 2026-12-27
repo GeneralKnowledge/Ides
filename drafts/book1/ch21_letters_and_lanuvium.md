@@ -122,13 +122,11 @@ The news of the column reached Puteoli on the last day of April, and Cicero read
 
 *O my wonderful Dolabella*, he wrote to Atticus. *I call him mine now. Before, believe me, I had my doubts.* The Rock, the crosses, the column down, the paving swept: a consul doing at last what a consul was for. He wrote that the boy, meaning Dolabella, not the other one, had done more for the Republic in one afternoon than all of them since the Ides. He wrote that it seemed to him the tyrant was really dead now, for the first time.
 
-“He still owes you the dowry,” Tiro said, from the door.
+Dolabella still owed him the dowry. Dolabella had married Tullia when she was twenty-eight and still hopeful, and been unfaithful to her before the wedding wreaths were dry, and divorced her in the end when she was carrying his child. She had died of the child at Tusculum fourteen months ago, in February. Cicero had built a shrine for her in his head and never built it in stone. The dowry had been paid back in two instalments of three, and the third was overdue, and Dolabella wrote charming letters about it.
 
-Cicero did not look up. Dolabella had married Tullia when she was twenty-eight and still hopeful, and been unfaithful to her before the wedding wreaths were dry, and divorced her in the end when she was carrying his child. She had died of the child at Tusculum fifteen months ago, in February. Cicero had built a shrine for her in his head and never built it in stone. The dowry had been paid back in two instalments of three, and the third was overdue, and Dolabella wrote charming letters about it.
+He was her husband. He was the consul. He had pulled down the column. Those were three different facts, and Cicero was only writing about one of them.
 
-“He was her husband,” Cicero said. “He is the consul. He pulled down the column. Those are three different facts, Tiro, and I am only writing about one of them.”
-
-Tiro went away. Cicero finished the letter, and read it over, and liked it, and sent a copy of the best paragraph to Dolabella himself, with warm congratulations, because it was always well to be generous to a consul.
+He finished the letter, and read it over, and liked it, and sent a copy of the best paragraph to Dolabella himself, with warm congratulations, because it was always well to be generous to a consul.
 
 Then he sat a while with the sea going on below him, and thought about Tullia in her wedding veil, laughing at something the young man said, and found he could not remember what it was.
 
@@ -150,7 +148,7 @@ The Senate’s letter lay on the study table, moved by Antony, sealed in the Sen
 
 Brutus walked the same garden paths until the gravel knew his sandals. Clients came to whisper loyalty and left before dusk. Rome was as far out of reach as Alexandria, and came to him only as rumour. A steward reported which roads still carried Antonian veterans like dust that refused to settle. Brutus thanked him by name.
 
-“They call you immortal in the same breath they ask you to be quiet,” Porcia said. “They call the boy temporary in the same breath they price his paper. Neither compliment is meant for your safety.”
+“They call you immortal in the same breath they ask you to be quiet,” Porcia said. “They call the boy temporary in the same breath they price his debts. Neither compliment is meant for your safety.”
 
 “Peace requires quiet,” Brutus said.
 

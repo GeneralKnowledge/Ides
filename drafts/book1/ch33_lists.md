@@ -64,7 +64,7 @@ Antony let him finish. Then he took a piece of the bread nobody had been eating.
 
 They rose at dusk with the name still on the wood.
 
-On the second day Octavian came back to it with a better argument, the one he had lain awake building: that the three of them needed the Senate’s face for a year at least, and that Cicero was the face. Antony heard it out and said it was a good argument and that Cicero would have made it better. Lepidus said nothing at all. Octavian came back a third time after the noon bread, and heard his own voice go thin on the same sentences, and knew before Antony moved that he had already lost and was only making Antony wait to say so.
+On the second day Octavian came back to it with a better argument, the one he had lain awake building: that the three of them needed the Senate’s face for a year at least, and that Cicero was the face. Antony heard it out and said it was a good argument and that Cicero would have made it better. Lepidus said nothing at all. Octavian came back a third time after the noon bread, and the same sentences came out thinner, and he knew before Antony moved that he had already lost and was only making Antony wait to say so.
 
 On the third morning Antony brought the price.
 
@@ -178,7 +178,7 @@ She poured. Her hand did not shake, which surprised her.
 
 “Then the steward knows something.” He set the cup down and went back to the tablet, and Nysa saw that there were no figures on it, only the same line of wax smoothed over and over with the flat of the stylus.
 
-She stood by the brazier because there was nowhere else to stand. In the Carinae kitchen they had read the edict out, one of the boys who could read, standing on a bench while the cook stirred. Twenty-five thousand denarii for a head. A slave, ten thousand, with his freedom and his master’s citizenship. Informers the same. Nysa was not a slave. She had worked out, without wanting to, what *informers the same* would be for a freedwoman who knew which back room held a consular. She had worked it out on the walk down the lane, and she had carried the number the rest of the way like a coin held under the tongue.
+She stood by the brazier because there was nowhere else to stand. In the Carinae kitchen they had read the edict out, one of the boys who could read, standing on a bench while the cook stirred. A slave who killed, ten thousand, with his freedom and his master’s citizenship. Informers the same. Nysa was not a slave. She had worked out, without wanting to, what *informers the same* would be for a freedwoman who knew which back room held a consular. She had worked it out on the walk down the lane, and she had carried the number the rest of the way like a coin held under the tongue.
 
 Julia came in and sat on the only other stool. “He has eaten nothing,” she said to Nysa, as if Lucius were a child or a dog. “Bread. Then wine.”
 

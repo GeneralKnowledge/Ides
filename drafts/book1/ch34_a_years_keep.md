@@ -102,7 +102,7 @@ Hordeonius sat very still on his stool. “Why?”
 
 He knew. He knew before Sosia said the rest, the way a man knows the figure at the bottom of a column he has been adding for a year. But Sosia said it anyway, because Sosia liked the sound of other men’s debts.
 
-“In the spring,” Sosia said, “when the Senate voted her husband an enemy and every creditor in Rome came at her with paper. She’d bought an estate on terms, remember? And the terms came due the week he lost Mutina. Atticus went to court with her. Stood surety. Lent her the money for the estate himself, no interest, no contract.” He chewed. “Everybody on the Janus called in her paper that month. Everybody.”
+“In the spring,” Sosia said, “when the Senate voted her husband an enemy and every creditor in Rome came at her with her own notes of hand. She’d bought an estate on terms, remember? And the terms came due the week he lost Mutina. Atticus went to court with her. Stood surety. Lent her the money for the estate himself, no interest, no contract.” He chewed. “Everybody on the Janus called in her paper that month. Everybody.”
 
 “Everybody,” said Hordeonius.
 

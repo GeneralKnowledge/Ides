@@ -42,8 +42,6 @@ A centurion called Cornelius told it at the pay line. He was a broad, slow man w
 
 The pay line roared. Octavian, at the chest, kept his face still and his fingers on the lid. He had not told Cornelius to say it. He had not told him not to.
 
-“Well,” said Agrippa, under the noise. “That’s the letter answered.”
-
 They crossed the little river at the border of Italy late in July, with the eight legions behind them. Octavian rode ahead with the picked cohorts. The water was low, the colour of weak wine, and the horses did not need to swim. He had expected to feel something at it, because it was the same river, and men in the column were already saying so to each other, *his father’s river*, as if it had been in the will with the gardens. He felt his horse’s shoulder shift under him on the stones. He felt the sun on the back of his neck. On the far side he reined in and let the cohorts go past, and watched the faces, and found that the men felt it for him, and that this was more use.
 
 The Senate sent envoys to meet him on the road with money. Two days later it sent riders after the envoys to take the money back, because two legions had landed from Africa and the fathers had found their courage again. Octavian heard both pieces of news in one evening, and laughed for the first time in a month, and could not stop until Agrippa put a cup in his hand.
@@ -120,9 +118,9 @@ Agrippa had counted. He said six, and then six. He said it was a hot summer and 
 
 “Which is it?” Octavian asked.
 
-“Both, I should think.” Agrippa looked at the sky, which was empty now. “That’s the art.”
+“Six,” Agrippa said. “And six.” He looked at the sky, which was empty now.
 
-Octavian looked at the empty sky a moment longer than he meant to. He would not correct them.
+Octavian looked up a moment longer than he meant to. He would not correct them.
 
 He felt sick after the count, stomach, not omen. A taste of metal rose; he swallowed it and kept his fingers on the chest lid until the shake stopped. Twelve lictors shouldered the bound rods and walked ahead of him, and men stepped out of the street for the rods before they looked to see whose face came behind. A herald stumbled over *consul* and *nineteen* in the same breath, as if the two words had never met. Octavian let him find his way to the end.
 
@@ -184,7 +182,7 @@ They finished dinner. Plancus was charming for the rest of it, and they walked o
 
 “You owe me your legions.”
 
-“I owe the Republic my legions,” said Plancus. “I am trying to work out where it is.”
+“I owe the Republic my legions,” said Plancus, and went on looking at the river.
 
 He did not send word first. Decimus woke one morning in September before light because his horse was restless, and went up on the bank of the camp ditch with his cloak over his shoulders, and saw that the higher ground by the river was moving. Plancus’s camp was being struck, not in haste, cohort by cohort, the eagle of the first legion already out in front of its column on the road to the bridge across the Isara.
 

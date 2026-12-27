@@ -18,7 +18,7 @@ Outside Mutina, in the first winter of the siege, Antony’s lines ran right rou
 
 It looked like snow and did not snow. A herald’s voice cracked on a title. Someone on Antony’s side laughed and was glared quiet. Pacuvius waited two spear-lengths back with the patience of a man who preferred storm to grammar. On Decimus’s side an aide held a tablet of Antony’s demands that had already been refused twice in writing.
 
-Antony came on foot the last stretch, body first, cloak open enough to show he was not hiding a sword he intended to use *yet*. Decimus came with clean hands and dirty boots.
+Antony came on foot the last stretch, body first, cloak open enough to show he was not hiding a sword he intended to use *yet*. Decimus came in dirty boots, with mud to the ankle.
 
 “Last talk,” Antony said, not loudly. “Yield Mutina. Keep your skin. I take the province the consul needs. You take a road south that isn’t a grave.”
 

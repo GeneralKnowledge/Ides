@@ -47,7 +47,7 @@ Brutus found him in the courtyard, where one pot of herbs was still unbroken. Th
 
 “Antony means to have it.”
 
-“Then he will have to come and ask. You have Macedonia on Caesar’s paper and Cassius has Syria. Go and sit in them. Somebody ought to hold a road in Italy.”
+“Then he will have to come and ask. You have Macedonia by Caesar’s acts and Cassius has Syria. Go and sit in them. Somebody ought to hold a road in Italy.”
 
 “They killed Helvius Cinna in the street. For his name. He wrote verses, Decimus. If they will do that,” and he looked at the place where the door had been.
 

@@ -93,7 +93,7 @@ It was a long while after it was light that Phileros came to say that Decimus Br
 
 ---
 
-# SC-35c: A Friend with a Schedule
+# SC-35c: A Friend at the Door
 
 POV: Decimus
 Date / place: Morning 15 March 44, about the third hour · Domus Publica atrium (DP-ATR) → vestibule

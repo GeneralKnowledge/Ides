@@ -208,7 +208,7 @@ Tiro stopped. The lamp at the far end of the table was smoking and he reached ou
 
 “Yes, master.”
 
-“I mean it.” Cicero heard his own voice and was surprised by it; it had come out sharp, almost angry, as if Tiro had contradicted him. “You think I say it because it scans. It does scan. I worked on it for two days so that it would. But I mean it. Both things.” He sat down. He had not meant to sit. “There is nobody left in my house, Tiro, who would mind very much. My brother has his own troubles, and my son is in Athens being a disappointment to philosophy. And the one who would have minded…”
+“I mean it.” It came out sharp, almost angry, as if Tiro had contradicted him. “You think I say it because it scans. It does scan. I worked on it for two days so that it would. But I mean it. Both things.” He sat down. He had not meant to sit. “There is nobody left in my house, Tiro, who would mind very much. My brother has his own troubles, and my son is in Athens being a disappointment to philosophy. And the one who would have minded…”
 
 He did not finish. Tiro did not ask him to. It was twenty months since Tullia, and there were still days when Cicero walked into a room in this house to tell her something.
 

@@ -58,7 +58,7 @@ Tiro read it back. *Thank him.*
 
 Cicero had written that phrase a hundred times since Pharsalus, to a hundred men, and had always meant it kindly. He heard it now in his own voice, read out by a freedman, and thought of Ligarius on a quay in Africa with the letter in his hand: a proud man, a stubborn one, who had refused to come in when the others came in and had stayed in Africa out of something that was not quite courage and not quite sulk. He would come home now. He would walk into the Forum where his brothers had knelt in black, and every man he met would know that his life was a gift, and whose, and who had begged for it in the most beautiful Latin anyone had heard in years.
 
-*Men come nearest to the gods when they give other men their lives.* It had been the best sentence of the morning. Cicero saw, too late to unsay it, that it was also a bill.
+*Men come nearest to the gods when they give other men their lives.* He had said it that morning, and they had cheered it.
 
 “Leave it,” he said. “Seal it as it is.”
 
@@ -67,6 +67,7 @@ Tiro sealed it. Cicero sat down at last, and found he was tired in a way that ha
 ---
 
 ## Continuity
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** last epiphany cut: the “also a bill” sentence goes; Cicero remembers only that they cheered the sentence.
 - **Knows / learns:** Cicero pleads for Q. Ligarius, a Pompeian officer still in Africa, before Caesar in the Forum (late 46). Caesar’s remark beforehand (“Ligarius is a bad man and an enemy”), Tubero prosecuting, the brothers in black. Cicero asks a father, not a court; Pharsalus; Caesar changes colour and drops the tablet; acquittal (Plut. *Cic.* 39; *Pro Lig.* 37–38: mercy the most loved virtue; men nearest the gods when they give men their lives). The letter to Ligarius: “Thank him.” Cicero hears the sentence as a bill.
 - **Plants → pays:** Ligarius’s pardon as debt (Ch 7 “lives under it like a roof he thinks is rotten”; Ch 8; Ch 13 sickbed); Cicero’s accommodation (Ch 6). Former SC-04 (Hordeonius, peace rates) cut 2026-10-24; Spain and Sextus (FS11) enter in Ch 4 SC-05/SC-06.
 - **Must not:** no Ligarius POV (he is not in Rome); Cicero does not foresee the Ides.
