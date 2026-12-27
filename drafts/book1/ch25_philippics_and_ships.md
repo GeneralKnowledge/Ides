@@ -180,7 +180,7 @@ Atticus had sent the draft back with little blobs of red wax stuck in the margin
 
 There were eleven of them. Cicero had counted them twice. He had the roll open across the table in the study at Puteoli with a lamp at each end, and the shutters closed against the bay, though there was nothing on the bay at this hour but a fishing boat or two and the lights of Misenum across the water; and he went down the roll from blob to blob, reading what he had written and what Atticus had thought of it.
 
-At the passage about Fulvia, a blob. At the passage about Antony being sick in the Forum, the morning after a wedding, in front of the whole Roman people, into his own lap: a blob, and beside it in Atticus’s small, tidy hand, *true, and therefore unforgivable*. At the passage about Antony’s debts, and the house of Pompey, and the auction that had never been paid for, a blob. At the passage which said that the young Caesar, and not the consul, was the man the Republic had to thank for its legions, a blob and the single word *premature*.
+At the passage about Fulvia, a blob. At the passage about Antony being sick in the Forum, the morning after a wedding, in front of the whole Roman people, into his own lap: a blob, and beside it in Atticus’s small, tidy hand, *true, and therefore unforgivable*. At the passage about Antony’s debts, and the house of Pompey, and the auction that had never been paid for, a blob. At the passage about the Lupercalia, the consul of the Roman people naked and oiled and drunk on the Rostra holding out a crown, a blob and the single word *witnesses*.
 
 “Sicca agrees with him,” Tiro said, from the corner, where he was mending a pen. “About the vomiting. He says it is the kind of thing a man forgives in a speech and remembers in a proscription.”
 
@@ -214,7 +214,7 @@ He did not finish. Tiro did not ask him to. It was twenty months since Tullia, a
 
 On the shelf behind him, where he could see it if he turned his head, was the copy of the first speech that had come back to him at the beginning of the month. A packet he had sent to a man in Capua, returned without a word, the seal broken and pressed down again badly with a thumb, and across the top margin a single deep line scored into the wood with the point of a knife. He had kept it. He had not been able to think what else to do with it.
 
-He took the blobs of red wax off the margin of the roll, one by one, with his thumbnail. He took them all off. He took out the passage about the vomiting, because Sicca was right and it was beneath him, and the line about Fulvia’s first husband, because it was not true. The rest he left. He left the house of Pompey and the debts and the young Caesar, and the swords of Catiline, and the body offered gladly. He laid the eleven little red blobs in a row along the edge of the table, as a child lays out pebbles.
+He took the blobs of red wax off the margin of the roll, one by one, with his thumbnail. He took them all off. He took out the passage about the vomiting, because Sicca was right and it was beneath him, and the line about Fulvia’s first husband, because it was not true. The rest he left. He left the house of Pompey and the debts and the Lupercalia, and the swords of Catiline, and the body offered gladly. He laid the eleven little red blobs in a row along the edge of the table, as a child lays out pebbles.
 
 “Tell Atticus I have taken his advice,” he said. “In two places. He will know which.”
 
