@@ -53,9 +53,9 @@ The table went still the way a table does when a tray drops. Everyone looked at 
 
 “I only ask because it seems a great deal of effort.”
 
-Sextilius turned a laugh into a cough and made the cough the wine’s fault. Aebutius, who was grey and a senator, wiped his fingers and took the room back, as men of his age did. “A philosopher keeps working to the end. It is the one thing they share with bores.”
+Sextilius turned a laugh into a cough and made the cough the wine’s fault. Aebutius, who was grey and a senator, wiped his fingers and took the room back, as men of his age did. “A philosopher keeps working to the end. Plato says so somewhere. Or Socrates does, in Plato.”
 
-The laugh came, relieved and too loud. The host let it run exactly as long as it was useful.
+The laugh came anyway, relieved and too loud, because he was grey and a senator. The host let it run exactly as long as it was useful.
 
 “Caesar put it better,” he said. “When the news reached him, he said he grudged Cato his death, since Cato had grudged him the sparing of his life.”
 
@@ -93,7 +93,7 @@ Sextilius leaned in, wine-bright, while Aebutius explained the *Phaedo* to Tetti
 
 The host’s smile did not change. He had heard. Of course he had. “We notice gardens and grain,” he said. “Alexandria’s gossip is not a clause until someone seals it.”
 
-Aebutius had not been listening. He had finished with the *Phaedo* and wanted a new subject, and he pointed a grape at Cassius. “Our friend is an Epicurean now, did you know? Gods who take no interest in us. Pleasure in moderation. It must save a fortune on sacrifices.”
+Aebutius had not been listening. He had finished with the *Phaedo* and wanted a new subject, and he pointed a grape at Cassius. “Our friend is an Epicurean now, did you know? Gods who take no interest in us. Pleasure in moderation. I never saw the sense in it myself.”
 
 “It saves on gratitude,” Cassius said.
 
@@ -134,6 +134,7 @@ He read the sentence back. It was true. It sounded like a man thanking his chain
 ---
 
 ## Continuity
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Aebutius made pompous rather than witty (Plato misattributed; no sacrifice joke).
 - **Cast:** the host (a climber who did well out of Africa; invented occasion, not a documented banquet); Sextilius, given Caesar’s Spanish staff place in a toast; Tettius, country cousin, asks about Cato; Aebutius, grey senator, teases Cassius’s Epicureanism (“It saves on gratitude”; cf. Cic. *Fam.* 15.16–19).
 - **Knows / learns:** Cassius wanted the Spanish staff place (Caesar left for Spain late 46), never asked, and pays “I digest” to keep his couch. Thapsus and Africa reach the table only as an unpaid mule-train and Aebutius’s mules. The queen, the child and the Transtiberim lodging are rumour only (a painter’s invoice, Egyptian blue); the lodging is newly public.
 - **Plants → pays:** Caesar’s grudge-death line and Tettius’s Cato question play against the prologue; Sextilius’s physician lines pay Cleanthes; the table’s Cato carries into Ch 2 street weather. Close: Cassius drafts to Cicero his Jan 45 line, rather the old clement master than a new cruel one (*Fam.* 15.19), scrapes it, and the scene ends on his writing it again. Whether and when it is sent is left to the letters.

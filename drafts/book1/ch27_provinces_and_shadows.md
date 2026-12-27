@@ -63,14 +63,14 @@ In the morning the ranks filed past the pay-tables and took the hundred apiece. 
 POV: F3 Laberius · Casilinum, on the Volturnus near Capua · Canon: T9 · T4
 Date / place: October 44 · the town square at Casilinum; a pay-table
 Canon refs: Cic. *Att.* 16.8 · App. *BC* 3.40
-Info ENTER: Twine unmoved since Munda; “When the shadow learns to feed us” · EXIT: Takes the boy’s five hundred because the clerk can find his plot; twine still unmoved
+Info ENTER: Twine unmoved since Munda; “When the shadow learns to feed us” · EXIT: Gaius enrols first; Laberius, who came to look, takes the boy’s five hundred because the clerk can find his plot and because Gaius has; the scar-lipped veteran is Marcus Fadius; twine still unmoved
 Overhear risk: Colony square
 
 ---
 
 The boy came to Casilinum himself, which nobody had expected.
 
-Laberius had walked over from the colony because Vibius said Caesar’s boy was paying old soldiers to follow him, five hundred denarii a man, more than two years’ pay, and Vibius was usually right about money and wrong about everything else. The square by the Volturnus bridge was full of men who had been told the same thing. Some had come on mules. One had come on a crutch. The boy stood on the steps of a temple with a cloak too warm for the day, thinner than his name, with a big young man at his shoulder who did the looking for both of them.
+Laberius had walked over from the colony with Gaius and Vibius because Vibius said Caesar’s boy was paying old soldiers to follow him, five hundred denarii a man, more than two years’ pay, and Vibius was usually right about money and wrong about everything else. Laberius had come to look. He had told Gaius so on the road, twice, and Gaius had said yes, and gone on talking about what a man could buy at Capua for five hundred: a mule, a roof, a share in a wine shop, a wife. The square by the Volturnus bridge was full of men who had been told the same thing. Some had come on mules. One had come on a crutch. The boy stood on the steps of a temple with a cloak too warm for the day, thinner than his name, with a big young man at his shoulder who did the looking for both of them.
 
 He made a short speech. It was a bad speech. He said *my father* four times, and *what is owed* twice, and he did not tell a single joke. The men listened the way men listen to a paymaster, which is to say for the number.
 
@@ -83,6 +83,10 @@ The scar-lipped veteran from the colony forum in the spring was standing three m
 “Five hundred’s a number,” Laberius said to Vibius. “Brundisium will have heard it. Antony will say six.”
 
 “Antony said one,” Vibius said. “Ask the sailors.”
+
+Gaius was already moving. Laberius saw him go, pushing through the crowd toward the awning by the bridge with his burned hand held up in front of him like a man carrying a lamp, the first of all of them, and by the time Laberius had got as far as the edge of the awning Gaius was at the left-hand table giving his name.
+
+Laberius stopped. He had come to look. He had the twine and the beans and the treasury man’s auction and a field that would be his when the stones went in, and he had walked over the bridge meaning to walk back over it with nothing in his belt. Gaius turned round from the table with the bag in his good hand and grinned at him, and lifted it, so that he could see the weight.
 
 There were three pay-tables under an awning by the bridge, and a clerk at each with the colony rolls open in front of him, the surveyor’s rolls, the ones with the plots marked in a neat hand. Laberius had not seen those rolls since a surveyor had read his name from one at Munda’s end and tied his twine. He had thought they lived in a cupboard in Rome where the dead man’s clerks kept them.
 
@@ -100,17 +104,21 @@ Laberius looked at the date. He looked at the column where his name sat in someo
 
 He made his mark.
 
-The bag the clerk counted out to him weighed about what a full water-skin weighed on the march. He felt it pull on his belt. Vibius, at the next table, was laughing for no reason with a bag in each hand, one of them borrowed off a man who had not enrolled.
+At the next table the scar-lipped veteran was giving his name to the third clerk, and Laberius heard it for the first time, after a funeral and a colony forum and half a year of nodding: “Marcus Fadius. The Tenth. Thapsus, Munda.” It was an ordinary name. Laberius did not know why he had thought it would be anything else.
 
-On the walk back over the bridge the scar-lipped veteran fell in beside him.
+The bag the clerk counted out to him weighed about what a full water-skin weighed on the march. He felt it pull on his belt. Vibius, at the next table, was laughing for no reason with a bag in each hand, one of them borrowed off a man who had not enrolled. Gaius was standing in the sun by the bridge with his, waiting for him, as he had waited at Munda for Laberius to finish with his boot.
 
-“Feeds us now, the shadow,” the veteran said.
+On the walk back over the bridge Fadius fell in beside him.
+
+“Feeds us now, the shadow,” Fadius said.
 
 “Pays us,” Laberius said. “It isn’t the same.”
 
 “Tastes the same.”
 
-“Ask me when he wants something for it,” Laberius said. The twine near Capua had not moved, and would not move tonight, and he knew it. He held the bag against his hip with one hand all the way home anyway.
+“Ask me when he wants something for it,” Laberius said.
+
+Gaius, on his left, was talking about the mule. He had settled on the mule. A good one, a Reate mule, with a back like a table, and when they came home from wherever the boy was taking them he would put Laberius on it and lead him out to the twine like a magistrate. Laberius let him talk. The twine near Capua had not moved, and would not move tonight. He held the bag against his hip with one hand all the way home, and with the other, once or twice on the road when the crowd pushed, he put out a hand and found Gaius’s shoulder, to know where he was.
 
 ---
 
@@ -237,7 +245,7 @@ Decimus did not wait to be caught on the open plain. He took his legions into Mu
 
 “Which army?” the spokesman said. “Rome’s busy writing.”
 
-“Next year’s,” Decimus said. “On the Kalends the consulship leaves Antony’s hands. Caesar named the next two before he died. Aulus Hirtius, who writes better than he rides and has been sick since spring. Gaius Vibius Pansa, who governed provinces for Caesar and can get farm boys into armour faster than most men get senators into a vote. Letters can’t raise legions. Consuls can, and lead them. Those two are the only swords the Senate owns.”
+“Next year’s,” Decimus said. “The new consuls. Hirtius and Pansa.”
 
 “Hirtius and Pansa.” The spokesman worked it through aloud. “Caesar’s men. Coming to get Caesar’s…” He stopped. “Coming to get you out.”
 
@@ -257,6 +265,10 @@ Later he walked the wall and smelled snow coming. At the north gate he tried a h
 - **Plants → pays:** Ch 24 “which purse still dates dirt” and “when the shadow learns to feed us”; Ch 30 “had not moved the twine”; Lepidus joins Antony (Ch 31), the Bononia table (Ch 33).
 - **Must not:** no Cleopatra scene; no omniscient betrayal by Plancus.
 - **Decisions:** 2026-10-23 (Reuben, T9): SC-70a–c added; the chapter is no longer single-POV.
+
+## Continuity: full revision 2026-12-27 (independent review C1, B5, B13, O5)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** 27.4 Hirtius/Pansa exposition reduced to the names.
+- SC-70b: Gaius comes with Laberius and Vibius and enrols first; Laberius, who came only to look, follows him (the choice costs him: he goes to the war for the man on his left, and Ch 30 pays it). The scar-lipped veteran gives his name at the table, Marcus Fadius of the Tenth (Ch 38). Gaius plans a Reate mule.
 
 ## Voice pass 2026-11-11
 - **Decisions:** SC-70 heavy edit: the envoy’s and courier’s epigrams and the “key in his chest” image cut; the spokesman asks “And the rest?”; Decimus’s letter to Cicero has “the figures rounded up” (pays Ch 28).

@@ -102,7 +102,7 @@ Hordeonius sat very still on his stool. “Why?”
 
 He knew. He knew before Sosia said the rest, the way a man knows the figure at the bottom of a column he has been adding for a year. But Sosia said it anyway, because Sosia liked the sound of other men’s debts.
 
-“In the spring,” Sosia said, “when the Senate voted her husband an enemy and every creditor in Rome came at her with paper. She’d bought an estate on terms, remember? And the terms came due the week he lost Mutina. Atticus went to court with her. Stood surety. Lent her the money for the estate himself, no interest, no contract.” He chewed. “Everybody on the Janus called in her paper that month. Everybody.”
+“In the spring,” Sosia said, “when the Senate voted her husband an enemy and every creditor in Rome came at her with her own notes of hand. She’d bought an estate on terms, remember? And the terms came due the week he lost Mutina. Atticus went to court with her. Stood surety. Lent her the money for the estate himself, no interest, no contract.” He chewed. “Everybody on the Janus called in her paper that month. Everybody.”
 
 “Everybody,” said Hordeonius.
 
@@ -233,5 +233,6 @@ Calenus did remember, now. He went out and shut the door on the draught, and wal
 - **Must not (T11):** Calenus is not a hero (he is Antony’s friend throughout); Varro’s later fate not narrated.
 
 ## Continuity audit 2026-11-11
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** “with paper” → “her own notes of hand” (O9).
 - **Decisions:** SC-85b and SC-85c dated late Nov 43 (the lists go up late November; SC-85d has Antony arrive before Cicero’s death on 7 Dec).
 - **Dramatic revision 2026-11-25 (P2):** Varro's line now his own (books, a cup) instead of a banker's (“cheaper to take the owner off the books”); Hordeonius's four maxims on Atticus's kindness cut to two sentences.

@@ -109,14 +109,14 @@ At the end of the table a clerk had the day’s tablet open and had not yet foun
 POV: F4 Hordeonius · Rome
 Date / place: Nov 42 · an ownerless shop, Rome
 Canon refs: SIDE-1b OPEN-0 · FS10
-Info ENTER: Philippi news by courier · EXIT: Visellius unsolved; he burns the copies; land question open
+Info ENTER: Philippi news by courier · EXIT: Paconius dead at Philippi; Visellius known, not proved; he burns the copies; land question open
 Overhear risk: None
 
 ---
 
 The courier said *Philippi* as if it were a receipt.
 
-Hordeonius was in a shop that no longer had an owner, pricing shelves for an auction the lists had paid for. Two Liberators dead. Antony to the East. The boy to Italy and the veterans. He wrote it down in the column where he kept weather.
+Hordeonius was in a shop that no longer had an owner, pricing shelves for an auction the lists had paid for. Two Liberators dead. Antony to the East. The boy to Italy and the veterans. The courier had a list of the other dead as well, officers, read out quickly from a scrap, and somewhere in the middle of it, in Brutus’s line on the first day, a cohort commander called Titus Paconius. Hordeonius wrote it down in the column where he kept weather.
 
 He turned back a leaf for a clean line, and his thumb found his own hand instead: *Calenus’s steward: lent*, and under it, in cipher, *Clean*, and behind both an old man with ink on his fingers who was still alive somewhere in Italy, writing. He thought of Visellius on his floor, and of the copies he had taken that no magistrate had ever asked for. No one had solved Visellius. Civil war did not keep a magistrate free for a moneylender’s throat.
 
@@ -124,7 +124,7 @@ Last winter a woman of Fulvia’s, the one who counted the mistress’s silver, 
 
 He left the tablet open on the counter and went home by the Janus, where Bucco’s stool was back in its old place with a queue of veterans in front of it, men with land coming to them and nothing yet to eat it with.
 
-That night he took the Visellius copies out of the strongbox, from under the good leases, where they had lain for nearly three years. Two hands still pulled across the wax, one toward Basilus’s circle and one toward Bucco. Basilus was past asking: his own slaves had killed him in the year of Mutina, for cruelties that had nothing to do with a freedman’s son. Bucco was lending to the triumvirs’ soldiers against their acres, and the magistrates who might once have asked about a throat now dined with his clients.
+That night he took the Visellius copies out of the strongbox, from under the good leases, where they had lain for nearly three years. Two hands still pulled across the wax, one toward Basilus’s circle and one toward Bucco. In the drawer under his board, wrapped in a scrap of linen, were four little broken seals with a bird on the rim of a horn. Paconius was past asking. So was Basilus: his own slaves had killed him in the year of Mutina, for cruelties that had nothing to do with a freedman’s son. Bucco was lending to the triumvirs’ soldiers against their acres, and the magistrates who might once have asked about a throat now dined with his clients.
 
 He could sell the copies to Bucco, who would pay well and remember the seller. He could carry them to a praetor and be thanked, and then visited. Or he could keep them, and go on being the one man in Rome who knew which way the wax pulled, which was what he had been since the Nones of that March.
 
@@ -132,7 +132,7 @@ Sosia found him at the brazier.
 
 “That’s the Visellius wax.”
 
-“It was,” Hordeonius said. He held the first tablet to the coals until the marks ran, and then the second, and watched both hands go to one smooth skin of wax. He still did not know which of them had opened the throat. He found he did not need to know that to decide nobody would be paid for it.
+“It was,” Hordeonius said. He held the first tablet to the coals until the marks ran, and then the second, and watched both hands go to one smooth skin of wax. He could not have proved whose hand had opened the throat, or paid for it, and now he never would. He found he did not need to prove it to decide that nobody else would be paid for it.
 
 “He paid on the Kalends,” Sosia said.
 
@@ -264,7 +264,7 @@ Laberius looked at it, past his own feet in Gaius’s boots, which had been reso
 
 The farmer was standing in the beans.
 
-He had come out of the house at the end of the field when he saw the surveyor’s party on the track, and walked down between the rows, not fast, and stopped a little way off with his hands hanging at his sides. A man of fifty or so, brown, square, in a tunic with the sleeves torn off. Behind him at the house door a woman with a child on her hip, and two more children holding her skirt, and an old man sitting on a bench in the sun who did not get up.
+He had come out of the house at the end of the field when he saw the surveyor’s party on the track, and walked down between the rows, not fast, and stopped a little way off with his hands hanging at his sides. Aulius, browner than he had been, square, in a tunic with the sleeves torn off. Behind him at the house door a woman with a child on her hip, and two more children holding her skirt, and an old man sitting on a bench in the sun who did not get up.
 
 “This is the plot,” said the freedman, reading. “Sextus Laberius Cordus, centurion, discharged. Fourth line from the Volturnus road. From the boundary stone to the second stake, thence along the line to the ditch. Marked after Munda, and confirmed.” He looked up. “Is that right?”
 
@@ -272,7 +272,7 @@ He had come out of the house at the end of the field when he saw the surveyor’
 
 The surveyor set up his groma by the boundary stone and squinted along it. His men ran the chain out. It went along the twine, more or less, and then straight on through the beans, because the twine had been laid by a clerk in a hurry four summers ago and the surveyor’s chain had been laid by a surveyor. Where the chain went the surveyor’s boy drove a new stake, a clean white one, through a row of beans, and the farmer watched it go in and did not move.
 
-“This land belongs to Gnaeus Aulius,” the farmer said. He said it to the freedman, not to Laberius. “My father bought it from the man who had it before the war. I have the tablet. I can show you the tablet.”
+“This land belongs to Gnaeus Aulius,” the farmer said. He said it to the freedman, not to Laberius. “My father worked it forty years for the man who had it before the war. I bought it from the treasury when they sold his farms, at the spear, in the Forum. I have the tablet. I can show you the tablet.”
 
 “I’m sure you can,” said the freedman, not unkindly. He had said this before, many times, this spring. “The land of eighteen cities is assigned to the veterans by the triumvirs’ decree. Capua is one of them. There’ll be compensation.”
 
@@ -280,17 +280,17 @@ The surveyor set up his groma by the boundary stone and squinted along it. His m
 
 The freedman did not answer that. He made a mark on his list.
 
-There were other veterans in the surveyor’s party, waiting for their own plots further up the plain. One of them came and stood by Laberius now, an older man with a scar through his lip. Laberius had seen him at the funeral with a torch, and at the colony forum after the Ides, and on the bridge at Casilinum the day the boy paid five hundred, and he still did not know the man’s name.
+There were other veterans in the surveyor’s party, waiting for their own plots further up the plain. One of them came and stood by Laberius now, an older man with a scar through his lip: Fadius, of the Tenth. Laberius had seen him at the funeral with a torch, and at the colony forum after the Ides, and had learned his name at Casilinum the day the boy paid five hundred, and still knew nothing else about him.
 
-“Dirt with a date,” the scar-lipped man said. “I told you that once. At the funeral.”
+“Dirt with a date,” Fadius said. “I told you that once. At the funeral.”
 
 “You did.”
 
 The man grinned with half his mouth. “Well. Here’s the date.” He looked at the farmer in the beans, and at the woman at the door, and the grin went away. “Mine’s two fields up. There’s a vine on it. Old one. Somebody’s grandfather planted it.” He spat, carefully, away from the beans. “I fought for it, though. I fought for that vine in Spain and at Mutina and at Philippi. Nobody asked the vine.”
 
-He went back up the track to wait for his turn with the chain.
+Fadius went back up the track to wait for his turn with the chain.
 
-The surveyor called the measure. The boy drove the last stake. The freedman wrote the plot into his list, and read it back, and asked Laberius to make his mark, and Laberius made it, and the freedman thanked him and moved on up the track with the surveyor and the chain and the mules and the scar-lipped man and the rest of them, toward the vine.
+The surveyor called the measure. The boy drove the last stake. The freedman wrote the plot into his list, and read it back, and asked Laberius to make his mark, and Laberius made it, and the freedman thanked him and moved on up the track with the surveyor and the chain and the mules and Fadius and the rest of them, toward the vine.
 
 Vibius stayed. Laberius stayed.
 
@@ -309,6 +309,7 @@ Then he put it back, and stepped over the twine, and walked down between the bea
 ---
 
 ## Continuity
+- **Full revision 2026-12-27 (independent review M3, O5, history item 3; final image and the “which side of the line” sentence unchanged):** SC-95: Paconius among the dead of Brutus’s first day; the four broken seals in the drawer; he “could not have proved” whose hand, and burns the copies. SC-95b: the farmer is Aulius, whom Laberius has met twice (Ch 11, 24); his father worked the field forty years for a Pompeian, and he bought it from the treasury at the spear (the twine of 45 was on confiscated land, which answers the plausibility point); the scar-lipped veteran is Fadius (named Ch 27).
 - **SC-92:** the second day, twenty days on (Cassius’s body sent to Thasos by night; Brutus’s plan to starve them, sea against plain; desertions and officers’ Cassius-voiced taunts force the battle). Brutus refuses a cleaner hill in the morning, retreats to the hills at dusk and dies on his own sword with Strato holding it; Volumnius refuses (Plut. *Brut.* 51–52). In the same breath, Octavian: his camp overrun in the first fight, his litter stabbed, the doctor’s dream that carried him into the marsh (credit contested, not genius); the land hook. Statilius goes down through the pickets to the camp, raises the torch, and does not come back: “If Statilius is alive, he will come” (Plut. *Brut.* 51; pays Ch 23 SC-66).
 - **SC-93 (T8):** morning: Antony lays his own purple cloak over Brutus’s body, orders the ashes to Servilia, does not explain (Plut. *Ant.* 22, *Brut.* 53). Hortensius brought in; “You held the ship”; Gaius killed in the spring, buried by the coast road, Antony read it standing and burned it; “Take him to my brother. Do it there. On the stones.” (Plut. *Ant.* 22). Where it is done is left unsaid.
 - **SC-93:** Antony divides it in his own mouth: the East to him; Italy and the veterans to the boy; Lepidus Africa, if he is not writing to Sextus. The open wax; the list of promised acres unread under his cup (the tribune’s Italy line cut 2026-10-24 final validation: one land beat per POV before SC-95b).

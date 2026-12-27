@@ -1,6 +1,6 @@
 # Chapter 14: The House Wakes Wrong
 
-**Scenes:** SC-35a–SC-35d
+**Scenes:** SC-35a, SC-35c, SC-35d
 **Canon:** DREAM-1 · NOTE-1 · HOUSE-1 · DEC-PERS-1 · DIO-OMEN-1 · AMB-1 · AMB-3 · VOICE-1 · TONE-1 · HUMOR-1 (near-off)
 **Soft date:** night of 14 March → dawn 15 March 44 BC · Domus Publica (Sacra Via)
 
@@ -65,6 +65,26 @@ Caesar’s mouth started on a joke and gave it up. He glanced at the tablets on 
 
 Calpurnia kept her hands on him until her fingers ached. Outside, the night noises of the house turned into morning ones: a cough, a scrape, somebody praying too fast.
 
+At grey light he sat up on the edge of the bed and pressed his thumb into the palm of his other hand, hard, as she had seen him do after a fever, and kept it there. She sent for water. It was Nysa who brought it, the Greek girl, without a sound, and he drank it all and gave her back the cup and did not look at her.
+
+“You dreamed,” Calpurnia said.
+
+“Everyone dreams.”
+
+He told her anyway, because she was waiting and he was polite even at dawn. He had been lifted up above the clouds, he said, a long way, until Rome was a stain, and a hand had taken his. He did not say whose hand. He did not need to. She had been the chief priest’s wife for fifteen years and knew what it meant in the old books when Jupiter took a man by the hand; it meant the greatest honour there was, or it meant that he was finished with, and the books did not say which. Caesar said it was a very great honour, and said it the way he reported a vote.
+
+The first clients were already in the atrium. She could hear them, the shuffle and the low voices, men who had been up since before light in order to be seen to be early.
+
+“If you go,” she said, “you go against me.”
+
+“I have gone against worse.”
+
+“You have never gone against me.”
+
+He looked at her then, properly, for the first time since the door had opened, and for a moment she thought that she had him. He did not answer. He put his hand over hers on his arm, and held it, and then he took it away and got up to dress.
+
+It was a long while after it was light that Phileros came to say that Decimus Brutus was in the vestibule, asking. She saw her husband’s shoulders ease before his face did.
+
 ---
 
 ## Continuity notes (SC-35a)
@@ -73,63 +93,7 @@ Calpurnia kept her hands on him until her fingers ached. Outside, the night nois
 
 ---
 
-# SC-35b: Above the Clouds
-
-POV: Caesar (sparse)
-Date / place: Same night → grey dawn · DP-CUB / DP-ATR threshold
-Canon refs: DREAM-1 (his dream) · AMB-1 · M1 · M4
-Info ENTER: Calpurnia’s fear; unfinished business; Senate called for the day
-Info EXIT: Aware of danger-as-weather; not operational plot; weighing optics vs trust
-Overhear risk: Medium
-
----
-
-Caesar didn’t tell her about the clouds.
-
-In his sleep he had been lifted, not thrown, until Rome was a stain and the air was thin. A hand much larger than his own had closed around it. Jupiter’s. In the dream there had been no doubt of it. Caesar was chief priest; he knew the reading without looking it up. Taken by the hand of the best and greatest: either the highest honour a man could be paid, or notice that his use among the living was over. He had not felt triumph. He had felt the odd calm of finishing a list.
-
-He sat on the edge of the bed and pressed his thumb into the opposite palm until the dream’s altitude drained out of him. Calpurnia was watching him as if he might tip backward into the mattress and not come up.
-
-“Water,” she told someone at the door.
-
-Nysa came, the Greek girl who walked without a sound. He drank. The water tasted of cistern and night.
-
-“You dreamed,” Calpurnia said. Not a question.
-
-“Everyone dreams.”
-
-“Not like that. The door…”
-
-“Doors open,” Caesar said. “Slaves forget. Wind. Wood swells.” He heard how thin it sounded. He let it stand anyway.
-
-“You have given me three explanations for one door.”
-
-“I have a great many doors,” Caesar said. “It would be negligent to give each of them only one.”
-
-He rose and the room tilted a fraction, the brief swim behind the eyes that he did not mention to physicians. A general who fainted in the field was a thing his enemies would have paid well to see. He waited it out without granting it a name. Physicians loved names. Names became reasons to stay in bed while other men voted.
-
-The first clients would be in the atrium soon. The Senate was meeting in Pompey’s hall because he had called it there, on a day of his own choosing, and he needed the seats full before he went east. A man who called the Senate and then stayed in bed for his wife’s dream would be a joke in every barber’s shop by noon.
-
-Calpurnia stood in the cubiculum doorway as if she could hold the lintel up with her shoulder.
-
-“If you go,” she said, “you go against me.”
-
-Caesar almost smiled. “I have gone against worse.”
-
-“You have never gone against me.”
-
-“That,” said Caesar, “is because you have never needed to be gone against.”
-
-Then Decimus was in the house with a schedule and an open face, as he always was, and Caesar’s shoulders eased a fraction before his mouth did.
-
----
-
-## Continuity notes (SC-35b)
-- **Knows / learns:** Caesar’s Jupiter-above-the-clouds dream is private; mild vertigo, not confessed; the falling sickness is never named. Decimus’s arrival is felt as ease. AMB-1 held.
-
----
-
-# SC-35c: A Friend with a Schedule
+# SC-35c: A Friend at the Door
 
 POV: Decimus
 Date / place: Morning 15 March 44, about the third hour · Domus Publica atrium (DP-ATR) → vestibule
@@ -139,8 +103,6 @@ Info EXIT: Caesar attendance locked; Decimus leads him out
 Overhear risk: High (Nysa, Phileros, household)
 
 ---
-
-Decimus washed his hands before he entered. They were not unclean.
 
 The Sacra Via was already loud. The shop fronts had been open two hours. Someone argued about fish. Decimus walked through it with the cheer of a man sent to fetch a friend to dinner, and his heart was going hard.
 
@@ -234,13 +196,15 @@ Overhear risk: Extreme (Phileros rivalry; Decimus glance)
 
 Nysa stood in the vestibule until she could no longer hear the litter poles over the noise from the Forum.
 
-The basin Decimus had washed in was still on its stand inside the door, the water gone cloudy and a towel thrown over the rim. She stood over it with the wax still against her ribs and did not touch it. She had been a step behind everything all morning.
+Caesar had sent her to the lane door at first light, after the water, to wait for word from the haruspices. She had waited there until the sun was on the top of the wall, and nobody had come.
 
-Caesar had sent her to the lane door before it was light, to wait for word from the haruspices. She had waited there until the sun was on the top of the wall, and nobody had come.
+When she came in from the lane, Decimus was in the vestibule already, his cloak decent and his face open, and she saw his boots before she saw anything else. Red, the senators’ kind, well kept, one foot turned a little out. She knew them before she knew why, the way a hand knows a step in the dark. She had seen them a week ago at the height of her own knee, from the floor of the garden passage, with the latch pin in her fingers and a cheerful voice above them saying that the household was the best run in Rome. And his two men in the passage with the cloaks, on the other side of the door-leaf. *Friends first.* *Not the consul. He’s to be spared.* *Danger if he stays.*
 
-Against her ribs, under the linen, was the wax with its five words. She still did not know whose friends they meant, or which consul.
+Friends. It was not a word about strangers. It was him, and the men he ate with.
 
-When she came in from the lane, Decimus had been in the vestibule already, his cloak decent and his face open. She had seen him in this house a hundred times and he had looked as he always did. She could not have said what was wrong. She had heard him say *king*. She had seen Calpurnia’s shoulder give against the doorframe. At the threshold she had stepped forward, and Phileros’s arm had been there first, and Decimus had glanced at her the way a man glances at a stool somebody has moved. At the vestibule Caesar had paused, and for half a breath she had thought he would turn back. He had looked at Calpurnia, and at Decimus. He had not looked at her.
+She had heard him say *king*. She had seen Calpurnia’s shoulder give against the doorframe. At the threshold she had stepped forward with her hand already at her ribs, and Phileros’s arm had been there first, and Decimus had glanced at her the way a man glances at a stool somebody has moved. At the vestibule Caesar had paused, and for half a breath she had thought he would turn back. He had looked at Calpurnia, and at Decimus. He had not looked at her.
+
+There was a wet mark on the floor by the impluvium where Decimus had stood, from the street on his boots. It was already going. She stood over it with the wax against her ribs and did not touch it.
 
 Phileros came back from the door and let out his breath. He smelled of onion and the night brazier.
 
@@ -248,7 +212,7 @@ Phileros came back from the door and let out his breath. He smelled of onion and
 
 Nysa’s fingers found the linen over the wax and didn’t draw it out.
 
-What would she have given Caesar? A few words on a broken tablet, against Decimus’s open hands and a Senate waiting for him, and against the mistress, who had already asked and been answered?
+What would she have given Caesar? A few words on a broken tablet, against Decimus’s open hands and a Senate waiting for him; and against the mistress, who had already asked and been answered. And she would have had to say where she heard them, and whose men, and that she had kept them a week.
 
 “If you have wax,” Phileros said, not looking at her tunic, “put it in the fire. Houses burn for less.”
 
@@ -257,11 +221,15 @@ Nysa didn’t put it in the fire. She returned it deeper against her skin.
 ---
 
 ## Continuity notes (SC-35d)
-- **Knows / learns:** Nysa’s tablet is blocked by Phileros and Decimus’s gravity. It is not the unread note at the Curia (Ch 15).
+- **Knows / learns:** Nysa knows Decimus’s boots from Ch 12 and understands the “friends” before the litter leaves; her step at the threshold is that knowledge. Her tablet is blocked by Phileros and Decimus’s gravity. It is not the unread note at the Curia (Ch 15).
 - **Exit state:** dread at its height; attendance locked; the two notes kept apart; the public morning still routine.
 - **Ides trim 2026-10-24:** restatements, corridor verdicts and thesis lines cut under the narrowed protection rule (HUMAN_VOICE_RULES §1); protected core untouched. See archive/pass_logs/ides_trim_2026-10-24.md.
 
 ---
+
+## Continuity: full revision 2026-12-27 (independent review C2, B3, M5, M8)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** SC-35c title “A Friend at the Door” (no “schedule”).
+- Caesar’s viewpoint (SC-35b) removed. Its facts move into SC-35a from Calpurnia’s side: his thumb in his palm at grey light, Nysa brings water, the dream of the clouds and the hand (Suet. *Jul.* 81) told to her and read by her, “You have never gone against me” now unanswered, Decimus’s arrival felt in Caesar’s shoulders. SC-35c: Decimus’s hand-washing cut. SC-35d: Nysa recognises Decimus’s red boots as the visitor’s in Ch 12 and understands that the “friends” were his men talking of him; she understands in time and still does not speak, because she would have to say where she heard it and that she kept it a week.
 
 ## Voice pass 2026-11-11
 - **Decisions:** light line edits in all four scenes; SC-35d now matches the Ch 12 wording of the fragment (friends, consul, spare, danger, stays) and Nysa no longer answers Phileros back. Continuity audit (same day): Caesar no longer thinks of Nysa as a freedwoman (she is a slave until the will, Ch 25); Decimus says the Senate has sat “since first light”, since he arrives about the third hour (Nysa waits in the service court until the sun is on the wall; the shops have been open two hours), which agrees with Ch 13 “if he is late” and Ch 21, where Caesar leaves his house at the fourth hour.

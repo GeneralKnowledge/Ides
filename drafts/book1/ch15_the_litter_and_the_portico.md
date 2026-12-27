@@ -23,15 +23,7 @@ Phileros talked too much, which meant he was afraid. “The chickens were sullen
 
 “Someone,” Calpurnia said.
 
-“A man from the college. Or a man who knows a man from the college.” Phileros lifted his shoulders. “They always look insulted if you want them to.”
-
-“Do they?”
-
-“They do if the man holding the knife has had a bad night, domina. Livers are very sensitive to character.”
-
-“And yours?”
-
-“Mine is a servant’s liver,” said Phileros. “It has no opinions.”
+“A man from the college. Or a man who knows a man from the college. Or the boy may have said it, domina, I would have to ask the boy, and the boy has gone with the litter, and the litter has gone, so I cannot ask him until it comes back.” Phileros stopped, and found he had nothing to put after it, and wiped his mouth.
 
 Nysa passed with an armful of yesterday’s tablets, eyes down. Calpurnia had seen what the girl had tried to do at the door.
 
@@ -47,11 +39,11 @@ Calpurnia looked at her for a long moment. She did not search the tunic. She had
 
 Phileros, still hovering in the vestibule, heard his name and looked hurt.
 
-In the service court Dama swore the chickens were still sullen and that sullenness meant knives. A washerwoman from the next court leaned on the doorpost with the Forum’s news of the morning: Spurinna again, and a bird. “A wren,” she said. “The little one in the story that rode the eagle’s back and stole the crown. Flew into Pompey’s hall this morning with a sprig of laurel in its beak, and the other birds came after it and tore it to pieces on the step. Before the Senate even sat.” Pallas arrived with Calpurnia’s mantle.
+In the service court Dama swore the chickens were still sullen and that sullenness meant knives. A washerwoman from the next court leaned on the doorpost with the Forum’s news of the morning: Spurinna again, and a bird. “A wren,” she said. “The little one in the story that rode the eagle’s back and stole the crown. Flew into Pompey’s hall yesterday with a sprig of laurel in its beak, and the other birds came after it out of the grove and tore it to pieces on the step. And the Senate sitting there today.” Pallas arrived with Calpurnia’s mantle.
 
 “Enough,” Calpurnia said. Three mouths closed at different speeds. “Chickens are breakfast. Spurinna sells beware by the hour. I will not have this house invent his return out of birds.”
 
-“He does not sell it by the hour,” the washerwoman said, wounded. “He gave it away free. That is why it spread. And the wren was this morning. I saw the mouths that sold it.”
+“He does not sell it by the hour,” the washerwoman said, wounded. “He gave it away free. That is why it spread. And the wren was yesterday. I saw the mouths that sold it.”
 
 “Things given free are always believed,” Calpurnia said.
 
@@ -72,7 +64,7 @@ From the street came the ordinary noise of a working day. The litter was already
 ---
 
 ## Continuity notes (SC-40)
-- **Knows / learns:** aftermath only: the stay was lost in Ch 14. The entrails and liver; the king-bird (wren) told here as Ides-morning tradition; Spurinna named back to Ch 11; omen gossip unproven (AMB-3). Calpurnia gives orders by name (Nysa, Phileros). Nysa’s “I burned it” is a lie (2026-11-11: she now says only “It was five words. They did not go together”): the fragment is still on her (burned Ch 19). Calpurnia does not search her.
+- **Knows / learns:** aftermath only: the stay was lost in Ch 14. The entrails and liver; the king-bird (wren) told here, on the day before the Ides as in Suet. *Jul.* 81 (full revision 2026-12-27, review O8; Decimus’s hand-wipe in SC-41 cut, M8); Spurinna named back to Ch 11; omen gossip unproven (AMB-3). Calpurnia gives orders by name (Nysa, Phileros). Nysa’s “I burned it” is a lie (2026-11-11: she now says only “It was five words. They did not go together”): the fragment is still on her (burned Ch 19). Calpurnia does not search her.
 
 ---
 
@@ -131,7 +123,7 @@ He didn’t go in at once. The edges meant Antony, and Antony had to be kept out
 
 Caesar went into Pompey’s Curia among men who loved him, hated him, owed him. Decimus felt sick. In three days Caesar would leave for Parthia, and there would be no other morning.
 
-Decimus wiped his clean hands on his tunic, once, where no one would see, and went to find Trebonius’s eye.
+Decimus went to find Trebonius’s eye.
 
 ---
 
@@ -211,6 +203,7 @@ At the door Antony looked back once. Trebonius stood alone in the corner of the 
 ---
 
 ## Continuity notes (SC-42)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Phileros afraid and rambling, not witty (liver jokes cut).
 - **Knows / learns:** Trebonius holds Antony with talk (debts, fingers, Hirtius banter, the law against blades in the Senate); Antony suspects little until the shouts and misses the blows. A tribune named Marcus. The legate’s attendant is waved off.
 - **Plants → pays:** “market day” (Ch 7, 9).
 - **Exit state:** the note unread on the route; Antony held outside; Calpurnia powerless.

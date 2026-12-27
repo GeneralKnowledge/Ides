@@ -47,9 +47,11 @@ A client of the climbing sort got to him through the press, close enough to shar
 
 “It was a festival,” Antony said, and clasped him, because the man was there to be clasped. “A wreath. A temporary sort of thing. Nobody makes a law out of a wreath.”
 
-He liked *temporary*. He said it again to the next man, and to the one after. He said it at the wine afterwards to a whole table that had wanted something to pull over its head, and they took it gratefully and passed it down. By the third cup he had half forgotten it was his. A man two couches off told it to him as news.
+He said *temporary* again to the next man, and to the one after. He said it at the wine afterwards to a whole table that had wanted something to pull over its head, and they took it gratefully and passed it down. By the third cup he had half forgotten it was his. A man two couches off told it to him as news.
 
 Nobody at the table asked who had given him the thing. He noticed that at about the fourth cup. He had been waiting for one of them to ask, so that he could laugh it off, and none of them did. He sat with the laugh ready and nowhere to put it.
+
+What came to him instead, for no reason he could see, was Trebonius on the road up from Narbo the summer before, when they had ridden out together to meet Caesar coming home from Spain and shared a tent at the river crossing because the inn had fleas. Trebonius had talked half the night, easily, about how long a man could go on being grateful, and about what Rome would be like when the wars were over and there was only one man left to thank. Then he had said a thing in a voice so light that it could have been taken for a joke, and waited. Antony had rolled over and said he was tired. In the morning they rode on and talked about horses. He had never told Caesar. He had not decided not to; there had simply never been a day on which it was the thing to do. He drank the fourth cup and put Trebonius back where he kept him.
 
 He came home after dark still smelling of goat. Fulvia had buried two clever husbands before him. She did not come to the door. She was in the small room with the household accounts and a lamp, and the messenger he had sent ahead that afternoon was still standing in front of her with the dust on his sandals. She had kept him there. She said nothing to Antony while the man was in the room.
 
@@ -101,7 +103,7 @@ Brutus walked half a step slower. Cassius matched the slower step and did not pu
 
 “We call it the Republic enduring,” Brutus said.
 
-“We call it a man packing for Parthia with the Senate in his purse.” Cassius glanced once at the emptied column, then at the boy now arguing a cup price with a muleteer. “I have spoken to men who are tired of enduring. Galba will hear a winter price before he hears a hymn. Ligarius still owes a morning to his own pride. I am asking if you are one of them, or if you prefer to write essays about Cato while the rest of us choose a schedule.”
+“We call it a man packing for Parthia with the Senate in his purse.” Cassius glanced once at the emptied column, then at the boy now arguing a cup price with a muleteer. “I have spoken to men who are tired of enduring. Galba will hear a winter price before he hears a hymn. Ligarius still owes a morning to his own pride. I am asking if you are one of them, or if you prefer to write essays about Cato while the rest of us choose a day.”
 
 “Galba carried a legion for Caesar in Gaul,” Brutus said. “Why would Galba?”
 
@@ -133,7 +135,7 @@ They walked on.
 
 At the next corner Cassius left Brutus with festival courtesy, hand clasp, soft thanks for the stroll, a smile sized for anyone watching from a doorway. Ten paces on, the smile dropped. He found Trebonius loitering with a cup he was not drinking.
 
-Cassius had never once seen Trebonius drink the cup he carried. Gaul, Spain, a consulship from Caesar’s own hand: of every man in the circle he had the most to lose and the least habit of saying so, and the great gift of being underestimated by people who thought good manners were the same as good nature.
+Cassius had never once seen Trebonius drink the cup he carried. Gaul, Spain, a consulship from Caesar’s own hand: he had more to lose than any of them, and he was the only one who never mentioned it.
 
 “Well?” Trebonius asked.
 
@@ -150,6 +152,7 @@ Cassius did not go back to Brutus that night. He went on toward Galba’s house,
 ---
 
 ## Continuity
+- **Full revision 2026-12-27 (independent review C3, O7):** SC-16: Antony remembers Trebonius sounding him on the road from Narbo in summer 45 and saying nothing (Plut. *Ant.* 13); he never told Caesar. Narrator’s “Antony liked *temporary*” cut. SC-15: “schedule” gone; Trebonius’s introduction shortened to one sentence of what Cassius has seen.
 - **Knows / learns:** after Lupercalia, the conspiracy begins to be spoken. Brutus resists aloud. Cassius uses Trebonius to bring in Casca.
 - **Plants → pays:** Galba (winter terms, consulship slight); Ligarius (pardoned after Africa); Casca (the first ugly moment); Trebonius (market day; holding Antony, Ch 15). Basilus, Cimber and Tillius come later.
 - **Must not:** no daggers yet.

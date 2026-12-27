@@ -152,7 +152,7 @@ He sat down in the water.
 
 A centurion does not go back into a ditch. Laberius went. He heard Vibius shout his name, the whole of it, all three. He got an arm behind Gaius and the water round them was already the wrong colour, and Gaius looked at him, perfectly sensible, a little annoyed.
 
-He was trying to say something. He could not. It was in the throat, and nothing came but the breath and what came with it. He had talked all his life, to keep his fingers warm. He gave it up. He lifted one hand out of the water and pointed down, at his own foot, and raised his eyebrows.
+He was trying to say something. He could not. It was in the throat, and nothing came but the breath and what came with it. He had talked all his life, to keep his fingers warm. He gave it up. He lifted one hand out of the water, the one with the shine of the old burn across the palm, and pointed down, at his own foot, and raised his eyebrows.
 
 “It knew you walk like a mule,” Laberius said.
 
@@ -248,7 +248,7 @@ Cicero had argued for more. Not much more: an ovation, enough that the boy would
 
 “He’ll feel it anyway,” said Tiro, clearing tablets at the door of the dining room. Tiro said such things at doors, where they could be taken as housekeeping.
 
-There were six at dinner. Two young senators who had found their courage since the news came; a cousin of Atticus; a magistrate’s brother whose name Cicero kept losing; and Segulius Labeo, who was nobody in particular and went everywhere, and who collected sayings the way other men collected cameos, to take out and show at other tables.
+There were six at dinner. Two young senators who had found their courage since the news came; a cousin of Atticus; a magistrate’s brother whose name Cicero kept losing; and Segulius Labeo, who was nobody in particular and went everywhere, and carried what was said at one table to the next.
 
 The fish was good. The wine was better. Somewhere past the second jug one of the young senators, flushed and pleased with himself, asked what was to be done with young Caesar now.
 
@@ -287,6 +287,7 @@ Cicero thought about rebuking him and found he could not be bothered. He went to
 ---
 
 ## Continuity
+- **Full revision 2026-12-27 (independent review C1):** at the ditch Gaius points with the hand burned at the funeral door (Ch 19), healed by Antium (Ch 24) and held up at Arretium (Ch 27).
 - **SC-79 (Laberius, 14 Apr 43):** Antony goes out in the night with two legions and cavalry to catch Pansa’s four recruit legions on the Aemilian Way; Hirtius has already sent the Martians and two picked cohorts to meet Pansa (Cic. *Fam.* 10.30). Laberius waits at the camp; gallopers contradict each other. At noon Hirtius takes twenty veteran cohorts down the road: Pansa’s recruits running, the Martians’ fight in the marsh read from the broken reeds, one picked cohort dead covering the retreat. Pansa’s litter passes south toward Bononia; Vibius runs beside it and doesn’t see inside. At dusk Hirtius hits Antony’s tired, singing column; two eagles taken; Antony escapes with his cavalry. Laberius spares Rufrius (Munda’s next tent, now Antony’s Second legion, missing front teeth): “Get in the reeds.” Gaius (of the split heel, Ch 4) sees and says nothing. Gaius’s boot splits at the heel that morning.
 - **Knows / learns:** Mutina is costly. Gaius is the friend killed (“open at the neck”); Laberius carries his boots. Laberius took the boy’s 500 at Capua; his twine has still not moved. Vibius recalls running beside Pansa’s litter at Forum Gallorum (not inside it). Hirtius’s death is a fact Laberius can know; Pansa’s cause stays open (AMB-2). Between assaults, the tent group’s Capua and dirt talk (D13). In Rome, Hordeonius sells silence; poison talk.
 - **SC-81b (Cicero, last days of April 43):** a week after the crowd carried him to the Capitol and the Rostra on the true Forum Gallorum news (after a false day when enemies said he wanted the fasces; *Ad Brut.* 1.3.2). The Senate’s honours: triumph and the dead consuls’ legions to Decimus; the boy an ovation and thanks. Dinner of six (two young senators, Atticus’s cousin, a magistrate’s brother, Segulius Labeo). Asked what to do with young Caesar, Cicero says *laudandum adulescentem, ornandum, tollendum* (cf. *Fam.* 11.20). Labeo laughs last. Tiro: “He knows what *tollendum* means.” Cicero sleeps well.

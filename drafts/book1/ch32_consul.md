@@ -1,6 +1,6 @@
 # Chapter 32: Consul
 
-**Scenes:** SC-83, SC-82c · May → Sept 43 · A12 prep · C5 · A10 end
+**Scenes:** SC-83, SC-82c, SC-83b · May → Sept 43 · A12 prep · C5 · A10 end
 
 ---
 
@@ -41,8 +41,6 @@ A centurion called Cornelius told it at the pay line. He was a broad, slow man w
 “And I said to them, in the House, *If you will not make him consul, this will.*”
 
 The pay line roared. Octavian, at the chest, kept his face still and his fingers on the lid. He had not told Cornelius to say it. He had not told him not to.
-
-“Well,” said Agrippa, under the noise. “That’s the letter answered.”
 
 They crossed the little river at the border of Italy late in July, with the eight legions behind them. Octavian rode ahead with the picked cohorts. The water was low, the colour of weak wine, and the horses did not need to swim. He had expected to feel something at it, because it was the same river, and men in the column were already saying so to each other, *his father’s river*, as if it had been in the will with the gardens. He felt his horse’s shoulder shift under him on the stones. He felt the sun on the back of his neck. On the far side he reined in and let the cohorts go past, and watched the faces, and found that the men felt it for him, and that this was more use.
 
@@ -110,7 +108,7 @@ One man in the line he remembered afterwards. A centurion in old boots, newly st
 
 The line was fed on the second evening. The election was on the nineteenth.
 
-They held it on the Field of Mars, where the voting pens were, with the legions camped round it close enough to hear. Octavian had wanted Pedius for his colleague, and Pedius was willing. Pedius was his cousin, another grandson of Caesar’s sister, a share of the last quarter of the will to Octavian’s three, an elderly man who had fought in Spain for his uncle and wanted, now, only to be left a quiet old age. He stood next to Octavian in the white toga of a candidate and coughed into his fist. The centuries came up in their order and voted, and the heralds called them, and the count was never in doubt, and everyone knew it, and still they counted, because counting was what made it a law.
+They held it on the Field of Mars, where the voting pens were, with the legions camped round it close enough to hear. Octavian had wanted Pedius for his colleague, and Pedius was willing. Pedius was his cousin, another grandson of Caesar’s sister, a share of the last quarter of the will to Octavian’s three, a grey man past fifty who had fought in Spain for his uncle and wanted, now, mostly to be left alone. He stood next to Octavian in the white toga of a candidate and coughed into his fist. The centuries came up in their order and voted, and the heralds called them, and the count was never in doubt, and everyone knew it, and still they counted, because counting was what made it a law.
 
 The augur had taken the auspices at dawn. Octavian had stood beside him on the hill in the cold, and watched him mark out the sky with his staff, and they had waited. Birds came over from the river. Vultures, the augur said. Six of them. They went over high and slow and away toward the Janiculum.
 
@@ -120,9 +118,9 @@ Agrippa had counted. He said six, and then six. He said it was a hot summer and 
 
 “Which is it?” Octavian asked.
 
-“Both, I should think.” Agrippa looked at the sky, which was empty now. “That’s the art.”
+“Six,” Agrippa said. “And six.” He looked at the sky, which was empty now.
 
-Octavian looked at the empty sky a moment longer than he meant to. He would not correct them.
+Octavian looked up a moment longer than he meant to. He would not correct them.
 
 He felt sick after the count, stomach, not omen. A taste of metal rose; he swallowed it and kept his fingers on the chest lid until the shake stopped. Twelve lictors shouldered the bound rods and walked ahead of him, and men stepped out of the street for the rods before they looked to see whose face came behind. A herald stumbled over *consul* and *nineteen* in the same breath, as if the two words had never met. Octavian let him find his way to the end.
 
@@ -148,7 +146,7 @@ He came to Decimus’s tent with the tablet in his hand and his face arranged. D
 
 “The boy is consul,” Plancus said.
 
-Decimus took the tablet. The boy was nineteen, elected with his legions camped on the Field of Mars, and his colleague was a cousin, Pedius, an old man who would do what he was told. Their first law set up a court to try the murderers of Caesar. It had sat already and condemned them in a day, in their absence, every man of the Ides, with no one to speak for them.
+Decimus took the tablet. The boy was nineteen, elected with his legions camped on the Field of Mars, and his colleague was a cousin, Pedius, a grey man who would do what he was told. Their first law set up a court to try the murderers of Caesar. It had sat already and condemned them in a day, in their absence, every man of the Ides, with no one to speak for them.
 
 His own name was there. He read it twice.
 
@@ -184,7 +182,7 @@ They finished dinner. Plancus was charming for the rest of it, and they walked o
 
 “You owe me your legions.”
 
-“I owe the Republic my legions,” said Plancus. “I am trying to work out where it is.”
+“I owe the Republic my legions,” said Plancus, and went on looking at the river.
 
 He did not send word first. Decimus woke one morning in September before light because his horse was restless, and went up on the bank of the camp ditch with his cloak over his shoulders, and saw that the higher ground by the river was moving. Plancus’s camp was being struck, not in haste, cohort by cohort, the eagle of the first legion already out in front of its column on the road to the bridge across the Isara.
 
@@ -230,6 +228,44 @@ There was no speech. He went for the horse. A hand caught his cloak, and he went
 
 Camelus’s man struck once at the neck, and again.
 
+# SC-83b: The Head
+
+POV: Octavian · decision
+Date / place: Late Sept 43 · camp on the Via Flaminia, marching north
+Canon refs: App. *BC* 3.96–98 · Vell. 2.64 · Dio 46.52–53
+Info ENTER: Consul; Pedian court; Decimus dead · EXIT: Octavian decides for Antony; Pedius to repeal the decrees; Lepidus as go-between; Bononia invited
+Overhear risk: Low (Agrippa)
+
+---
+
+The news came up the road behind him, in a letter from Pedius, and ahead of him, from a trader in salt who had it from a man in Antony’s camp. The two agreed on the ford and on the Gaul. The trader knew one thing more. A rider had taken a bag north to Antony, and Antony had looked inside it and ordered it buried.
+
+Octavian read Pedius’s letter at a table in the open, under an awning that did not keep off the wind. Agrippa stood at the edge of the awning and watched the column go by.
+
+He had seen Decimus twice. Once at a dinner when he was sixteen, where Decimus had asked him about his horse and listened to the answer. Once, through other men’s mouths, on a morning he had not been in Rome for: the hand held out in the atrium, the litter, *Will you look in early?* He had thought for a year that when he finally met the man again it would be with a sword between them, and he had thought about what he would say, and now there was nothing to say it to, and Antony had buried it.
+
+He found that what he felt was mostly that a sum had been done without him.
+
+“He is consul with you,” Agrippa said, meaning Pedius. “He will move what you ask him to move.”
+
+“I know.”
+
+The Senate had made Antony an enemy in April and Lepidus an enemy in June. It had made Decimus a general with a triumph and then let him starve on a road. Octavian had their decrees in a box on the mule behind him, and their thanks for Mutina, which had not been for him, and the list of the men of the Ides, with Decimus’s name at the bottom, which no longer needed to be on it.
+
+He took a fresh tablet and wrote to Pedius. *Move that the decrees against Antony and Lepidus be set aside. Do it while I am away from the city, so that it is the House’s own act.* He read it back and changed *while I am away* to *now*. Then he changed it back.
+
+The second letter was harder, and he wrote it to Lepidus, because a man who asked for the law first would want to be the one who brought the other two to the table, and because Octavian did not yet know how to begin a letter to Antony that Antony would not read aloud at dinner.
+
+When he had sealed both he sat with his hands flat on the table until the shake had gone out of them. He was nineteen. He had the city, and the treasury, and eleven legions, and the name. Antony had seventeen and the Alps behind him. The arithmetic had been the same in July. What had changed was that there was nobody left between them.
+
+Agrippa had come in under the awning and was reading the address on the second letter upside down.
+
+“They will say you went to bed with the man who called you a boy who owes everything to a name.”
+
+“Yes,” Octavian said. “Send it anyway.”
+
+The column went by in the wind. He watched it a little longer, counting the standards out of habit, and then called for his horse.
+
 ---
 
 ## Continuity
@@ -241,10 +277,13 @@ Camelus’s man struck once at the neck, and again.
 - **Graph pass 2026-10-24:** Octavia’s household news at the Vestals: one of the old house’s freedwomen counts in Antony’s kitchen; Octavian asks her name; Agrippa will find it (pays Ch 38 “Julia Nysa”). At the pay tables Octavian has Laberius’s plot line copied on to Agrippa’s list (pays Ch 38 Twine freedman). Decimus’s aide recap of the Lepidus news cut (SC-82 already shows it).
 - **Decisions:** 2026-11-07 (Reuben, storyboard fixes 1–2): split from old Ch 31. Octavian’s consulship first, then Decimus hears of it at Cularo (opening line names the place) and dies at the ford, so the chapter ends on him and there is no four-month rewind. 2026-11-04 (examine-next round): the SC-83 courier paragraph on Decimus’s end cut.
 
+- **Full revision 2026-12-27 (independent review B12, O8):** new SC-83b “The Head” ends the chapter on Octavian’s decision for Antony (Pedius to move the repeal of the decrees while Octavian marches north, App. 3.96; Lepidus as go-between; Decimus’s head sent to Antony and buried, App. 3.98, Vell. 2.64). Pedius no longer “elderly”: a grey man past fifty (legate in Gaul 57).
+
 ## Voice pass 2026-11-11
 - **Decisions:** SC-83 and SC-82c light edits; SC-83 now ends on the plate.
 
 ## Continuity audit 2026-11-11
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Agrippa plain: “That’s the letter answered” and “That’s the art” cut; Plancus’s “where it is” cut.
 - **Decisions:** the pay-line centurion (Laberius, Aug 43) wears Gaius’s boots, his own size (Ch 30), newly stitched at the left heel (sewn at Bononia, Ch 37); resoled twice by Dec 43 (Ch 35).
 - **Decisions:** 2026-11-11 (outside read of Ch 19–24, inheritance check): SC-83 adds the curiate vote that made the adoption law after the election (App. *BC* 3.94; Dio 46.47), the step Antony had blocked since 44, so accepting the inheritance (Ch 22), paying the legacy (Ch 22) and the adoption are three separate acts on the page.
 - **Dramatic revision 2026-11-25 (row Y; P2):** SC-82c: after “The valley changed on its own”, the senior centurion of the recruits (a Mutina man) sends the morning return by his optio, then answers Decimus correctly and asks nothing; the extra foot on the bank is done, and he does not come up to say so. The summary sentence about recruits talking in the evenings cut. SC-83: opening sentence (“entered the politics of force”) made plain; the Martian centurion speaks like a soldier and Agrippa's sentence is reported plainly; Agrippa's “It's progress” cut; the two “belonged” sentences after the vultures cut (“He would not correct them” kept); “agenda” replaced. Cornelius and “He had not told him not to” unchanged.

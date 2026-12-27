@@ -60,19 +60,11 @@ The last one he took was not a senator’s son.
 
 He was small and quick, with a round face and hair already going early at the temples, and he stood at the back of Theomnestus’s lectures and laughed a beat before anyone else at the jokes, as if he had seen them coming. Someone told Brutus his father had been a slave, and told it as a reason. A freedman from Venusia in Apulia, a collector at auctions, who had sold up everything to send his son to the best schools in Rome and then to Athens, and walked behind him to his lessons in the city with the boy’s satchel, as if he were the boy’s own slave.
 
-“Quintus Horatius,” the young man said, when Brutus sent for him. “Flaccus. Which means flap-eared, if you were being too polite to ask.”
-
-“I was being too polite to ask.”
-
-“That’s what they told me about you.” Horace looked at the letter of appointment on the table and did not touch it. “You know what my father was.”
+“Quintus Horatius,” the young man said, when Brutus sent for him. “Flaccus.” He looked at the letter of appointment on the table and did not touch it. “You know what my father was.”
 
 “I know what you are.” Brutus pushed the letter across. “Tribune. A legion’s worth of men who will hate you for it, because of what your father was. They whispered about me for whom my mother loved. You’ll find it’s survivable.”
 
 Horace picked it up then. He read it twice, which Brutus liked, and put it in the fold of his tunic, and said, “I write verse. Bad verse, so far.”
-
-“Then don’t write about me,” said Brutus.
-
-“No,” Horace agreed. “I don’t suppose I will.”
 
 Two of the senators’ sons came to Brutus that evening, separately, to ask very politely whether it was true about the auctioneer’s boy. He told the first that it was, and why, in a sentence he had taken some trouble over. He gave the second the same sentence.
 
@@ -97,6 +89,7 @@ So Macedonia came to Brutus in Athens, over the fifth course, from a man who cou
 ---
 
 ## Continuity
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Horace’s flap-eared quip and the “don’t write about me” wink cut.
 - **SC-69a (autumn 44, Athens):** bronze statues of Brutus and Cassius beside Harmodius and Aristogeiton (Dio 47.20); Brutus “still”. Mornings with Theomnestus (Academy), afternoons with Cratippus (Lyceum) (Plut. *Brut.* 24). Marcus Cicero the son (twenty-one; debts, drinking, Greek; the father’s book on duty addressed to him): “a disappointment to philosophy. Let me be one to Antony.” Young men of the schools get commands. Horace (freedman’s son from Venusia; the father walked behind him with the satchel; “Flaccus”; bad verse; “don’t write about me”): tribune (Hor. *Sat.* 1.6.48). Hortensius the orator’s son, governor of Macedonia, over the fifth course: Antony has given the province to Gaius; “My sister got all the courage in our family” (pays Ch 35 SC-86c); hands Macedonia to Brutus (Plut. *Brut.* 25). Brutus feels the warmth of being chosen, as under Caesar’s hand after Pharsalus.
 - **Plants → pays:** Macedonia handed over (Ch 29 SC-69b, Apollonia); Marcus Cicero rides (Ch 29); Hortensius (Ch 38 SC-93); Horace (Ch 29 rampart; Philippi, left open). Chapter retitled “Statues” 2026-11-07 when Apollonia (the prisoner) moved to Ch 29.
 - **Must not:** no narrator verdict on Brutus’s mercy; Horace does not become a wink; Octavian is not in Apollonia now.

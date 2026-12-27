@@ -47,7 +47,7 @@ Brutus found him in the courtyard, where one pot of herbs was still unbroken. Th
 
 “Antony means to have it.”
 
-“Then he will have to come and ask. You have Macedonia on Caesar’s paper and Cassius has Syria. Go and sit in them. Somebody ought to hold a road in Italy.”
+“Then he will have to come and ask. You have Macedonia by Caesar’s acts and Cassius has Syria. Go and sit in them. Somebody ought to hold a road in Italy.”
 
 “They killed Helvius Cinna in the street. For his name. He wrote verses, Decimus. If they will do that,” and he looked at the place where the door had been.
 
@@ -76,74 +76,6 @@ Decimus stood in the road with his arm out until they were round the bend. Then 
 ## Continuity notes (SC-52)
 - **Knows / learns:** the split: Decimus to Cisalpine; Brutus and Cassius toward the East, Macedonia and Syria (EXIT-1). Antony wants the Cisalpine legions; Mutina on the Via Aemilia. Decimus and Brutus disagree on timing (east first or the nearer knife). Lepidus’s people will not take a reply tablet. The street has Calpurnia’s dream nearly whole within five days (one version: a friend laughed him out of staying). 2026-11-11 (voice pass): SC-52 rewritten in full from Decimus’s measuring eye; the “nearer knife” refrain is gone; he learns only now that the second-line rumour was true. Property burns; which house is left generic.
 - **Plants → pays:** Lepidus falls away (Ch 27, 31); the second heir. Plancus’s first letter cut 2026-11-07 (storyboard fix 9); Ch 27 introduces him.
-
----
-
-# SC-53: Across the Tiber
-
-POV: Cleopatra
-Date / place: Transtiberim / Horti Caesaris working lodging (CLEO-1) · late March 44
-Canon refs: D10 · *Att.* 14.8 queen’s flight energy
-Info ENTER: Protector dead; Rome hostile weather
-Info EXIT: She decides to leave rather than buy a page for Caesarion from Antony’s house
-Overhear risk: Court medium
-
----
-
-Cleopatra had not yet given the order to pack.
-
-The servants had been told to air the chests, which was a different thing. From the garden villa across the Tiber, Caesar’s green claim on the city’s edge, she could see the smoke still standing over the Forum where the pyre had been, a week old and refusing to clear. A queen without a living Roman guarantor was a story other people finished. Romans had been finishing hers at dinner long before the knives.
-
-Ammonius, who ran her household and spoke for her in the Roman salons, wanted her to stay.
-
-“The will names the great-nephew,” he said. “It does not name the boy, and it does not deny him. Caesar’s papers are in Antony’s house, all of them, notebooks and money both. Antony is reading them aloud to the Senate a little at a time and finding in them whatever he needs. One of his friends has let it be known that a page might be found about Egypt, if Egypt were still here to be asked about it.”
-
-“For a price.”
-
-“Everything in that house has a price now, majesty. The price may be worth it. If Rome calls him Caesar’s son, even once, in a decree, he has a claim no one can take back.”
-
-Cleopatra looked across the room at Caesarion, who was not yet three and had been allowed to help air the chests and was sitting inside one. She knew the argument. She had made it to herself every night since the Ides. A son of Caesar in Rome was a claim. A son of Caesar in Rome was also a boy in a city that had just killed his father in a room full of friends, and had then argued for two days about whether the killing was murder.
-
-A Roman clerk arrived mid-morning with a polite face and an impolite list, from whoever now spoke for the gardens. Any crates for the river would be inspected for the people’s interest.
-
-“There are no crates for the river,” Cleopatra said. “There are chests being aired.”
-
-“Then the people will be glad to see them aired, majesty.” He walked along the line of them as if he had been asked to. At the last chest he stopped, because the child was in it, and he looked at Caesarion the way he had looked at the linen, with the same small, careful interest, and wrote something down.
-
-“What are you counting?” Cleopatra asked.
-
-“Only what is in the house, majesty. In case it is asked for.”
-
-“And the boy?”
-
-The clerk smiled. “Everything in the house, majesty.”
-
-He bowed and went. At the garden’s first turn he stopped for the porter who had let him in, and his voice came back up the path on the wind: something about queens and children and who would be asking.
-
-Ammonius started after him. Cleopatra stopped him with two fingers.
-
-“He has done us a service,” she said. “He has told me what a page in Antony’s house would cost.”
-
-“Majesty, the claim…”
-
-“The claim will keep. It kept in Alexandria for three years before any Roman wrote it down. It will not keep in a chest in Rome with a clerk’s number on it.” She went across and lifted the boy out. He was heavier than he had been in the autumn, and complained. “Pack the chests. All of them. We go down to Ostia as soon as there is a ship that is not Roman, and we go without asking anyone’s friend for a page.”
-
-Ammonius bowed. Then, because he was useful and expensive, he produced a smaller tablet: the old account with Cicero, books promised from the library at Alexandria and never sent, and Cicero’s rudeness about it, which he had repeated in every dining room in Rome. “If we settled it before we sail, one mouth in Italy would be kinder.”
-
-“Pay him from Alexandria, if you must,” Cleopatra said. “He writes well, and he thinks I am a bad debt. I would rather be a bad debt than a line in someone’s annals.”
-
-Caesarion asked, in the frank cruelty of children, whether Father would come to the ship.
-
-“Father belongs to their Forum now,” Cleopatra said, and gave him the chest’s lid to hold, so that he would be helping.
-
-At night she walked the dark paths once, memorising the smell of Italian wet earth, and thought of the golden statue in Venus’ temple, her face in Roman metal beside the mother of the Julii, where Caesar had set it and the whole city had walked past and said nothing. She left it there. Once she was on the water, someone in Italy would finish her story for her: clerks, Liberators on a rock, or a boy whose name had not yet arrived with a seal. She meant to finish her son’s herself.
-
----
-
-## Continuity notes (SC-53)
-- **Knows / learns:** the lodging (CLEO-1); she decides on the page to leave (Gate 3 readers 1 and 2, 2026-11-04): Ammonius argues for staying while Caesar’s papers in Antony’s house might yield a page recognising the boy, for a price; the clerk counting Caesarion with the linen turns her; Caesarion present (Egypt’s heir, Rome’s nothing). Ammonius runs her staff; the Venus Genetrix statue; Cicero’s books unpaid. A clerk inspects the packing. She pays the earlier gossip about gardens, queen and child; it is not her introduction.
-- **Plants → pays:** Ch 27 courier confirms only that she sailed.
-- **Must not:** no claim she was in the dagger circle; the *regina* debate stays out of her POV.
 
 ---
 
@@ -211,6 +143,10 @@ He thought, for no reason, of Spain. He had got there late and sick, after the b
 ---
 
 # Chapter 20: End matter
+
+## Continuity: full revision 2026-12-27 (independent review M1)
+- **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** “Caesar’s paper” → “Caesar’s acts” (O9).
+- SC-53 (Cleopatra across the Tiber) cut. Her departure is left to the courier in Ch 27; Caesar’s papers in Antony’s house are now shown from Calpurnia’s side (Ch 17) and Antony’s (Ch 22).
 
 ## Act 3 exit state
 Public: Caesar a martyr. Elite: amnesty and fear. Liberators broken in the capital. Octavian elsewhere. SIDE-1 unsolved.
