@@ -71,7 +71,7 @@ At grey light he sat up on the edge of the bed and pressed his thumb into the pa
 
 “Everyone dreams.”
 
-He told her anyway, because she was waiting and he was polite even at dawn. He had been lifted up above the clouds, he said, a long way, until Rome was a stain, and a hand had taken his. He did not say whose hand. He did not need to. She had been the chief priest’s wife for fourteen years and knew what it meant in the old books when Jupiter took a man by the hand; it meant the greatest honour there was, or it meant that he was finished with, and the books did not say which. Caesar said it was a very great honour, and said it the way he reported a vote.
+He told her anyway, because she was waiting and he was polite even at dawn. He had been lifted up above the clouds, he said, a long way, until Rome was a stain, and a hand had taken his. He did not say whose hand. He did not need to. She had been the chief priest’s wife for fifteen years and knew what it meant in the old books when Jupiter took a man by the hand; it meant the greatest honour there was, or it meant that he was finished with, and the books did not say which. Caesar said it was a very great honour, and said it the way he reported a vote.
 
 The first clients were already in the atrium. She could hear them, the shuffle and the low voices, men who had been up since before light in order to be seen to be early.
 

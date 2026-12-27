@@ -4,66 +4,6 @@
 
 ---
 
-# SC-60: Petty News
-
-POV: Cicero · Campania villas
-Date / place: Fundi / Matius orbit · letter desk
-Canon refs: *Att.* 14.1–4 · Chain 4 residual · D3
-Info ENTER: Joy at tyrannicide · EXIT: Needs forces/money; hungers for daily scraps
-Overhear risk: Letter couriers
-
----
-
-Cicero had been writing since first light. He was still at it when a second courier arrived, dusty, on the heels of the first, and a neighbour with a taste for Athens arrived thirsty. The shade at Fundi became a small Forum with worse wine.
-
-“You came south early this year,” the neighbour said, as if a villa were a confession.
-
-“The coast road was dry,” Cicero said. It had also been the road away from Antony’s Forum, where a former consul could walk out in the morning and not be sure of walking home. Formiae next, then Puteoli. He meant to call it a season.
-
-“If they have no money and no men,” Cicero told the neighbour, “they have a beautiful murder and a short future.”
-
-The neighbour smiled as if force were a vulgar digression. “Surely the Senate…”
-
-“The Senate has no legions,” Cicero said.
-
-He heard that he sounded like Cassius. He disliked it, and disliked more that Cassius might be right.
-
-The first courier, sandals cracked, spoke over the neighbour without apology. “Antony has posted another.”
-
-“Another law out of Caesar’s papers?” Cicero asked.
-
-“Cut in bronze and up on the Capitol by noon. The men reading it say Caesar never wrote it. The men who paid for it say he did.” The courier shrugged. “The amnesty says what Caesar wrote stands. So Antony keeps finding things Caesar wrote.”
-
-Cicero had stopped guessing which were real and started counting.
-
-“Baker-rumour says the gardens aren’t walked yet but already sold in talk. And in three wine shops near the Circus, old men are using the boy as sport.”
-
-“Which boy?” the neighbour asked, pleased to be scandalised.
-
-“Octavius. Caesar’s paper-son. They call him a hopeful shadow, a squeak, a name that hasn’t learned to pay. One elder swore he’d last until the first unpaid veteran. Another bet a cup he’d be Caesar by Kalends if Campania kept saying it.”
-
-“And where is he,” Cicero asked, “while they bet on him?”
-
-“Off the Apollonia boat at some fishing place below Brundisium, to be safe. Then into Brundisium itself, when the garrison turned out to be his. Caesar’s old soldiers walked out on the road to look at him. Now he’s making for his stepfather’s villa on the bay, Philippus’s, near Naples.”
-
-Puteoli was on the same bay. Cicero did not enjoy the arithmetic.
-
-“Did anyone in the Forum say the name as if it cleared?”
-
-The courier shrugged. “As if it amused. Not as if it cleared.”
-
-He tipped the cracked-sandal boy, scratched *not yet* in a margin, and underlined it twice.
-
-Sphaerus, Hirtius’s secretary, brought a note from his master, polite, useless.
-
-“He asks after your health, Cicero.”
-
-“Tell him it is excellent,” Cicero said, “and that it intends to stay out of Rome.”
-
-Cicero answered later. First he let the room empty. When it had, he stacked finished letters by the door until the pile reached his knee. Then he wrote Atticus a milder version of *the deed was fair; the result is nothing*.
-
----
-
 # SC-60a: Market Day
 
 POV: Cassius · the Appian Way below Lanuvium
@@ -260,6 +200,9 @@ She went in. Brutus walked to the end of the gravel and back, and then again, an
 - **SC-60b (Nysa, mid → late April 44, T10/T1):** altar on the pyre site; offerings; *To the father of his country*; the false Marius leads prayers and curses the men of the Ides. The Numidian column goes up (Suet. *Jul.* 85). Antony has Marius killed without trial; crosses and the Rock (App. *BC* 3.2–3), the thread woman’s son. With Antony in Campania, Dolabella pulls the column down in person; more crosses and the Rock (Cic. *Phil.* 1.5). Nysa stands on the pale square at dusk, then buys the oil.
 - **SC-60c (Cicero, 1 May 44, Puteoli):** *O my wonderful Dolabella* (*Att.* 14.15); Tiro: the dowry (third instalment overdue); Tullia married at twenty-eight, divorced while carrying his child, died at Tusculum Feb 45; copy of the paragraph sent to Dolabella.
 - **Plants → pays:** Trebonius at Smyrna and Dolabella (Ch 29); Dolabella’s death (Ch 31 SC-87a); the name war (Ch 22).
+
+## Full revision 2026-12-27 (independent review M1, M2)
+- SC-60 (Cicero at Fundi with the couriers) cut. Its news is carried elsewhere: the acts in bronze from Caesar’s papers (Ch 22 SC-63, Antony and Fulvia); the boy at Brundisium and Philippus’s villa (Ch 22 SC-62); “hopeful shadow” (Ch 5, 22, 24).
 
 ## Voice pass 2026-11-11
 - **Decisions:** 2026-11-11 (continuity audit, Ch 15–23): Tullia’s death is now “fifteen months ago, in February” (Feb 45, unchanged, but a reader misread “the February before last”); the courier has Octavian land below Brundisium first (Ch 20 “Not Brundisium”); Trebonius’s account of his talk with Antony now matches Ch 15. SC-60 heavy edit (the courier’s epigrams and “the Senate is a throat” cut; he hears himself sound like Cassius). SC-61 light edit.

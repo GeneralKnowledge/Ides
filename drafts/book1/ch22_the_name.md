@@ -66,10 +66,43 @@ That evening they walked the villa’s outer path where the gardeners had gone i
 # SC-63: The Boy
 
 POV: Antony · Rome / Ops orbit · Canon: M13 · Fulvia
-Date / place: April 44 · Temple of Ops, Rome
-Info ENTER: Consul; veterans near · EXIT: Hears the boy is calling himself Caesar and laughs; “who has the keys” (reduced to one beat 2026-11-11)
+Date / place: Late March, then April 44 · Antony’s house; the Temple of Ops, Rome
+Canon refs: Plut. *Ant.* 15; Cic. *Phil.* 2.35, 2.93–97, *Att.* 14.12 (Faberius; Deiotarus; the acts in bronze)
+Info ENTER: Calpurnia’s chests unopened · EXIT: Fulvia and Faberius finish what Caesar meant (Deiotarus); Antony drinks and does not say no; hears the boy is calling himself Caesar and laughs; “who has the keys”
 
 ---
+
+Calpurnia’s chests had stood in his dining room for a week before Fulvia opened them.
+
+He had meant to. He had had them carried in on the night of the Ides, eleven of them and the money, Caesar’s freedman Phileros weeping at the door and saying *into your own hand, consul, she said into your own*, and he had put his own hand on the top one to show that it had been done, and then he had gone to bed and not got up again until noon. Since then he had walked past them going in and out. They were locked. He had the keys. He kept meaning to.
+
+Fulvia had sent for Faberius.
+
+When Antony came in that night the secretary was sitting on a stool with the lids up all round him, and Fulvia on a chair beside him with a lamp, and the floor was covered with tablets laid out in rows, the way a farmer lays out seed to dry. Faberius had his seed-small hand and a face like a man at a funeral that is going on too long. He got up when Antony came in. Fulvia did not.
+
+“There are memoranda,” she said, “for things he had decided and not yet published. Grants. Exemptions. Citizenship for some towns in Sicily. The amnesty says that what he decided stands.”
+
+“Then publish them.”
+
+“They are not all finished.” She picked up a tablet from the nearest row and held it out to him without looking up. “This is King Deiotarus, who backed Pompey and lost half his kingdom for it. Brutus pleaded for him at Nicaea, and Caesar said he would think about it. Faberius heard him say so.”
+
+Antony took the tablet. It was a note in Caesar’s hand, three lines, half a sentence, the rest in the private shorthand that only the secretary could read.
+
+“It isn’t finished,” he said.
+
+“It could be.” Fulvia looked at Faberius, and Faberius looked at the floor. “The king’s agents are in Rome. They have ten million sesterces with them and nobody to give it to.”
+
+Antony stood holding the three lines. He thought of Caesar at Nicaea, which he had not seen; of Caesar at his table, signing letters with one hand while he talked; of how much of what Caesar had meant had ever been finished, and by whom. He could hear the Forum outside, a long way off, the noise it made at night now.
+
+“He would have done it,” Fulvia said. “He told everyone he would do it. All Faberius would be doing is writing down what he meant.”
+
+“And the ten million?”
+
+“Is what it costs to be the man who knows what he meant.”
+
+Antony gave the tablet back to Faberius. He did not say yes. He sat down on the end of a couch among the rows of wax and poured himself a cup and drank it, and Fulvia, watching him, nodded to the secretary, and the secretary sat down again and drew a clean tablet to him, and began.
+
+By the end of April there were bronze tablets going up on the Capitol every week with Caesar’s acts on them, and men stood in front of them reading aloud, and some of the men said that Caesar had never written half of it, and the men who had paid for it said that he had.
 
 The keys to the Temple of Ops hung on a clerk’s cord, and Antony had the clerk stand where he could see him. It was the Parthian war chest in there, seven hundred million under the harvest goddess, and since the Ides it had answered to the consul. He liked the noise the keys made when the man shifted his feet.
 
@@ -168,6 +201,9 @@ The freedman held the first sale tablet ready. Octavian took off the ring, warme
 - **Plants → pays:** “hopeful shadow” called back (Ch 5); the veteran’s warning left unpaid in scene; SC-63 “who holds the keys” paid in SC-63b; Gaius Antonius (T8); Ch 28 “Philippus’s face”.
 - **Must not:** Octavian ≠ Augustus; no narrator preview of the cost. Not re-glossed: Brundisium, the posted acts, the city praetor (Ch 21); adoption law (Ch 18); fasces (Ch 7); Cisalpine (Ch 20).
 - **Decisions:** 2026-10-23 (Reuben): SC-63b added for T9.
+
+## Full revision 2026-12-27 (independent review M1, B2 of `03` Antony)
+- SC-63 opens late in March with Calpurnia’s chests (Ch 17) and the decision to use Caesar’s papers: Fulvia and Faberius lay the memoranda out in rows; the Deiotarus note, three lines unfinished, and the king’s ten million (Cic. *Phil.* 2.93–95); Antony drinks and does not say no; the acts go up in bronze on the Capitol (carried here from the cut Ch 21 SC-60).
 
 ## Voice pass 2026-11-11
 - **Decisions:** SC-63 reduced to one beat (Antony hears the boy is calling himself Caesar, laughs, “who has the keys”; Fulvia looks at the agent’s boots); the veteran’s syllogism and the squeak/shadow exchange cut, since SC-63b does that work. SC-62 light edit.
