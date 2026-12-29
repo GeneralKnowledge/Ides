@@ -98,11 +98,27 @@ Brutus shook his head. “If we kill them in piles, we are not liberators. We ar
 
 “And Antony is not Caesar,” he went on. “Take Caesar away and he is a consul with a good name and a great hunger to be thanked. Give him the Republic to save and he may save it with us. Men like that go where the honour is.”
 
-“You are very sure of what Antony will do,” said Trebonius, from the wall.
+“I can tell you one thing he will do,” said Trebonius, from the wall. “He will keep his mouth shut.”
 
-“I am sure of what I would do,” said Cassius, “in his place.”
+They looked at him.
 
-Nobody answered him.
+“Narbo. Last summer, when we rode out to meet Caesar coming home.” He said it lightly. “The inn had fleas and we shared a tent at the river. I asked him how long he thought a man could go on being grateful. Then I put it a little further than that. Not much. Enough.”
+
+“And?” said Cassius.
+
+“He rolled over and said he was tired. In the morning we talked about horses.” Trebonius pulled a dead leaf off the fig and looked at it. “That was seven months ago. Caesar has given me Asia since. Caesar still has me to dinner.”
+
+“Or he is keeping it,” Cassius said. “A man does not sit on a thing seven months for nothing. He is keeping it for the day it is worth more than your head.”
+
+“Then he has had seven months to find that day, and he has not found it.”
+
+“He has not needed to.”
+
+Brutus said, “He has had seven months, and he has said nothing. I will take that.”
+
+“You will take it,” said Cassius. “Trebonius will be the one who pays for it, if it is wrong.”
+
+Trebonius dropped the leaf. “I have been paying for it since the summer,” he said. “Every time I eat at Caesar’s table.”
 
 Decimus ticked them off on his fingers: the door of the hall, the turn of the portico. “Antony in the room means noise. Antony outside means a chance to speak after. Trebonius has his Gaul paper.”
 
@@ -118,9 +134,7 @@ A slave came through the gap in the hedge with two empty pots on his hip, saw fo
 
 Cassius looked at him a long moment, and then at Brutus, and let it go for now.
 
-A little later a foot scuffed beyond the hedge again, too near. The talk turned to things anyone might hear: rain, a cousin’s wedding, whether the chickens had been rude. The foot retreated, or nearly did.
-
-In the lane beyond the garden gate, still smiling as if cousins and chickens had satisfied them, Decimus wiped garden-dirt from his palm onto his tunic.
+In the lane beyond the garden gate Decimus wiped garden-dirt from his palm onto his tunic.
 
 “You got your spare,” he told Brutus, soft.
 
@@ -139,3 +153,6 @@ Where the lane met the street Decimus stopped at the fountain and washed his han
 - **Plants → pays:** Trebonius’s delay (Ch 13, 15); Gaul paper as a market-day leash; the Curia in Pompey’s theatre and the statue (Ch 15, 16).
 - **Must not:** no “friendship was the key”; no modern weekdays.
 - **Decisions:** 2026-11-11 (voice pass). SC-22 rewritten in full: Cassius asks Decimus for the Campus route as if for the games, and Decimus answers as an engineer (side door, Carmental gate, east portico, the chair eleven feet from Pompey’s statue) before he sees what he has drawn; he also solves Antony for them. SC-23 light edits: “So it was decided”, the sandals exchange and the chickens repartee cut.
+
+## Continuity: second review edit 2026-12-29
+- SC-23: Trebonius plays the Narbo card planted in Ch 7.1 (Plut. *Ant.* 13): he sounded Antony there seven months ago and Antony told nobody; the argument becomes a wager on Antony’s silence; Cassius: he is keeping it “for the day it is worth more than your head”. The second eavesdropper beat and the chickens small talk cut. Log: archive/pass_logs/second_review_edit_2026-12-29.md.

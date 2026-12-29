@@ -220,9 +220,9 @@ The steward put the bag on the board. He had brought the whole sum with him, and
 
 Sosia wrote it: *Fulvia, wife of M. Antonius, hostis: called, per Sosia, in full.* He put the fee beneath, under *prudence*.
 
-“Atticus hasn’t called his,” he said. “They say he has lent her more. Without interest.”
+“They’ll say on the Janus you’ve chosen a side,” he said.
 
-“Atticus can afford his friends.” Hordeonius took up the cloth. “It is nothing to do with sides. I should have done the same to the other man’s wife.”
+Hordeonius took up the cloth. “It is nothing to do with sides. I should have done the same to the other man’s wife.”
 
 He wiped his two fingers. Then, since the cloth was in his hand, he wiped the place on the board where the bag had stood.
 

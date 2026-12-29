@@ -18,7 +18,7 @@ That summer Octavian kept his camp in the north, among tents that had stood sinc
 
 A courier brought the Senate’s thanks for Mutina, and the thanks were not for him. Decimus had the triumph and the dead consuls’ legions, the Martians among them. Octavian was to be thanked and left behind. He read the decree once and gave it to Agrippa, who read it twice.
 
-Segulius Labeo came to dinner in the camp that month, because Labeo came to dinner everywhere, and told the saying from Cicero’s table to Octavian’s face, and Octavian gave him the answer Labeo would carry north to Decimus. Afterwards he sat on alone with the three verbs going round in his head in their order, like coins being counted, and found that he could not make the last one come out as only a joke.
+
 
 “They will say you let Antony get away,” Agrippa said.
 
@@ -26,11 +26,11 @@ Octavian’s throat tightened once, shame or fever; he didn’t sort it. He look
 
 He had the clerks open the nearest chest where Agrippa could see the count. When a tribune started a sentence about the Senate’s honours, Octavian cut him with a nod toward the queue of soldiers. “Honours after the line is fed.”
 
-A centurion from the Martians said it first, loud enough for the pay line: “They want us under Decimus. Him that fetched Caesar out of his house that morning. And who pays us there?” A tribune said much the same at greater length, without looking at Octavian’s face. Afterwards Agrippa put the noise into one sentence Octavian could keep: the ranks wanted a consul who was *theirs*, who paid them, and who had the name. Two chairs were empty.
+A centurion from the Martians said it first, loud enough for the pay line: “They want us under Decimus. Him that fetched Caesar out of his house that morning. And who pays us there?” Nobody in the line answered him. In Rome two consuls’ chairs stood empty.
 
 Philippus wrote from Rome in the stepfather’s hand Octavian had learned to read sideways, every warning folded inside a piece of news. The House was frightened and could not say of what. Decimus was a Liberator with a triumph and a thinning army, not a consul. Antony was over the Alps with Lepidus’s legions. Some of the fathers wanted a consul who obeyed and would settle for one who was young. And then, as if he were only reminding a boy of his lessons: the law wanted forty-two years for the chair. *You have nineteen. Count them before anyone else does.*
 
-Octavian counted them. Then he sent the centurions.
+Octavian read the line twice. Then he sent the centurions.
 
 There were four hundred of them in the end, centurions and picked men from every legion, because the ranks would not trust a smaller number to come back with the truth. They went down to Rome in July with the soldiers’ asks in writing: the money the Senate had voted them and not paid, and a consulship for the man who paid. Octavian did not go. Agrippa did not go. Octavian walked the camp in the days they were away and was polite to everyone and slept badly, and on the eighth night he was sick behind the horse lines and told no one.
 
@@ -74,12 +74,6 @@ He ate. He ate standing up, bread and cheese from a soldier’s pack, on the ste
 
 While he ate, Octavia gave him the household news, the way she had put it in letters he had not had time to read. Calpurnia had gone to her father’s. The old house’s freedmen were scattered: one keeping a wine shop by the Circus, two gone to Lepidus with the Domus, one girl in Antony’s kitchen on the Carinae.
 
-“She counted heads at your games for his steward,” Octavia said. “Matius heard it. Somebody laughed at the number at Antony’s dinner.”
-
-Octavian swallowed. He remembered the cheap rows standing. “What’s her name?”
-
-Octavia did not know. Octavian looked past her at Agrippa, who nodded once and wrote nothing down, which meant he would remember.
-
 The senators came to meet him in the afternoon. They came in twos and threes, in their bordered togas, and made speeches on the steps about the Republic and the young Caesar’s piety, and Octavian thanked each of them by name, because he had learned all their names in the winter from Cicero’s letters and Agrippa’s lists. Some of them had voted a week before to send the African legions out against him. They did not mention it. He did not mention it either.
 
 Cicero came last.
@@ -104,11 +98,9 @@ He did not touch them. He sent a tribune with a guard and a clerk with tablets, 
 
 “Feed the line,” he said. “Then the honours.”
 
-One man in the line he remembered afterwards. A centurion in old boots, newly stitched at the left heel, came up with his century on the second afternoon, took his coin, made his mark, and then did not move on. He asked the clerk whether the roll still had his plot on it, by Capua, fourth line from the Volturnus road. The clerk found it with his thumb and said that the stones were a matter for after. The centurion nodded as if he had expected nothing else and went away with the coin in his fist. *Laberius*, the clerk had written. Octavian had the line copied on to a separate tablet and put it with the list of his father’s freedmen that Agrippa was making, and could not have said why.
-
 The line was fed on the second evening. The election was on the nineteenth.
 
-They held it on the Field of Mars, where the voting pens were, with the legions camped round it close enough to hear. Octavian had wanted Pedius for his colleague, and Pedius was willing. Pedius was his cousin, another grandson of Caesar’s sister, a share of the last quarter of the will to Octavian’s three, a grey man past fifty who had fought in Spain for his uncle and wanted, now, mostly to be left alone. He stood next to Octavian in the white toga of a candidate and coughed into his fist. The centuries came up in their order and voted, and the heralds called them, and the count was never in doubt, and everyone knew it, and still they counted, because counting was what made it a law.
+They held it on the Field of Mars, where the voting pens were, with the legions camped round it close enough to hear. Octavian had wanted Pedius for his colleague, and Pedius was willing. Pedius was his cousin, another grandson of Caesar’s sister, a share of the last quarter of the will to Octavian’s three, a grey man past fifty who had fought in Spain for his uncle and wanted, now, mostly to be left alone. He stood next to Octavian in the white toga of a candidate and coughed into his fist. The centuries came up in their order and voted, and the heralds called them, and the result was never in doubt, and everyone knew it, and still the heralds called every century to the end, because that was what made it a law.
 
 The augur had taken the auspices at dawn. Octavian had stood beside him on the hill in the cold, and watched him mark out the sky with his staff, and they had waited. Birds came over from the river. Vultures, the augur said. Six of them. They went over high and slow and away toward the Janiculum.
 
@@ -122,7 +114,7 @@ Agrippa had counted. He said six, and then six. He said it was a hot summer and 
 
 Octavian looked up a moment longer than he meant to. He would not correct them.
 
-He felt sick after the count, stomach, not omen. A taste of metal rose; he swallowed it and kept his fingers on the chest lid until the shake stopped. Twelve lictors shouldered the bound rods and walked ahead of him, and men stepped out of the street for the rods before they looked to see whose face came behind. A herald stumbled over *consul* and *nineteen* in the same breath, as if the two words had never met. Octavian let him find his way to the end.
+He felt sick after the vote, stomach, not omen. A taste of metal rose; he swallowed it and kept his fingers on the chest lid until the shake stopped. Twelve lictors shouldered the bound rods and walked ahead of him, and men stepped out of the street for the rods before they looked to see whose face came behind. A herald stumbled over *consul* and *nineteen* in the same breath, as if the two words had never met. Octavian let him find his way to the end.
 
 There was one smaller vote first, which Antony had kept from coming to a vote through the whole of his consulship. The thirty lictors who stood for the city’s old wards were called to the Capitol and passed the adoption into law. It took less time than the auspices had. Octavian had been signing himself Caesar since the May before; now the clerks could write it without a note in the margin.
 
@@ -196,7 +188,7 @@ A rider came up from the bridge an hour later with a letter, beautifully written
 
 By noon the recruits had begun to go, not all at once and not with noise. A tent-group here, a century there, walking out of the gate with their shields on their backs as if they had been sent on fatigues, and not coming back. Some went south over the bridge after Plancus. Some went east toward the boy, whose name was on the law that had condemned their general. Some just went home. The centurions did not stop them. The centurions were going too.
 
-Decimus watched from the bank of the ditch. He counted them as they went, from habit, and when the number stopped being a number he went to look at the maps.
+Decimus watched from the bank of the ditch. He timed them from habit, file by file, a legion to every so many breaths, and found he had judged the bridge right to within a quarter of an hour. Then he went to look at the maps.
 
 That evening the camp was so quiet he could hear the river. He walked the lines alone with a lamp, past tents standing open with nobody in them, a pot still on a cold fire, a dice-board left in the middle of a game. At the end of the last row there was a horse-trough. He washed his hands in it, though there was nothing on them, and went back to the maps.
 
@@ -244,11 +236,13 @@ Octavian read Pedius’s letter at a table in the open, under an awning that did
 
 He had seen Decimus twice. Once at a dinner when he was sixteen, where Decimus had asked him about his horse and listened to the answer. Once, through other men’s mouths, on a morning he had not been in Rome for: the hand held out in the atrium, the litter, *Will you look in early?* He had thought for a year that when he finally met the man again it would be with a sword between them, and he had thought about what he would say, and now there was nothing to say it to, and Antony had buried it.
 
-He found that what he felt was mostly that a sum had been done without him.
-
 “He is consul with you,” Agrippa said, meaning Pedius. “He will move what you ask him to move.”
 
 “I know.”
+
+Agrippa did not go. “There’s the other way,” he said. “The House would give you Antony. They’d give you anything this month. Go north with the legions and the rods and the Senate behind you, and finish what Hirtius started. You’d be the man who did it.”
+
+It was a good plan. Octavian had made it himself, in July, on the road to the river, and liked it for most of a day. He looked at the box on the mule.
 
 The Senate had made Antony an enemy in April and Lepidus an enemy in June. It had made Decimus a general with a triumph and then let him starve on a road. Octavian had their decrees in a box on the mule behind him, and their thanks for Mutina, which had not been for him, and the list of the men of the Ides, with Decimus’s name at the bottom, which no longer needed to be on it.
 
@@ -256,7 +250,7 @@ He took a fresh tablet and wrote to Pedius. *Move that the decrees against Anton
 
 The second letter was harder, and he wrote it to Lepidus, because a man who asked for the law first would want to be the one who brought the other two to the table, and because Octavian did not yet know how to begin a letter to Antony that Antony would not read aloud at dinner.
 
-When he had sealed both he sat with his hands flat on the table until the shake had gone out of them. He was nineteen. He had the city, and the treasury, and eleven legions, and the name. Antony had seventeen and the Alps behind him. The arithmetic had been the same in July. What had changed was that there was nobody left between them.
+When he had sealed both he sat with his hands flat on the table until the shake had gone out of them. He was nineteen. He had the city, and the treasury, and eleven legions, and the name. Antony had seventeen and the Alps behind him.
 
 Agrippa had come in under the awning and was reading the address on the second letter upside down.
 
@@ -264,7 +258,7 @@ Agrippa had come in under the awning and was reading the address on the second l
 
 “Yes,” Octavian said. “Send it anyway.”
 
-The column went by in the wind. He watched it a little longer, counting the standards out of habit, and then called for his horse.
+The column went by in the wind. He watched it a little longer, and then called for his horse.
 
 ---
 
@@ -287,3 +281,6 @@ The column went by in the wind. He watched it a little longer, counting the stan
 - **Decisions:** the pay-line centurion (Laberius, Aug 43) wears Gaius’s boots, his own size (Ch 30), newly stitched at the left heel (sewn at Bononia, Ch 37); resoled twice by Dec 43 (Ch 35).
 - **Decisions:** 2026-11-11 (outside read of Ch 19–24, inheritance check): SC-83 adds the curiate vote that made the adoption law after the election (App. *BC* 3.94; Dio 46.47), the step Antony had blocked since 44, so accepting the inheritance (Ch 22), paying the legacy (Ch 22) and the adoption are three separate acts on the page.
 - **Dramatic revision 2026-11-25 (row Y; P2):** SC-82c: after “The valley changed on its own”, the senior centurion of the recruits (a Mutina man) sends the morning return by his optio, then answers Decimus correctly and asks nothing; the extra foot on the bank is done, and he does not come up to say so. The summary sentence about recruits talking in the evenings cut. SC-83: opening sentence (“entered the politics of force”) made plain; the Martian centurion speaks like a soldier and Agrippa's sentence is reported plainly; Agrippa's “It's progress” cut; the two “belonged” sentences after the vultures cut (“He would not correct them” kept); “agenda” replaced. Cornelius and “He had not told him not to” unchanged.
+
+## Continuity: second review edit 2026-12-29
+- SC-83: Labeo’s visit to Octavian’s camp cut (Ch 31 reports it); Laberius in the pay line cut; Octavia’s household news kept without the games count, “What’s her name?” and Agrippa remembering (Nysa reaches the young Caesar’s house in Ch 38 by the list of Caesar’s freedmen, whose patron Octavian now is). SC-82c: Decimus times the legions over the bridge instead of counting them. SC-83b: Agrippa offers the Senate’s war against Antony; Octavian had made that plan himself in July and chooses the letters instead; the authorial sums cut. Log: archive/pass_logs/second_review_edit_2026-12-29.md.

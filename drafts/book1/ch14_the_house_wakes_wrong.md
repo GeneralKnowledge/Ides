@@ -122,15 +122,23 @@ Behind Phileros, Nysa stood with empty hands and a too-straight back, the postur
 
 In the atrium Caesar stood dressed for the street, with his tablets stacked on the table behind him. Nysa had followed as far as the doorway. Calpurnia had hold of the doorframe.
 
-“They are waiting,” Decimus said, easy, as he had said a hundred easy things in this house. “The whole meeting. You called them. If you stay home for dreams, they will say you are afraid.” Then he said the other thing. “Or that you are becoming a king who cannot be spoken to, who dismisses men because his wife saw timber fall in her sleep.”
+“They are waiting,” Decimus said, as he had said a hundred easy things in this house. “The whole meeting. You called them.” It had come out too quickly, and he went on to cover it. “Six hundred men on benches since first light. Half of them have brought petitions, and the other half have brought the men who wrote the petitions.” Nobody smiled. “If you stay home they will say you are afraid. Or that you send the Senate away because…” He looked at Calpurnia and could not find a way round it, and went through it instead. “Because your wife dreamed.”
 
 Calpurnia’s face changed.
 
-“Do not call my fear a king’s excuse,” Calpurnia said. “You have walked him through ditches and laughed him past philosophy. Do not walk him past me as if I were weather.”
+She did not answer him. She was looking at his arm. He had the left one close against his side under the fold of the toga, and had not known it until he saw her see it.
 
-Decimus had to answer her. “Domina, I walk him to the Senate he summoned. If he dismisses them himself, your dream still gets heard. If he stays, the city writes a different dream for him, and neither of us will like the author.”
+“Have you hurt it?”
 
-Decimus had said *domina* to her at dinner for years. This morning he heard himself say it.
+“This?” He let it hang. It felt worse hanging. “A horse at Corduba. It comes back in the cold. It was a bad horse; I sold it to a man from Gades and he thanked me.” He was still talking. “It’s nothing, domina.”
+
+He had said *domina* to her at dinner for years. This morning he heard himself say it.
+
+“Will you bring him home yourself?” she said. “After.”
+
+“I have the games at the theatre. My gladiators are there; I shall have to see to them.” That was true, and he heard how it sounded. “Somebody will walk him back. Half the Senate will want to.”
+
+She went on looking at him. Caesar was looking at the tablets on the table, and had not heard any of it.
 
 Phileros cleared his throat. “The litter is ready. The chickens would not eat, but that is not…”
 
@@ -140,13 +148,11 @@ Phileros cleared his throat. “The litter is ready. The chickens would not eat,
 
 Decimus had heard it on the doorstep: the morning’s animal opened, the liver wrong, the haruspices sending word that the gods did not like the day.
 
-“Sacrifices are often sour,” Decimus said. “Birds are often rude. If we postpone for every rude bird, Parthia will send its own haruspices and laugh.” He stepped closer, close enough that the slaves would not hear, and knew that Calpurnia had not finished with him. “Come and dismiss them yourself if you must. Do not send a message that smells of terror. You are not a message.”
-
-He heard how smooth he sounded and went on. It had got them through Spanish gates when the wine was bad. It would get Caesar through this door.
+“Sacrifices are often sour,” Decimus said. “If we waited on every rude bird the Parthians would die of old age before we got there.” It was a joke for a camp, and it fell on the floor of the atrium and lay there. He stepped closer, out of the slaves’ hearing. “Come and dismiss them yourself, if you must. Say it to their faces. Do not send them a slave with a message.”
 
 Caesar was silent. The silence scared Decimus more than anger would have.
 
-“Make your own courage the omen,” Decimus said, quieter. “The Senate has sat since first light. Come.”
+“Come,” Decimus said.
 
 He put out his hand, and his chin tipped half a breath toward the door, as it had on the road in Spain when a ditch was clear. Calpurnia saw it. Her mouth tightened. Decimus held the hand out anyway.
 
@@ -177,7 +183,7 @@ Decimus kept his hand available until Caesar no longer needed it, then let go as
 ---
 
 ## Continuity notes (SC-35c)
-- **Knows / learns:** Caesar will attend. Decimus’s case: how it looks, the Senate waiting, courage as an omen, a short session. Calpurnia says something he has to answer. The king-word recalls Ch 7.
+- **Knows / learns:** Caesar will attend. Decimus’s case: how it looks, the Senate waiting, a short session. 2026-12-29 (second review, Reuben’s pass 2): Decimus made worse at lying (too quick, a joke that falls flat, an over-explained arm); Calpurnia sees him holding his left arm against his side under the toga and asks whether he will bring Caesar home himself; he answers with his gladiators at the theatre (true: Nicolaus 25–26, App. 2.118). Caesar hears none of it. The epigrams (“neither of us will like the author”, “You are not a message”, “Make your own courage the omen”) are gone.
 - **Plants → pays:** the chin-tip, ditch timing and Campus route trust pay Ch 4; the chin-tip fails under her eyes.
 - **Must not:** no Lupercalia, diadem or three-refusals list.
 

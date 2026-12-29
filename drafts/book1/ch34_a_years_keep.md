@@ -116,8 +116,6 @@ He did not need the tablet. He remembered the entry: *Fulvia, wife of M. Antoniu
 
 A client came, a grain factor wanting to know what a proscribed man’s warehouse would fetch at auction. Hordeonius named a figure and refused to bid. He wrote the refusal under *prudence*, from habit, and then sat looking at the word.
 
-Atticus had put kindness on the books when kindness was the worst risk in Rome, and now it had cleared, in Antony’s own hand. Hordeonius could not buy it now. The market in it had closed in April, and he had been on the wrong side.
-
 Calenus’s steward came at the third hour. Hordeonius knew him by sight: a grey, careful freedman who had paid his master’s bills on the Janus for ten years and never once haggled in public. He came the long way round, past the posted board, and stood at the stall with the face Hordeonius had seen on every borrower since the lists went up, the face of a man doing arithmetic he would rather not be seen doing.
 
 “A loan,” the steward said. “For the household. Wages.”

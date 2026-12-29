@@ -17,33 +17,35 @@ Overhear risk: Extreme
 
 In the Forum Romanum Antony didn’t need a poet. He needed a corpse, a toga that could still show holes, and a crowd that had been paid in promises since the will leaked.
 
-The Senate had voted the funeral in the same sitting as the amnesty, and hoped, without saying so, for dignified and brief. Antony had read the hope on their faces and declined it. He was the consul, the dead man’s colleague, and the one man in Rome with the right to stand up and speak.
+The Senate had voted the funeral in the same sitting as the amnesty, and hoped, without saying so, for dignified and brief. Antony had read the hope on their faces and declined it. He was the consul and the dead man’s colleague, and the speech was his.
 
-The Forum was packed to the temple steps. Heat came off the stone and off the people. Veterans stood in knots, waiting. Ordinary Romans had come for the money and the gardens, for grief, or to see.
+The Forum was packed to the temple steps. Heat came off the stone and off the people. The bier stood on the Rostra under a little gilded shrine, the body on ivory and purple, and behind it, under a sheet, a thing the undertaker’s men had carried up at dawn on poles. Antony had seen it in their yard the night before. He had not been able to look at it for long, and had paid for it.
 
-Antony did not make much of a speech. He had a herald read out the decrees, the long run of honours and powers the Senate itself had voted, and then the oath by which every senator had sworn to guard Caesar’s person with his own body. Read in a flat voice, in that light, each one sounded like a charge against the men who had voted it. After each Antony added a few words of his own, no more. Then he held up the toga with the holes in it, the way a soldier holds up a torn standard. The crowd’s anger was already in the air; he gave it somewhere to stand.
+He had a herald read the decrees: the long run of honours the Senate had voted, one after another, and then the oath by which every senator had sworn to guard Caesar’s person with his own body. Read flat, in that light, each one sounded like a charge against the men who had voted it. After each Antony said a few words of his own. He had meant to say more. By the third decree he found the crowd was saying the last words with him, half a beat behind, the way a cohort answers a centurion it trusts, and he stopped needing more and began to need less.
 
-“An extraordinary man,” he said, and heard the crowd take the words up and say them back to him. “An illustrious man…”
+“An extraordinary man,” he said, and they said it back. “An illustrious man.”
 
-Someone sobbed. Someone cursed Brutus by name. A veteran near the front reached for the cloth the way men reached for a donative. Antony’s arm did not yield. For a breath the two of them pulled at it. Antony kept his face between mourning and command. Too many tears and he was soft. Too few and he was cold.
+He took the toga off the bier and held it up on a spear-shaft so the back of the Forum could see it, stiff and brown at the holes. A veteran at the foot of the Rostra got a hand to the hem and pulled, not hard, the way a man pulls at a friend’s sleeve. Antony held on. For a breath the two of them had it between them.
 
-“Hold,” he told the nearest ranks, not loud. Holding looked like piety. It was also the only way the evidence stayed in one piece long enough to aim.
+“Hold,” he said, not loud, and the man let go and stood there with his hand still up.
 
-“You are enjoying this,” said the officer at his shoulder, low.
+Then Antony nodded to the undertaker’s men.
 
-“I am burying my friend,” said Antony.
+They took the sheet away. Under it was Caesar again, in wax, life-size, lying on his back on a board, coloured like a man and marked where the physician Antistius had found the wounds, twenty-three of them, in red. The men took hold of the cranks. The board came up, creaking, until the figure was upright above the bier, and then it began to turn.
 
-“You are doing both.”
+It turned slowly. The face went past first, smoother than the real one had been for years, the mouth set the way a mask-maker sets a mouth. Then the shoulder, and the cuts in it. Then the back, which no one had seen, which was where most of them were. Antony had counted the red marks in the yard by lamplight and had got twenty-two, and counted again. He did not count now. He watched the crowd.
 
-Antony did not answer that.
+It did not shout. That was the first thing. The noise went down, all across the Forum, as if every man in it had drawn breath at once, and the figure went on turning in a silence he could hear the cranks in. A woman near the front put both hands over her mouth. The veteran who had pulled at the toga was still holding his hand up, and his face had come apart.
 
-The body was the point. Fire found it in the Forum because the Forum decided, or because men who liked fire decided for it. Antony’s marshals had a pyre waiting out on the Campus. The crowd had other ideas, and the other ideas arrived with benches, tables and the wood from the lawcourts. An officer at Antony’s shoulder, a grey Gallic-war veteran who had watched towns burn from the wrong side, caught his sleeve. “Keep them off the shops. If the bakers burn, the city is hungry by the Kalends, and it will be you they are hungry at.”
+Then the face came round again, and the Forum let its breath out, and the sound it made was not one Antony had heard from a crowd before.
 
-A second officer, younger, smelling of oil and ambition, spoke across him. “Let them have the Liberators’ doors. That is what they came for.”
+He had meant to speak after it. He had three more sentences ready. He said the first and nobody heard him. Benches were already coming out of the basilica over people’s heads, and the judges’ chairs from the courts, and somebody had the tables from the moneychangers’ stalls. Antony’s marshals had a pyre waiting on the Campus. He shouted that it was on the Campus, and a man below him, a stranger, looked up at him kindly, as if he had said something about the weather, and went on pulling at a bench.
 
-Antony looked from cloth to pyre-smoke starting wrong and early. He didn’t pretend he owned every spark. “Keep them off the granaries,” he told the first officer. “Let the rest go where it likes.” The first officer’s mouth went flat. The second grinned.
+The officer at his shoulder, a grey Gallic-war veteran, had his sleeve. “Keep them off the granaries. If the bakers burn, it will be you they are hungry at.”
 
-The pyre took. Benches fed it. A veteran dragged a brand from the Forum fire. Another man took the next brand off toward the streets where the Liberators lived. Antony watched the first flame leave the body for a house and did not call it back. When the first shops began to burn toward those doors anyway, farther and faster than anyone was guarding the granaries, he felt the old clearness of a campaign, and something new under it that he did not like. The city was not waiting for his nod any more. The second officer was already too far forward to call back, and calling him back would have looked like fear.
+“The granaries,” Antony said. “Go.” The man went, and was swallowed.
+
+They lit it in the middle of the Forum, under the wax man, who was still turning, because nobody had told the undertaker’s men to stop. Then the first torches came out of the fire and went off into the streets, and Antony opened his mouth to call them back and found that he did not know what the words would be, or who would hear them. He had given the city somewhere to stand. It was standing there now, and it was not waiting for his nod any more.
 
 ---
 
@@ -60,7 +62,7 @@ Overhear risk: High
 
 Laberius had come up from Capua for the funeral because Gaius was going, and somebody had to bring him back.
 
-The man from Macedonia had gone round the wine shops on the day the news came and taken his list off the wall. There would be no Parthia. There would be no double pay on the far side of the Euphrates, and no donative there, because the man who paid it was lying on a couch of ivory on the Rostra with his wounds washed and a wax copy of him propped beside him for the people to see. Gaius had read the list off the wall twice, as if his name might still be on it somewhere further down, and then he had said he was going to Rome to see the body.
+The man from Macedonia had gone round the wine shops on the day the news came and taken his list off the wall. There would be no Parthia. There would be no double pay on the far side of the Euphrates, and no donative there, because the man who paid it was lying on a couch of ivory on the Rostra with his wounds washed and a wax copy of him made to be shown to the people. Gaius had read the list off the wall twice, as if his name might still be on it somewhere further down, and then he had said he was going to Rome to see the body.
 
 They stood at the edge of the Forum with men who smelled of leather and cheap wine, watching Antony lift the cloth. A one-eyed corporal beside them said that it was the philosophers, and then said it again, as if he had been told to remember it.
 
@@ -72,7 +74,7 @@ They stood at the edge of the Forum with men who smelled of leather and cheap wi
 
 Laberius looked. He had seen torn cloth before. He looked at the men round them instead: who had a stick, who had been drinking since morning, who had a face that was waiting for something to happen so that it could join in.
 
-When the pyre caught he felt the heat on his teeth. Somebody had piled the benches from the courts on it, and the judges’ chairs, and the women threw their jewellery in and the veterans their arm-rings, and the smoke came down over the crowd and made everyone’s eyes run, so that you could not tell who was weeping. A brand left the pyre in a stranger’s fist and went off toward the streets where the killers lived. Then another.
+When the pyre caught he felt the heat on his teeth. The women threw their jewellery in and the veterans their arm-rings, and the smoke came down over the crowd and made everyone’s eyes run, so that you could not tell who was weeping. A brand left the pyre in a stranger’s fist and went off toward the streets where the killers lived. Then another.
 
 Somebody was handing them out. A fuller called Quintus, who had stood next to them since noon smelling of the vats, had one already, and looked pleased, the pleasure of a man who has been waiting all his life for permission. An older veteran with a scar through his lip took one without being offered it. “Capua had a date coming while he breathed,” the scarred man said to nobody. “Now it’s only dirt.” The corporal pushed a torch at Laberius.
 
@@ -108,6 +110,7 @@ Laberius tore the hem off his own tunic and bound the hand, loosely, and stood u
 
 ## Continuity notes (SC-50)
 - **Full revision 2026-12-27 (independent review C1, B5, B13, C3):** SC-50b rewritten with Gaius. The Parthian levy Gaius joined (Ch 11) is gone with Caesar; he comes to Rome to see the body and Laberius comes to bring him back. The corporal’s and Laberius’s quips cut. Gaius takes the torch Laberius refuses (“I’ve got nothing else to give him”), burns his palm at a door below the Quirinal; Laberius follows him in and walks him out and binds the hand. The scar-lipped veteran takes a torch and keeps his “only dirt” line (Ch 38). Laberius’s refusal now costs him: he was in the street all the same.
+- **Second review pass 2026-12-29 (Reuben’s pass 4):** SC-50a dramatised in the room: the decrees and oath read flat with the crowd answering Antony’s refrain; the toga on a spear (App. 2.146); the wax image with the wounds marked, raised and turned by a mechanism (App. 2.147), twenty-three wounds (Suet. *Jul.* 82, Antistius); the silence, then the sound; Antony loses the crowd (shouts that the pyre is on the Campus and is not heard); benches, judges’ chairs, jewellery and arm-rings (Suet. *Jul.* 84). The two officers’ explaining dialogue and “You are enjoying this” cut; one officer and the granaries kept.
 - **Knows / learns:** the funeral (FUNERAL-1, soft date 20 March); Antony calculating but not all-seeing; an officer pushes back on grain. Rostra and eulogy; the masks are actors (Ch 16); cremation belongs on the Campus, but the fire is in the Forum. Laberius refuses a torch. A fuller, a woman carrying water and a veteran: Capua “had a date coming while he breathed. Now it’s only dirt” (D4; reworded 2026-11-11). The fire leaves the pyre for the Liberators’ doors.
 - **Plants → pays:** Capua unpaid (Ch 4) changes cost: the paymaster is dead; the market-day echo at the close.
 - **Decisions:** 2026-11-07 (storyboard fix 10): SC-50c “Water for No One” cut; Nysa’s day in the Forum is carried by SC-51.
@@ -138,7 +141,9 @@ Nysa was pinned at the mouth of a side street when the mob found a man who answe
 
 “I am Helvius,” the man said. “Helvius Cinna. I write poems. I was his friend, I came to mourn him. I am Helvius, not Cornelius, I am…”
 
-“Then you are a poet who killed him,” someone said.
+For a moment it held. A man at the front with a stick lowered it and said over his shoulder that he knew this one, he had seen him by the bier, crying like a woman. The poet turned to him with his whole face, and Nysa saw him believe it. He put his hand out to the man with the stick, to thank him.
+
+“Then you are a poet who killed him,” someone said, further back.
 
 Nysa saw the first stone. She didn’t see the last. She saw that there was ink under his thumbnail, black, on the hand he had put up in front of his face.
 

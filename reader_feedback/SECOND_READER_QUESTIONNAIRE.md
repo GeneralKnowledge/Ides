@@ -107,7 +107,7 @@ The book moves between many people, often within a single chapter.
 
 **19. (Understood / Judged)** The viewpoints come from very different places in society. Did that give you a convincing picture of Roman society as a whole? Was there any part of that world you felt was missing?
 
-*Optional prompts:* Was there a chapter where the switching felt especially effective, or especially disorienting? Did the five acts the book is divided into mean anything to you as you read?
+*Optional prompts:* Was there a chapter where the switching felt especially effective, or especially disorienting? Did the six acts the book is divided into mean anything to you as you read?
 
 ---
 
@@ -272,10 +272,11 @@ For reference only. Use it to place a scene or a reaction.
 | 27 | Provinces and Shadows |
 | 28 | Mutina Begins |
 | 29 | Smyrna |
-| **Act 5: Mutina to Philippi** | |
+| **Act 5: Mutina** | |
 | 30 | Mutina Field |
 | 31 | Isolation |
 | 32 | Consul |
+| **Act 6: Lists** | |
 | 33 | Lists |
 | 34 | A Year’s Keep |
 | 35 | Formiae Road |

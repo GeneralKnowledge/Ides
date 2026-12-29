@@ -72,13 +72,13 @@ Nysa went to it the first time because she was sent. The steward wanted oil from
 
 People brought things: bread, honey cakes, little jars of oil no bigger than a thumb. A soldier with one arm laid a bronze arm-ring on the step and walked away without looking at it. A woman Nysa knew from the Subura fountain, who sold thread and had never in her life been inside a house on the Palatine, knelt and put her forehead to the stone and stayed there. Somebody had written on the base in charcoal, then somebody else had cut it properly into the marble: *To the father of his country.*
 
-A man stood by the altar most days. He called himself Marius, the grandson of the great Marius, who had been Caesar’s uncle by marriage. He had a fine voice and a good beard and a story about his descent that grew longer every time Nysa heard it. He led the prayers. He took the offerings in at the end of the day for safekeeping. The crowd loved him, because he loved Caesar louder than anyone, and because he said the names of the men of the Ides out loud with a curse after each one, in the open Forum, where the Senate could hear.
+A man stood by the altar most days. He called himself Marius, the grandson of the great Marius, who had been Caesar’s uncle by marriage. He had a fine voice and a story about his descent that grew longer every time Nysa heard it. The crowd loved him, because he loved Caesar louder than anyone, and because he said the names of the men of the Ides out loud with a curse after each one, in the open Forum, where the Senate could hear.
 
 Nysa went again the next day, without being sent. She took nothing. She stood at the back of the crowd and looked at the stone and thought about the morning she had carried Calpurnia’s water in the grey and the master had gone out of the door, and the tablet in her tunic that was ash now. She did not pray. She did not know who she would have prayed to. It was only that the place was there, and she had nowhere else to stand that was his.
 
 On the fifth day the altar had a column.
 
-It went up in a night. Numidian stone, yellow and red, twenty feet of it, and the same words on the base, cut deeper. People said Marius had paid for it. People said the guilds had. By noon there were three times as many in the crowd, and they were swearing oaths on the column, and settling quarrels at its foot by swearing on Caesar’s name, and the Forum had a new court that no praetor sat in.
+It went up in a night. Numidian stone, yellow and red, twenty feet of it, and the same words on the base, cut deeper. By noon there were three times as many in the crowd, and they were swearing oaths on the column, and settling quarrels at its foot by swearing on Caesar’s name, and the Forum had a new court that no praetor sat in.
 
 Antony’s soldiers came for Marius at dawn on the seventh day.
 
@@ -94,7 +94,7 @@ The column stood ten more days.
 
 People still came, fewer, quieter, with nothing in their hands. The soldiers watched them from the steps of the temple and did nothing, and that was worse. Then Antony went south into Campania to see the veterans, and the other consul had the city to himself.
 
-Dolabella came at noon, with lictors and a gang of workmen with ropes and crowbars, and he came in person, which nobody had expected. He was young for a consul, younger than any man Nysa had ever seen behind the rods, with a handsome high-coloured face and the air of a man who has just been given a good part in a play. He stood on the temple steps while the workmen put their ropes round the column, and he made a short speech about order and the law and false gods, which the crowd did not hear because they were shouting.
+Dolabella came at noon, with lictors and a gang of workmen with ropes and crowbars, and he came in person, which nobody had expected. He was young for a consul, with a handsome high-coloured face. He stood on the temple steps while the workmen put their ropes round the column, and he made a short speech about order and the law and false gods, which the crowd did not hear because they were shouting.
 
 The column came down at the third pull. It broke in two places. The yellow stone was white inside.
 
@@ -146,7 +146,7 @@ Lanuvium was not exile. Exile came with a sentence. Lanuvium came with a road: e
 
 The Senate’s letter lay on the study table, moved by Antony, sealed in the Senate’s name. He was the city praetor. He was meant to be in the Forum hearing other men’s lawsuits, with ten nights outside the walls allowed him and no more. Now he might stay out as long as he liked. Brutus had read it twice and could not decide whether it was a kindness or a lock.
 
-Brutus walked the same garden paths until the gravel knew his sandals. Clients came to whisper loyalty and left before dusk. Rome was as far out of reach as Alexandria, and came to him only as rumour. A steward reported which roads still carried Antonian veterans like dust that refused to settle. Brutus thanked him by name.
+Clients came to whisper loyalty and left before dusk.
 
 “They call you immortal in the same breath they ask you to be quiet,” Porcia said. “They call the boy temporary in the same breath they price his debts. Neither compliment is meant for your safety.”
 
@@ -154,23 +154,11 @@ Brutus walked the same garden paths until the gravel knew his sandals. Clients c
 
 “Peace required a plan,” Porcia answered, and went in.
 
-Brutus drafted speeches for a city that would not let him deliver them. Ink dried on periods that would never meet a Forum. Twice he began a sentence that needed Caesar’s name as tyrant and found his hand stopping before the stylus could finish the cruelty. He read Cato into the hedges until a steward’s report of Antonian veterans drinking in the Forum made him set the scroll down mid-sentence. He pressed his thumb hard into the wooden rim of the bench.
+He drafted a speech for a city that would not let him deliver it. Twice he began a sentence that needed Caesar’s name with *tyrant* after it, and twice his hand stopped.
 
 Immortality, someone had written him, was better than peace. Brutus folded the sentence and didn’t burn it. Burning would have been a decision. He put the folded scrap under a weight shaped like a tiny Liberty, someone’s gift, someone’s joke, and hated how the joke still worked on him.
 
-Cassius’s letters, from his own house nearer the coast, smelled of ships and contempt. Brutus answered carefully, sentence by sentence. What he wrote could go where he could not.
-
-That afternoon a municipal clerk from a neighbouring town arrived with a blank tablet and a smile that wanted a signature. “Only a line,” the clerk said, “that we stood with liberty in March. For our records. If the winds change, the line protects us, or you.”
-
-Porcia, listening from the colonnade, said nothing, a question held in the air.
-
-Brutus saw the trap whole: a line that named him as guarantor of other men’s survival, useful to them now, useful to prosecutors later. “Write that your town stood with the Senate,” he said. “Do not write my name.”
-
-The clerk’s smile died. “Without your name the tablet is nothing we can show.”
-
-“Then keep it blank,” Brutus said. “I will not put my seal on a road full of Antonian dust.”
-
-The clerk left without clasping arms. Before supper the steward returned from the neighbouring town’s market with flour and a report that cost more than flour. Two clients who had meant to sleep at Lanuvium had already turned back, told at the gate there that Brutus’s house would not shield them.
+Cassius’s letters, from his own house nearer the coast, smelled of ships and contempt. Brutus answered them sentence by sentence.
 
 At dusk Porcia walked the gravel with him. She still favoured the leg a little. She had told the Lanuvium doctor it was an old fall, and he had believed her, because she said it the way she said everything.
 
@@ -193,7 +181,7 @@ She went in. Brutus walked to the end of the gravel and back, and then again, an
 ---
 
 ## Continuity
-- **Knows / learns:** the Liberators bottled up in Latium; Cicero sees the gap in force through letters and objects. At Fundi, a neighbour and two couriers in one room: the coast road away from Antony’s Forum (Formiae, Puteoli next); the acts posted in bronze on the Capitol; the boy off the boat from Apollonia at Brundisium, now at Philippus’s villa on the Bay of Naples (the name-taking is Ch 22); the city praetor’s ten-nights excuse, moved by Antony. Wine-shop elders treat the boy as sport, and Brutus hears it echoed at Lanuvium (18 miles down the Appian Way). Cassius is at his own house nearer the coast. Brutus returns a purse unopened; a town clerk refuses his seal on a “liberty” record. Porcia, a steward and a client press him; a plan costs a refusal. **T13:** at dusk Porcia tells her Ides morning: boys sent to the theatre; at the fourth hour she fainted; the women began the wailing; a boy told Brutus in the porch she was dead (Plut. *Brut.* 15). He stayed through about a hundred breaths and has not thought of them since. “In case you thought it was only you who had a morning.” She tells the Lanuvium doctor the leg is an old fall. His stylus stops before he finishes calling Caesar a tyrant.
+- **Knows / learns:** the Liberators bottled up in Latium; Cicero sees the gap in force through letters and objects. At Fundi, a neighbour and two couriers in one room: the coast road away from Antony’s Forum (Formiae, Puteoli next); the acts posted in bronze on the Capitol; the boy off the boat from Apollonia at Brundisium, now at Philippus’s villa on the Bay of Naples (the name-taking is Ch 22); the city praetor’s ten-nights excuse, moved by Antony. Wine-shop elders treat the boy as sport, and Brutus hears it echoed at Lanuvium (18 miles down the Appian Way). Cassius is at his own house nearer the coast. Brutus returns a purse unopened. (2026-12-29, second review: the town clerk and his “liberty” tablet cut, with the gravel and ink-drying opening.) Porcia, a steward and a client press him; a plan costs a refusal. **T13:** at dusk Porcia tells her Ides morning: boys sent to the theatre; at the fourth hour she fainted; the women began the wailing; a boy told Brutus in the porch she was dead (Plut. *Brut.* 15). He stayed through about a hundred breaths and has not thought of them since. “In case you thought it was only you who had a morning.” She tells the Lanuvium doctor the leg is an old fall. His stylus stops before he finishes calling Caesar a tyrant.
 - **SC-60a (Cassius, mid-April 44, T10):** Trebonius leaves for Asia before dawn from a posting station below Lanuvium (*Att.* 14.10); the market-day voice; on the Ides he talked with Antony about a debtor, remounts and Hirtius, as in Ch 15 (“He thought I was being friendly.” “You were.” “That’s the part I think about.”). Dolabella, twenty-five, in debt, “I was at his wedding”; Smyrna has good walls. “We should have done him too.”
 - **SC-60b (Nysa, mid → late April 44, T10/T1):** altar on the pyre site; offerings; *To the father of his country*; the false Marius leads prayers and curses the men of the Ides. The Numidian column goes up (Suet. *Jul.* 85). Antony has Marius killed without trial; crosses and the Rock (App. *BC* 3.2–3), the thread woman’s son. With Antony in Campania, Dolabella pulls the column down in person; more crosses and the Rock (Cic. *Phil.* 1.5). Nysa stands on the pale square at dusk, then buys the oil.
 - **SC-60c (Cicero, 1 May 44, Puteoli):** *O my wonderful Dolabella* (*Att.* 14.15); Tiro: the dowry (third instalment overdue); Tullia married at twenty-eight, divorced while carrying his child, died at Tusculum Feb 45; copy of the paragraph sent to Dolabella.

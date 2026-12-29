@@ -93,7 +93,7 @@ Antony watched the seal break in his own house. Piso’s request: Calpurnia’s 
 
 Piso’s people looked solemn and lawful. The room smelled of wax and wine. In the outer fringe, before the reading was done, a widow’s steward asked whether three hundred a head meant bread this Kalends or a story for wine shops. A freedman with one of Caesar’s old house-rings asked whether the freedmen were named. A junior laughed that Decimus being in the will at all would make the knife-men into a mime’s turn, and nobody laughed with him. Antony stood by the table, where he could be seen.
 
-The main lines came out one after another. Young Octavius to three parts in four of the estate, and into the name, heir, son in the Roman legal sense that made old men spit. Antony knew the law well enough to dislike it: a will could adopt, make a son from the grave, and pass him the name, the household gods and every client the dead man had. It was legal. It was also, for an eighteen-year-old great-nephew Antony had hardly noticed, a very large coat. Pinarius and Pedius, the other great-nephews, were to split the remaining fourth. The people remembered with gardens by the Tiber and three hundred sesterces a head. Then the heirs in the second degree, and among them, in the same flat reading voice, Decimus Albinus. “If the boy dies,” somebody murmured behind Antony, as if the boy might oblige. Antony looked at the door, as if Decimus might be standing in it.
+The main lines came out one after another. Young Octavius to three parts in four of the estate, and into the name, and with the name every client the dead man had. For an eighteen-year-old great-nephew Antony had hardly noticed, it was a very large coat. Pinarius and Pedius, the other great-nephews, were to split the remaining fourth. The people remembered with gardens by the Tiber and three hundred sesterces a head. Then the heirs in the second degree, and among them, in the same flat reading voice, Decimus Albinus. “If the boy dies,” somebody murmured behind Antony, as if the boy might oblige. Antony looked at the door, as if Decimus might be standing in it.
 
 Antony laughed once, short, in recognition rather than mirth.
 
@@ -107,7 +107,7 @@ What mattered was the boy, and the name, and the crowd’s three hundred reasons
 
 He turned to Piso’s people. “We will not hide this. If we hide it, it is ours, and they will say that we stole it.”
 
-Someone urged delay until the city cooled, polite as a man offering a cloak in a fire.
+One of his own people murmured something about waiting until the city cooled. Piso looked at Antony and waited to see what he would say to that, and Antony saw that the old man had known what was in it for a long time, and had brought it here so that it would be read in the consul’s house and nowhere else.
 
 “The city is not cooling,” Antony said. “Read it out.”
 

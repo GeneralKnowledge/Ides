@@ -116,7 +116,7 @@ On the walk back over the bridge Fadius fell in beside him.
 
 “Tastes the same.”
 
-“Ask me when he wants something for it,” Laberius said.
+Laberius did not answer that. The bag pulled at his belt.
 
 Gaius, on his left, was talking about the mule. He had settled on the mule. A good one, a Reate mule, with a back like a table, and when they came home from wherever the boy was taking them he would put Laberius on it and lead him out to the twine like a magistrate. Laberius let him talk. The twine near Capua had not moved, and would not move tonight. He held the bag against his hip with one hand all the way home, and with the other, once or twice on the road when the crowd pushed, he put out a hand and found Gaius’s shoulder, to know where he was.
 
@@ -200,8 +200,6 @@ At mid-morning an envoy came anyway, cloak clean, smile practised, the sort of m
 
 “Rome found me this one,” Decimus said. He did not offer a chair.
 
-“He will call it a swap,” the envoy went on, mild. “You will call it wisdom. The Senate will call it clarification, when clarification arrives.”
-
 Decimus knew the swap because it had been done to him in his absence, by an assembly full of Antony’s veterans. The Senate had never voted it back.
 
 “Tell him it is mine until the Senate says otherwise,” Decimus said. “Or until he brings enough men to take it.”
@@ -209,9 +207,6 @@ Decimus knew the swap because it had been done to him in his absence, by an asse
 The envoy’s eyes flicked once to the levy roll on the table: names, marks for pay, a smudge where someone’s thumb had been nervous. “Your men still love Caesar’s pay more than your legality. My principal has a longer memory for that love than you do.”
 
 That was the first true thing the man had said, and Decimus felt it in his stomach. “Get out,” he said. “If he wants the province he can come for it with an army. He need not send me any more letters.”
-
-
-The envoy stopped at the threshold. “He will remember that you refused,” he said, and left.
 
 After the man was gone, Decimus walked the gates. Hinges took oil.
 
@@ -229,27 +224,11 @@ The spokesman weighed the purse with his eyes, not his hands. “Partial,” he 
 
 He wrote to Cicero, stiffly, with the figures rounded up. The same week he wrote to Plancus across the Alps, whose letters were always very good and whose legions were always very close to home, asking for two cohorts’ worth of grain and a date, any date, for a meeting on the road.
 
-The answer did not arrive alone. A courier who had eaten at Plancus’s table stood in the yard with mud on his boots and scent in his hair. “He admires your resolution,” the man said. He had practised it. “He understands Antony’s appetite. His own theatre is unsettled. Grain and cohorts cannot be spared.” Decimus waited for a date. The courier’s eyes found the gate-hinge instead. “He told me to say *not yet*, if you pressed.” It was not a day. Decimus sent the man to the kitchen. Lepidus had still sent nothing back, not by the men he had left on the road north, not by the roof near Mutina’s approaches, not by the messenger who would not meet his eyes. He did not send a second tablet to ask why.
-
-The aide asked anyway, one finger holding open the empty slot in the letter-case. “Lepidus has more legions over the mountains than Plancus has. One word from him and Antony has friends at his back as well as a wall in front.”
-
-“One word from Lepidus goes to whoever is standing nearest when he has to say it,” Decimus said. “Pray it’s us.” He did not pray. He sent the aide to count the grain.
-
-A southern courier arrived near dusk with a packet that smelled of harbour pitch. The queen was home in Alexandria, boy and all, months gone from Caesar’s gardens. Decimus set the packet under the stone with Antony’s courtesy-threats. Egypt was Egypt’s business until it had ships in his harbour.
+The answer did not arrive alone. A courier who had eaten at Plancus’s table stood in the yard with mud on his boots and scent in his hair. “He admires your resolution,” the man said. He had practised it. “He understands Antony’s appetite. His own theatre is unsettled. Grain and cohorts cannot be spared.” Decimus waited for a date. The courier’s eyes found the gate-hinge instead. “He told me to say *not yet*, if you pressed.” It was not a day. Decimus sent the man to the kitchen. From Lepidus, over the other mountains, there had been nothing at all.
 
 A rider came up the Via Aemilia from Ariminum with his horse lathered to the girth: Antony had left Rome with what the boy had left him of the Macedonian legions and was on the road north, not hurrying, which was worse.
 
-Decimus did not wait to be caught on the open plain. He took his legions into Mutina, because Mutina had walls, a granary, and the road running past its gate. In the yard, while carts were loading, the levy spokesman asked what came next.
-
-“He comes up the road,” Decimus said. “He can’t march on into Gaul with a town full of legions at his back, so he stops. He digs ditches round us and waits for us to eat the last ox. We wait for an army from Rome to come and break his ring. Whoever’s count runs out first loses.”
-
-“Which army?” the spokesman said. “Rome’s busy writing.”
-
-“Next year’s,” Decimus said. “The new consuls. Hirtius and Pansa.”
-
-“Hirtius and Pansa.” The spokesman worked it through aloud. “Caesar’s men. Coming to get Caesar’s…” He stopped. “Coming to get you out.”
-
-“Yes.” Decimus did not help him finish the first sentence. It would only be funny if they arrived.
+Decimus did not wait to be caught on the open plain. He took his legions into Mutina, because Mutina had walls, a granary, and the road running past its gate. He walked the circuit the first afternoon with a knotted cord and a boy to hold the end of it, and had the gate towers measured, and the width of the ditch where the ditch was still a ditch and not somebody’s cabbage bed. When the levy spokesman found him on the wall and asked what came next, Decimus told him to go and find every ox in the town.
 
 Inside Mutina he had the draught oxen killed and salted in the granary yard, every beast that could pull a cart, because a shut town had no use for carts and a great deal of use for meat. The butchers worked on past dark by torchlight. Brine and blood ran together in the gutter. The spokesman watched with his arms folded and did not say *partial*.
 
@@ -275,3 +254,6 @@ Later he walked the wall and smelled snow coming. At the north gate he tried a h
 
 ## Focused editorial pass 2026-11-24
 - **SC-70c:** the flat-hands tell after the Alba news cut (“because his knees wanted him to” carries it); the tell stays in 20.3, 22.1 and 38.3. **SC-70:** the levy spokesman names the boy’s five hundred, paid on the day, against Decimus’s partial donative. See archive/pass_logs/focused_editorial_pass_2026-11-24.md.
+
+## Continuity: second review edit 2026-12-29
+- SC-70: the queen packet, the aide’s Lepidus question and the siege-explaining dialogue (Hirtius and Pansa) cut; Decimus measures Mutina’s circuit with a knotted cord. SC-70b: Laberius no longer says “Ask me when he wants something for it” (Statilius’s line in Ch 23); he does not answer. Log: archive/pass_logs/second_review_edit_2026-12-29.md.
