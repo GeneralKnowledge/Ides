@@ -108,7 +108,7 @@ Approach: different minds, not different class registers. No quotas applied to �
 
 - **Act 5 after the edit:** 36,955 words, 34.7% of the book (was 35.0%). The edit did not change its size much because the slack was spread thin and Reuben asked for care with Ch 31, 32 and 35.
 - **Does it have two dramatic movements?** Yes, and the edit makes the hinge clearer. Ch 30–32 run from Forum Gallorum to Decimus’s death and end on Octavian choosing Antony over the Senate’s war (a decision the reader now watches him make). Ch 33–38 begin on the island at Bononia and run through the lists, Cicero, the East and Philippi to the twine. Each has its own engine: the first is who relieves Mutina and who gets the consulship, the second is the price of the names.
-- **Recommendation:** split Act 5 into “Mutina” (Ch 30–32, ~14,000 words) and “Lists” (Ch 33–38, ~23,000). It is a one-line change in `tools/export_book1_docx.py` (the ACTS list) and the README’s act count; nothing in the chapters changes. NOT applied: put to Reuben as a decision.
+- **Recommendation:** split Act 5 into “Mutina” (Ch 30–32, ~14,000 words) and “Lists” (Ch 33–38, ~23,000). It is a one-line change in `tools/export_book1_docx.py` (the ACTS list) and the README’s act count; nothing in the chapters changes. Put to Reuben as a decision; he chose the split (29 Dec, 11:22) and it is applied: Act 5 “Mutina”, Act 6 “Lists”.
 - **Ch 31 and 36 boundaries:** do not split now. Ch 31 is down to 4,866 words; splitting it or Ch 36 renumbers every later chapter, the file names, the export name (Ch01-38), the companion and the continuity notes, for a gain an outside reader has not asked for. Revisit only if the cold read names them.
 
 ## Not done here (by design)
