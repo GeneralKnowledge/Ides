@@ -76,7 +76,7 @@ She had never once called him that. He had been *Marcus* to her through two wars
 
 “I have come to inform against myself,” Julia said, clearly enough for the back of the crowd. “Lucius Caesar is in my house. I took him in and I am keeping him, and I will go on keeping him until you kill us both, since the law you have made gives the same penalty to those who hide them.”
 
-Nobody on the tribunal moved. Lepidus looked at his hands. Antony could feel the boy looking at him from the far end without turning his head.
+Nobody on the tribunal moved. Lepidus looked out over the heads of the crowd at the temple roofs. Antony could feel the boy looking at him from the far end without turning his head.
 
 Lucius had stood up in the Senate in the spring and voted his nephew a public enemy. Antony had remembered it at Bononia, on the island in the river, with the three of them trading names like dice. The boy had given up Cicero. Lepidus had given up his own brother. Antony had given up his mother’s brother and thought it cheap at the price. Cicero had died on a path at Caieta. Lepidus’s brother was on his way to Brutus. Lucius was in a back room below the Carinae, drinking his sister’s wine.
 
@@ -247,7 +247,7 @@ Antony shifted in his chair. Lepidus looked at his hands. The boy did not move a
 
 A man near Nysa laughed, and then stopped laughing because nobody else had.
 
-Hortensia went on. She spoke of the women of the old wars who had given their gold freely when Hannibal was at the gates, and how they had given it of their own will, not from their land, not under assessment by informers. Nysa stopped listening to the words after a while and listened to the voice instead. She had heard Antony speak over Caesar’s body and heard the crowd turn under it like a ship. This was not that. This voice did not turn anybody. It simply stood in the middle of the Forum and would not get out of the way.
+Hortensia went on, about Hannibal and the women who had given their gold when he was at the gates, of their own will. Nysa stopped listening to the words after a while and listened to the voice instead. She had heard Antony speak over Caesar’s body and heard the crowd turn under it like a ship. This was not that. This voice did not turn anybody. It simply stood in the middle of the Forum and would not get out of the way.
 
 *No part in the honours.* Nysa had no honours and no property, and no husband or son to lose. She owned two tunics, a comb, a cracked oil flask she had stolen back from a steward, and her duty to a pale man on a chair who did not know her name. If there was a list below the bottom of all the lists, she was on it. She found that she did not mind as much as she had expected. Nobody was going to tax her.
 
@@ -265,8 +265,6 @@ At the corner of the Argiletum a hand caught her sleeve. Medullina, from the Sub
 
 “You were in it,” Medullina said. “You came from that way. From his house. Who was she? The tall one. Give me her name.”
 
-For years Medullina had wanted names from her, senators’ names, the names of men in rooms, and for years Nysa had given her chickens. This month the walls were full of names and Medullina sold them by the spelling.
-
 “Hortensia,” Nysa said. “The daughter of Hortensius.”
 
 Medullina stared at her, waiting for the price.
@@ -275,7 +273,7 @@ Medullina stared at her, waiting for the price.
 
 The next day it was given out that the list of women was cut from fourteen hundred to four hundred, and that men with more than a hundred thousand would pay instead. The kitchen talked about nothing else. The cook said it was the first time in living memory the three of them had taken a step back. The steward said it was arithmetic. The boy who could read said Lucius Caesar was off the lists too, and had been since before the Saturnalia. Nysa had heard the beginning of that, at a door, with a jug in her hand.
 
-She gave Fulvia’s woman the true number, as near as she could make it. Fulvia’s woman wrote it down and did not thank her. She wrote it on a tablet that already had a column on it, and Nysa, who had learned to read upside down in the Domus, slowly, saw what the column was: the names of the men who had called in the mistress’s loans in the spring, when the Senate voted the master an enemy. Near the top, in a clean hand, *Hordeonius, at the Janus*. Fulvia’s woman saw her see it and did not cover it. Nysa found she had not wanted thanks.
+She gave Fulvia’s woman the true number, as near as she could make it. Fulvia’s woman wrote it down and did not thank her. Nysa found she had not wanted thanks.
 
 ---
 
@@ -291,3 +289,6 @@ She gave Fulvia’s woman the true number, as near as she could make it. Fulvia�
 
 ## Voice pass 2026-11-11
 - **Decisions:** SC-86 light edit.
+
+## Continuity: second review edit 2026-12-29
+- SC-86c: Hortensia’s speech shortened (first sentences, “no part in the honours”, Hannibal in a clause); the gloss on Medullina’s trade cut; Fulvia’s woman no longer shows Nysa the column with Hordeonius’s name. Log: archive/pass_logs/second_review_edit_2026-12-29.md.

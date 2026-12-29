@@ -64,7 +64,7 @@ Agrippa came in with mud to the knee. Octavian waited for the tent to stop tilti
 
 “Then do not let our men become a rumour of victory before they are paid,” Octavian said. His voice cracked on *paid*. He hated the crack. Hating it did not stop it.
 
-Fever eased, later, into a thin clarity. Agrippa brought him the list of promised acres, and Octavian kept one hand flat on it until the paper stopped fluttering.
+Fever eased, later, into a thin clarity. Agrippa brought him the colony rolls, town by town, and Octavian kept one hand flat on them until they stopped fluttering.
 
 ---
 
@@ -124,7 +124,7 @@ Last winter a woman of Fulvia’s, the one who counted the mistress’s silver, 
 
 He left the tablet open on the counter and went home by the Janus, where Bucco’s stool was back in its old place with a queue of veterans in front of it, men with land coming to them and nothing yet to eat it with.
 
-That night he took the Visellius copies out of the strongbox, from under the good leases, where they had lain for nearly three years. Two hands still pulled across the wax, one toward Basilus’s circle and one toward Bucco. In the drawer under his board, wrapped in a scrap of linen, were four little broken seals with a bird on the rim of a horn. Paconius was past asking. So was Basilus: his own slaves had killed him in the year of Mutina, for cruelties that had nothing to do with a freedman’s son. Bucco was lending to the triumvirs’ soldiers against their acres, and the magistrates who might once have asked about a throat now dined with his clients.
+That night he took the Visellius copies out of the strongbox, from under the good leases, where they had lain for nearly three years. Two hands still pulled across the wax, one toward Basilus’s circle and one toward Bucco. In the drawer under his board, wrapped in a scrap of linen, were four little broken seals with a bird on the rim of a horn. Paconius was past asking.
 
 He could sell the copies to Bucco, who would pay well and remember the seller. He could carry them to a praetor and be thanked, and then visited. Or he could keep them, and go on being the one man in Rome who knew which way the wax pulled, which was what he had been since the Nones of that March.
 
@@ -328,3 +328,6 @@ Then he put it back, and stepped over the twine, and walked down between the bea
 ## Continuity audit 2026-11-11
 - **Decisions:** SC-95a: Nysa was freed by Caesar’s will (Ch 25), not by the rod before a praetor; the line now dates her freedom from the reading of the will.
 - SC-95b: Vibius does not call Laberius “Cordus”; only Rufrius uses the name (Ch 4, 30, 37).
+
+## Continuity: second review edit 2026-12-29
+- SC-93/SC-92: Octavian now gets “the colony rolls”; Antony keeps the list of promised acres. SC-95: Basilus’s and Bucco’s fates cut. Log: archive/pass_logs/second_review_edit_2026-12-29.md.

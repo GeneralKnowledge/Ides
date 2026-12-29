@@ -18,11 +18,15 @@ Below the terrace the villas ran one after another down the Campanian shore, eve
 
 “Refuse the inheritance,” Philippus urged, not looking at Atia when he said it. Looking would have made it a conspiracy between parents. “Refuse the name. Live. Rome will invent another quarrel without you.”
 
-Atia’s hands found the cushion seam and worried it open a thread. “They will kill you for the name,” she said. “Or use you until the name is empty and then kill what is left.”
+Atia’s hands found the cushion seam and worried it open a thread. “You were ill all the winter before Spain,” she said. “You went after him anyway. The ship went down off the coast and you walked through country full of Pompey’s people to reach him, and you got there after the battle.” She did not look up from the seam. “He thought it was charming. He told everyone at dinner. I sat in this house for six weeks not knowing whether you were alive.”
 
 He looked at Agrippa. Agrippa didn’t nod. He waited. Octavian’s hand was on the terrace rail, and the ring had left a pale band on his finger where he had twisted it too hard. He stopped twisting, because that, too, was information.
 
-“If I refuse,” Octavian said, stiff with the effort of not sounding eighteen, “I refuse what he wrote when he still breathed. That is theft from the dead.” He heard the polish on it, and knew everyone else had heard it too. “I will take what is mine. The name included.”
+“I got there,” Octavian said.
+
+“After the battle.”
+
+“He wrote the will after the battle.” It came out sharp and quick, a boy scoring off his mother in front of the gardener, and he heard it, and knew everyone else had heard it too. Atia went back to the seam. He made his voice older. “I will take what is mine. The name included.”
 
 
 Atia’s mouth opened and closed. Philippus looked toward the sea. The gardener’s shears stopped mid-clip.
@@ -35,11 +39,7 @@ He said it aloud, not under his breath, and the room flinched. Atia’s face did
 
 Octavian held the greeting without smiling. Smiling would have made him a boy delighted by a toy. “Tell the others,” he said. “The name stands. So does the will.”
 
-The follower, emboldened, added with a grin meant as gift: “Not merely the hopeful shadow anymore, then…”
-
-Agrippa’s head turned a fraction. Octavian’s voice stayed flat. “The name. Only the name.”
-
-The follower flushed, bowed too deep, and fled.
+The follower bowed again, too deep, and went.
 
 Cicero had walked over from his own house along the shore to return the boy’s visit of two days before, a dutiful call, all respect and no opinions. He reached the courtyard in time to hear the follower’s *Caesar* going round it as if the word were already a consul. Octavian watched the old man’s smile hold its courtesy while something behind it took a note.
 
@@ -55,7 +55,7 @@ Octavian, alone for a stolen moment on the terrace, shook once, hard. Then he st
 
 Agrippa nodded. “Caesar.” He stood within reach and didn’t look away.
 
-That evening they walked the villa’s outer path where the gardeners had gone in. There were ordinary noises: sea, a dog, someone’s dinner argument about fish. Octavian counted them out of habit. Agrippa kicked a loose stone and watched it roll.
+That evening they walked the villa’s outer path where the gardeners had gone in. There were ordinary noises: sea, a dog, someone’s dinner argument about fish. Octavian placed each of them out of habit, whose dog, whose dinner. Agrippa kicked a loose stone and watched it roll.
 
 “Philippus still won’t say it,” Agrippa said. “The name.”
 
@@ -208,3 +208,6 @@ The freedman held the first sale tablet ready. Octavian took off the ring, warme
 
 ## Voice pass 2026-11-11
 - **Decisions:** SC-63 reduced to one beat (Antony hears the boy is calling himself Caesar, laughs, “who has the keys”; Fulvia looks at the agent’s boots); the veteran’s syllogism and the squeak/shadow exchange cut, since SC-63b does that work. SC-62 light edit.
+
+## Continuity: second review edit 2026-12-29
+- SC-62: Atia’s argument is now private and concrete (his illness, the shipwreck, arriving in Spain after Munda: Nicolaus 10–11) and Octavian answers it badly (“He wrote the will after the battle”). “Theft from the dead” and the follower’s “hopeful shadow” cut. Cicero’s visit and the name kept (*Att.* 14.12). Log: archive/pass_logs/second_review_edit_2026-12-29.md.

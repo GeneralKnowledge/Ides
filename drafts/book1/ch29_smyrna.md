@@ -154,8 +154,6 @@ He heard it the way he had heard himself say *Go* in the small room a year ago: 
 
 He said all this warmly. He meant it. And somewhere in the middle of saying it he recognised the warmth, and the hand he had raised without noticing to rest it on Gaius’s shoulder, and stopped the hand in the air, and lowered it.
 
-It was Caesar’s voice, the one he had heard in a tent at Larissa with mud to his knees, and it was in his own mouth.
-
 Gaius was looking at him. He had seen the hand stop.
 
 “Thank you,” Gaius said. He said it the way Brutus had once said it, with his chin up, a man paying a debt he had not chosen to owe.

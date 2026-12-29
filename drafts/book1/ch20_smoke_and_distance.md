@@ -27,7 +27,7 @@ A client met him with his hands empty. The steward was behind him with half an i
 
 “Is there any of it left?”
 
-“There is a doorway, sir. It has an excellent view of the street.”
+“The hinges, sir. And the frame, some of it.”
 
 The steward said, carefully, that the crowd had been shouting a word when they came. They had it from the reading of the will. The word was *heir*.
 

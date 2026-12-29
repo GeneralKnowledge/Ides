@@ -19,11 +19,7 @@ Overhear risk: Extreme
 
 In the Domus Publica vestibule the litter’s smell still hung: wool, leather, the oil they rubbed into poles so the wood would not raise blisters on other men’s shoulders. Calpurnia stood in it like a woman who had missed a boat by the width of a hand.
 
-Phileros talked too much, which meant he was afraid. “The chickens were sullen, domina. The boy said so. And the *exta*, someone said the liver looked insulted.”
-
-“Someone,” Calpurnia said.
-
-“A man from the college. Or a man who knows a man from the college. Or the boy may have said it, domina, I would have to ask the boy, and the boy has gone with the litter, and the litter has gone, so I cannot ask him until it comes back.” Phileros stopped, and found he had nothing to put after it, and wiped his mouth.
+Phileros talked too much, which meant he was afraid. “The chickens were sullen, domina. The boy said so. And the liver, someone from the college said…” He found he had nothing to put after it, and wiped his mouth.
 
 Nysa passed with an armful of yesterday’s tablets, eyes down. Calpurnia had seen what the girl had tried to do at the door.
 
@@ -35,27 +31,13 @@ Nysa’s arms tightened on the tablets. “Something I heard, mistress. Not all 
 
 “I burned it,” Nysa said. Her hand went once to her ribs and came away empty. “It was five words. They did not go together.”
 
-Calpurnia looked at her for a long moment. She did not search the tunic. She had had enough of the morning already. “Then leave omens to the priests. If Phileros sells chickens as prophecy again, send him to me by name, not someone.”
-
-Phileros, still hovering in the vestibule, heard his name and looked hurt.
-
-In the service court Dama swore the chickens were still sullen and that sullenness meant knives. A washerwoman from the next court leaned on the doorpost with the Forum’s news of the morning: Spurinna again, and a bird. “A wren,” she said. “The little one in the story that rode the eagle’s back and stole the crown. Flew into Pompey’s hall yesterday with a sprig of laurel in its beak, and the other birds came after it out of the grove and tore it to pieces on the step. And the Senate sitting there today.” Pallas arrived with Calpurnia’s mantle.
-
-“Enough,” Calpurnia said. Three mouths closed at different speeds. “Chickens are breakfast. Spurinna sells beware by the hour. I will not have this house invent his return out of birds.”
-
-“He does not sell it by the hour,” the washerwoman said, wounded. “He gave it away free. That is why it spread. And the wren was yesterday. I saw the mouths that sold it.”
-
-“Things given free are always believed,” Calpurnia said.
-
-Dama looked cheated of prophecy. The washerwoman looked cheated of a sale. Pallas held the mantle and said nothing.
-
-Phileros tried again from the vestibule edge, softer. “Domina, if the college sends…”
-
-“If the college sends, they send to me by name,” Calpurnia said. “Not through your someone. And Nysa, if you hear anything more, you bring it to me before you burn it.”
+Calpurnia looked at her for a long moment. She did not search the tunic. She had had enough of the morning already. “If you hear anything more, you bring it to me before you burn it.”
 
 Nysa nodded once, too quickly. Calpurnia let the quickness go.
 
-Then Calpurnia walked to the cubiculum and closed the door that had opened itself in the night. The latch was ordinary.
+From the service court the washerwoman’s voice came through, telling somebody about a wren: the little king of the birds, flown into Pompey’s hall yesterday with a sprig of laurel in its beak, and the others out of the grove after it, tearing it to pieces on the step. Calpurnia did not go to hear the rest.
+
+She walked to the cubiculum and closed the door that had opened itself in the night. The latch was ordinary.
 
 “He will come back,” she told the empty bed, and hated that she had said it aloud. She sat down on the bed. She could still see Decimus’s chin tip toward the door, the little road habit that had always meant her husband would go with him.
 
@@ -213,3 +195,6 @@ At the door Antony looked back once. Trebonius stood alone in the corner of the 
 
 ## Voice pass 2026-11-11
 - **Decisions:** light line edits; Nysa says only “It was five words. They did not go together.”
+
+## Continuity: second review edit 2026-12-29
+- SC-40: household chatter cut (Phileros’s “someone”, Dama, Pallas and the mantle, the washerwoman arguing with Calpurnia). Kept: Phileros afraid, “I burned it”, the wren in one sentence through the wall (Suet. *Jul.* 81, the day before), the door. Log: archive/pass_logs/second_review_edit_2026-12-29.md.

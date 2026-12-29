@@ -28,9 +28,9 @@ Antony came on foot the last stretch, body first, cloak open enough to show he w
 
 Decimus felt the hit. He had not known Antony’s count was that close. He kept his face officer-flat. “Hirtius will come.”
 
-“I have drunk with Hirtius,” Antony said. “He will come when his physician lets him, and write it up beautifully after. Pansa will come when he has finished counting. Neither of them is consul until the Kalends, and neither of them is here. Until then you have a wall, and what is in your granary.” He glanced once at Mutina’s wall. “You killed a man who trusted your cheer. Do not ask me to trust your legality.”
+“I have drunk with Hirtius,” Antony said. “He will come when his physician lets him, and write it up beautifully after. Pansa will come when he has finished counting. Neither of them is consul until the Kalends, and neither of them is here. Until then you have a wall, and what is in your granary.” He glanced once at Mutina’s wall, and then back, and his voice changed. “Did he look at you? At the end.”
 
-Decimus’s throat tightened. He had no answer to that and did not try one.
+Decimus’s throat tightened. He looked at the ditch between them, at the water standing in the bottom of it, and measured it without meaning to: nine feet, and a foot of melt.
 
 “No,” he said.
 
@@ -62,13 +62,11 @@ The consuls’ chairs had new men in them. Antony’s year was over; Antony was 
 
 Cicero began with a letter. He held it up so the benches could see the seal, Decimus Brutus’s, brought out of Mutina by a swimmer, and read one line of it in a voice gone plain: the grain, in days. Octavian, on the threshold, heard the fathers hear it. Caesar’s murderer was hungry behind a wall, and his hunger was the best argument anyone had yet made for Caesar’s son.
 
-Cicero read the motion in his court voice. Thanks to the Martian legion and the Fourth, “who left the consul Antony and came over to the Senate and to Gaius Caesar.” Thanks to the veterans “whom Gaius Caesar raised at his own cost.” And for Gaius Caesar himself a praetor’s command and a seat among the fathers, so that the legions he already had would at last belong to a law. Octavian heard *at his own cost* and thought of the actual cost: five hundred denarii a man through the Campanian colonies in the autumn, Philippus’s face when the chests went out, Antony at Brundisium offering his own soldiers a hundred apiece and hearing the ranks laugh. Antony’s edicts had called that treason. Now the Senate was thanking him for it.
+Cicero read the motion in his court voice. Thanks to the veterans “whom Gaius Caesar raised at his own cost.” And for Gaius Caesar himself a praetor’s command and a seat among the fathers. Octavian heard *at his own cost* and thought of Philippus’s face when the chests went out.
 
-Fufius Calenus stood up on the front bench when Cicero had finished, Antony’s man, with his good voice and his folded hands, and said that before the House made war on a consul it ought at least to send him envoys and ask him to stop. He said it reasonably. Half the benches murmured that it was reasonable. Cicero answered him without looking at him, and Calenus sat down again with his hands still folded and watched Cicero for the rest of the morning the way a man watches a dog he has been told does not bite.
+Fufius Calenus stood up on the front bench, Antony’s man, with his good voice and his folded hands, and said that before the House made war on a consul it ought at least to send him envoys. Half the benches murmured that it was reasonable. Cicero answered him without looking at him, and Calenus sat down with his hands still folded and watched Cicero for the rest of the morning the way a man watches a dog he has been told does not bite.
 
-“The young Caesar,” Cicero said, and the name seemed to catch in his throat on the way out, “will march with the consuls and defend the state against Antony’s madness.” The senator muttered *adoption* and *armies* in one breath, then closed his mouth into agreement. Octavian watched Cicero take the closing for virtue’s return.
-
-Octavian stood and let them decide what he was for. When Cicero’s gaze sought approval, he gave a nod measured to obedience and nothing else. He thought *survive the week without looking grateful for their fear*. A clerk miswrote his age. He corrected the number and left the tone alone. Hirtius looked at him once, the look of a man who had copied out Caesar’s sentences for years and now found the name signed in a boy’s hand. Octavian held the look until Hirtius let it go. Pansa did not look up. He was counting.
+Octavian stood and let them decide what he was for. A clerk miswrote his age. He corrected the number and left the tone alone. Hirtius looked at him once, the look of a man who had copied out Caesar’s sentences for years and now found the name signed in a boy’s hand. Octavian held the look until Hirtius let it go. Pansa did not look up from his list.
 
 Afterwards a senator clasped his arm and called him the Republic’s luck. Octavian returned the clasp at half strength.
 
@@ -201,3 +199,6 @@ He stood in the colonnade with the stick in his hand. On the Ides of March, a ye
 
 ## Focused editorial pass 2026-11-24
 - **SC-74:** one interior beat after the session (the decree could be read in his camp by another man; he decides to pay again before they march and to sit at the table himself; shame at the speed of the thought). Plants the Act V pay table (Ch 32). “present enough to be aimed” and “a crime it had decided to need” replaced with plain statements. See archive/pass_logs/focused_editorial_pass_2026-11-24.md.
+
+## Continuity: second review edit 2026-12-29
+- SC-73: Antony asks “Did he look at you? At the end.” in place of the legality line; Decimus measures the ditch and says no. SC-74: Senate summary roughly halved; Calenus, the swimmer’s letter, “at his own cost”, Hirtius’s look and Agrippa kept. Log: archive/pass_logs/second_review_edit_2026-12-29.md.

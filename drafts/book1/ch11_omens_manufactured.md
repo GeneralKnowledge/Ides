@@ -115,7 +115,7 @@ Overhear risk: Extreme (staff)
 
 Nysa was crossing the service court with the big basin, full, in both arms, when the washerwoman from the next house started on the tablet.
 
-She stood where she always stood, with her shoulder against the post of the wash-house door and one foot over the sill. She had paid a copper for the story in the Forum and meant to have a copper’s worth out of it. There was a bronze tablet, she said. The new settlers at Capua had been breaking up old tombs for the stone, and they had found it in one of them. It said that when the bones of Capys were moved, a man of Trojan blood would be killed by his own people.
+She stood where she always stood, with her shoulder against the post of the wash-house door and one foot over the sill. She had paid a copper in the Forum for the story of the bronze out of the Capua tomb, and meant to have a copper’s worth out of it. When Capys’s bones were moved, it said, a man of Trojan blood would be killed by his own people.
 
 “Who’s Capys?” said Dama. He was sitting on the step with a bowl of beans to shell. He had not shelled one since she began.
 

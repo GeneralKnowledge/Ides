@@ -144,21 +144,17 @@ He had Trebonius’s letter in his belt. It had come from Smyrna in June and he 
 
 A factor came aboard from the quay. He was a Greek who bought and sold for three of the coast cities, and he had a tablet and a wish to be useful. The cities were ready to advance money now, he said, today, before the wind served. They asked only that the word *libertas* should stand on the receipts.
 
-Cassius read the figure upside down. It would have kept a legion for a year. He put out his hand for the stylus.
+Cassius read the figure upside down. It would have kept a legion for a year. He put out his hand for the stylus, and Brutus took the tablet first.
 
-“If we become what we killed,” Brutus said, and did not go on.
+He looked at it for a long time.
 
-“We shall have that argument when we have won.”
-
-Brutus took the tablet. He looked at it for a long time. Cassius watched him and could see exactly where he was in it: the sum was honest, and it was needed, and it would make the name a tax before it had been anything else.
-
-“Not from this deck,” Brutus said. He gave the tablet back to the factor with both hands, as a thing of value. “The Senate sent me out of Rome to buy corn like a clerk. I will not turn clerk for cities that want a seal. When we are among them, we will ask.”
+“Not from this deck,” he said, and gave it back to the factor with both hands, as a thing of value. “When we are among them, we will ask.”
 
 The factor bowed. He said to the mate, not as low as he supposed, “They will sell the same coin to whoever stamps first.”
 
 “Then let them hurry,” Brutus said.
 
-Cassius did not argue it. He needed that face on the cause, and the face came with the scruple, and he had known the price when he chose it. He embraced him. Brutus held on a moment longer than he did.
+Cassius did not argue it. He embraced him. Brutus held on a moment longer than he did.
 
 He went down the plank behind the factor. At the foot of it he asked the man, pleasantly, which house he kept at Smyrna, and whether he would be there in the autumn. The factor told him.
 

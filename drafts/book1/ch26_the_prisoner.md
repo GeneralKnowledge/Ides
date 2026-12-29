@@ -22,73 +22,62 @@ Brutus went to see it because not going would have been noticed. It was bronze, 
 
 “They have made me very still,” said Brutus. “I was not still.”
 
-The old man laughed and went back to the lecture. Brutus sat on a stone bench among boys twenty years younger than he was and listened to an argument about whether a man could know the good and still not do it. He had come to Athens, he told people, to read. It was true. He went to Theomnestus in the mornings and to Cratippus in the afternoons, and walked between the two schools under the plane trees with a tablet he did not write on, and for whole hours at a time nobody asked him about money.
+The old man laughed and went back to the lecture, which was on whether a man could know the good and still not do it. Brutus sat on a stone bench among boys twenty years younger than he was and listened. He had come to Athens, he told people, to read. It was true. For whole hours at a time nobody asked him about money.
 
-Then somebody did.
+That evening Quintus Hortensius came to dinner.
 
-He was a broad young man of twenty-one with none of his father’s caution, who came up to Brutus at the gate of the Lyceum after Cratippus’s lecture with his toga over the wrong shoulder and wine on his breath at the eighth hour.
+There were nine on the couches, more than the room below the Acropolis had been built for, and the slaves had to turn sideways to bring the dishes in. Hortensius had the place of honour. He was the orator’s son, with his father’s good looks gone soft and his father’s name worn thin with use, and he had come down from Thessalonica with an escort and a carriage of wine from his own estates. Macedonia was his province. He had held it for a year without anything happening in it.
 
-“Marcus Cicero,” he said. “The son. Not the one who writes.” He grinned. “My father writes to me twice a week about my debts and my drinking and my Greek, in that order. He writes to you about the Republic. I thought you should know we’re on the same list.” He was enjoying himself. “Trebonius came through in the spring on his way to Asia. He took me to dinner and wrote my father that I was a reformed character. My father believed him for almost a month.”
+The rest were young, except Statilius, who had come over from the Piraeus road a month ago with no letter and had asked Brutus for nothing since, and took the couch nearest the door every night as if it had been kept for him.
 
-Brutus had read some of those letters to the son. Half of Rome had. The father sent copies of his advice to friends, the way other men sent copies of their speeches. Now the father was writing a whole book of it, on duty, addressed to *my son Marcus*, which the son had promised to read and possibly would.
+Marcus Cicero was telling the table about his horse.
 
-“What do you want, Marcus?”
+He was twenty-one, broad, with none of his father’s caution, and he had been drinking since the eighth hour. Brutus had given him a troop of cavalry the week before, mostly to stop him asking. “A grey,” he said. “Thracian. Bites. My father writes to me twice a week about my debts and my drinking and my Greek, in that order. I shall write to him about the horse. He’ll think it’s a metaphor.” He turned to Hortensius. “Trebonius came through in the spring on his way to Asia. He took me to dinner and wrote my father I was a reformed character. My father believed him for almost a month.”
 
-“A horse.” The young man did not hesitate. “And something to do with it. I can’t sit in Cratippus’s garden and hear about the good life while you raise legions down the road. Everyone knows you’re raising legions.”
+Hortensius laughed in the right place. He had his father’s ear for a room.
 
-“I’m reading,” said Brutus.
+On the lowest couch, at the far end, sat a small quick young man with a round face and hair already going at the temples. Brutus had made him a military tribune that morning. Two senators’ sons on the couch across had not spoken to him since, and had come to Brutus separately before dinner, very politely, to ask whether it was true about the auctioneer’s boy. Brutus had told the first that it was, and why, in a sentence he had taken some trouble over, and had given the second the same sentence.
 
-“Everyone knows that too.” Marcus Cicero put out his hand. “I can ride. I can’t do much else. My father says I’m a disappointment to philosophy. Let me be one to Antony.”
+The young man’s father had been a slave: a freedman from Venusia in Apulia, a collector at auctions, who had sold up everything to send his son to the best schools in Rome and then to Athens, and had walked behind him to his lessons with the boy’s satchel, as if he were the boy’s own slave. That morning in the study the young man had looked at the letter of appointment and not touched it.
 
-Brutus took the hand before he had decided to. By the end of the month there were others, senators’ sons sent to Athens to be finished, who had heard about the Ides in a lecture hall and felt they had missed it. He gave them commands. Each was easier to give than the one before.
+“You know what my father was.”
 
-Statilius came in October, with the dust of the Piraeus road on him and no letter, because he had never needed one at Brutus’s table. He sat at the back of Theomnestus’s lectures as if those were what he had crossed the sea for. On the second evening Brutus had a command written out for him, the best he had left, and gave it to him across the table at dinner, where the others could see.
+“I know what you are,” Brutus had said. “They whispered about me for whom my mother loved. You’ll find it’s survivable.”
 
-Statilius read it. He put it down beside his plate, face up, and went on with the fish.
+Quintus Horatius Flaccus had read it twice, which Brutus liked, and put it in the fold of his tunic, and said that he wrote verse. Bad verse, so far. Now he lay on the lowest couch and laughed a beat before anyone else at Marcus Cicero’s jokes, as if he had seen them coming.
 
-“It is a good command,” Brutus said.
-
-“It’s a very good command. Give it to the Cicero boy. He wants a horse.”
-
-“I want you to have it.”
-
-“I know you do.” Statilius wiped his fingers. “I came because you were here and I wasn’t doing anything else. If I take that, I came for that.”
-
-The young men on the other couches had found things to look at. Brutus folded the appointment in half and then in half again, carefully, as though the size of it mattered, and put it under his cup. He was aware of how it had looked: that he had offered, in front of them all, and been refused, and he did not know yet what he would say about it afterwards. Statilius took the couch nearest the door every night after that and argued with everyone, and he did not once mention March.
-
-The last one he took was not a senator’s son.
-
-He was small and quick, with a round face and hair already going early at the temples, and he stood at the back of Theomnestus’s lectures and laughed a beat before anyone else at the jokes, as if he had seen them coming. Someone told Brutus his father had been a slave, and told it as a reason. A freedman from Venusia in Apulia, a collector at auctions, who had sold up everything to send his son to the best schools in Rome and then to Athens, and walked behind him to his lessons in the city with the boy’s satchel, as if he were the boy’s own slave.
-
-“Quintus Horatius,” the young man said, when Brutus sent for him. “Flaccus.” He looked at the letter of appointment on the table and did not touch it. “You know what my father was.”
-
-“I know what you are.” Brutus pushed the letter across. “Tribune. A legion’s worth of men who will hate you for it, because of what your father was. They whispered about me for whom my mother loved. You’ll find it’s survivable.”
-
-Horace picked it up then. He read it twice, which Brutus liked, and put it in the fold of his tunic, and said, “I write verse. Bad verse, so far.”
-
-Two of the senators’ sons came to Brutus that evening, separately, to ask very politely whether it was true about the auctioneer’s boy. He told the first that it was, and why, in a sentence he had taken some trouble over. He gave the second the same sentence.
-
-At the end of the autumn Quintus Hortensius came down from the north to dine with him.
-
-He was the orator’s son, with his father’s good looks gone soft and his father’s name worn thin with use, and Macedonia was his province, and he had held it for a year without anything happening in it. He arrived at Brutus’s house below the Acropolis with an escort and a carriage full of wine from his own estates, and was charming through four courses, and at the fifth he set down his cup.
+The second course went out. Before the third came in, Hortensius set down his cup.
 
 “Antony has given my province to his brother,” he said. “Gaius. You know Gaius.”
 
-“I know the family jaw.”
+Marcus Cicero stopped in the middle of the horse.
 
-“Everyone knows the jaw.” Hortensius turned the cup by its foot. “Gaius is on his way with a commission from the people and a great many debts, and he will expect me to hand him what troops his brother hasn’t already shipped to Brundisium, and the treasury at Thessalonica, and go home to my fish ponds like my father. And I find,” he said, carefully, “that I would rather hand them to you.”
+“I know the family jaw,” Brutus said.
 
-Brutus said nothing for a moment. Through the open door the city was going to bed, lamp by lamp, below the dark bulk of the rock.
+“Everyone knows the jaw.” Hortensius turned the cup by its foot. He was not speaking loudly, and he did not need to; the room had gone quiet from the top couch down. “Gaius is on his way with a commission from the people and a great many debts, and he will expect me to hand him what troops his brother hasn’t already shipped to Brundisium, and the treasury at Thessalonica, and go home to my fish ponds like my father. And I find,” he said, carefully, “that I would rather hand them to you.”
+
+Brutus did not answer at once. He could feel the young men on the couches without looking at them. The two senators’ sons had sat up. One of the slaves had stopped in the doorway with the third course on his arm and did not know whether to come in.
 
 “You understand what you’re offering.”
 
 “I understand that Antony has already taken Macedonia’s best legions to Italy and means to have the province too,” said Hortensius, “and I understand that you are here reading philosophy with forty young men who all want horses. I am not a brave man, Brutus. My sister got all the courage in our family. But I can count.”
 
-So Macedonia came to Brutus in Athens, over the fifth course, from a man who could count. He wrote it to Cicero that night as a thing done for the Republic, and it was. He did not write that he had felt, when Hortensius set down the cup, the same quick warmth in his chest he had felt as a young man when Caesar’s hand fell on his shoulder after Pharsalus: the warmth of being chosen. He had disliked it then. He disliked it now, and kept it.
+There was a way to say no. Brutus knew it; he had said it at Velia, over a factor’s tablet, and been admired for it. He could say that the Senate had not sent him, that he would write to Rome, that a province was not a gift between two men at dinner. Hortensius would bow and go home to his fish, and Gaius Antonius would have Macedonia by the spring.
+
+“Then I accept it,” Brutus said, “for the Republic.” He heard the last three words go out into the room after the others, a little late.
+
+Marcus Cicero banged his cup on the table and shouted, and one of the senators’ sons began to clap and then looked round to see whether it was done here, and stopped. Hortensius smiled at his wine. Horace did not move. He was looking at Brutus the way he had looked at the letter that morning, as if he meant to read it twice.
+
+Statilius went on with his fish.
+
+The third course came in. It was a different dinner after that. The young men asked him things they would not have asked an hour before, about roads and legions and what Gaius Antonius would do, and they asked them differently, sitting up, with their cups down. Brutus answered every one. He was good at it. He had watched it done.
+
+He wrote it to Cicero that night as a thing done for the Republic, and it was. He did not write that he had felt, when Hortensius set down the cup, the same quick warmth in his chest he had felt as a young man when Caesar’s hand fell on his shoulder after Pharsalus: the warmth of being chosen. He had disliked it then. He disliked it now, and kept it.
 
 ---
 
 ## Continuity
+- **Second review rebuild 2026-12-29 (Reuben’s pass 2; review file 08):** the chapter is now the statue, the lecture, and one evening. Hortensius’s offer comes before the third course, in front of the young men (Marcus Cicero, Horace, two senators’ sons, Statilius by the door); Brutus sees the way to say no (Velia) and accepts “for the Republic”; the young men sit up. Statilius’s command-refusal scene cut (his Ch 23 refusal stands; he is present, asks for nothing, and “went on with his fish”; Ch 38 torch unchanged). Marcus Cicero’s and Horace’s recruitments told inside the evening. Last paragraph kept.
 - **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Horace’s flap-eared quip and the “don’t write about me” wink cut.
 - **SC-69a (autumn 44, Athens):** bronze statues of Brutus and Cassius beside Harmodius and Aristogeiton (Dio 47.20); Brutus “still”. Mornings with Theomnestus (Academy), afternoons with Cratippus (Lyceum) (Plut. *Brut.* 24). Marcus Cicero the son (twenty-one; debts, drinking, Greek; the father’s book on duty addressed to him): “a disappointment to philosophy. Let me be one to Antony.” Young men of the schools get commands. Horace (freedman’s son from Venusia; the father walked behind him with the satchel; “Flaccus”; bad verse; “don’t write about me”): tribune (Hor. *Sat.* 1.6.48). Hortensius the orator’s son, governor of Macedonia, over the fifth course: Antony has given the province to Gaius; “My sister got all the courage in our family” (pays Ch 35 SC-86c); hands Macedonia to Brutus (Plut. *Brut.* 25). Brutus feels the warmth of being chosen, as under Caesar’s hand after Pharsalus.
 - **Plants → pays:** Macedonia handed over (Ch 29 SC-69b, Apollonia); Marcus Cicero rides (Ch 29); Hortensius (Ch 38 SC-93); Horace (Ch 29 rampart; Philippi, left open). Chapter retitled “Statues” 2026-11-07 when Apollonia (the prisoner) moved to Ch 29.

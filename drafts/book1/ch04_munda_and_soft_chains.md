@@ -78,7 +78,7 @@ Along the slope, where the Tenth was, a man in a red cloak was out in front of t
 
 “That’s him,” Gaius said. “That’s never him.”
 
-Laberius did not know what a general was doing there and nobody was going to tell him. He knew what the Tenth did, because he heard it. After that the men on his right stopped finding the ground behind them and it was uphill again, all of it, until there was no more hill.
+Laberius did not know what a general was doing there and nobody was going to tell him. He knew what the Tenth did, because he heard it. After that the men on his right stopped finding the ground behind them and it was uphill again, all of it. Near the top a man came at him over the rim of a shield, a boy with a Spanish face and no helmet, and Laberius put his own shield into him the way he had put it into a hundred practice posts, boss first and low, and felt him go back off it and down. He stepped on something soft and did not look. Gaius was on his left, still talking. Then there was no more hill.
 
 By dark his hands smelt as he had known they would. Word came down the stacked shields that Labienus lay face down in the young barley with the rest, Labienus who had been ten years at Caesar’s right hand in Gaul; that the elder boy had been carried off the field with a hole in him; that the younger had never been on it and was making for the sea. Rufrius came by with a rag held to his mouth. A shield rim had taken his front teeth, top and bottom, and he wanted to know if Laberius thought they would grow.
 

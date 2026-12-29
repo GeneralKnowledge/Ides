@@ -86,7 +86,7 @@ At Eporedia, at the foot of the Alps, in the last week of May, Segulius Labeo ro
 
 That night Decimus wrote it to Cicero exactly as he had heard it, with Labeo’s name, because a man in his position could not afford to soften news for an old man’s feelings. He wrote that the veterans were talking too, that they believed Cicero meant them harm, and that the boy’s soldiers were not a mood to be joked with. He asked again for money.
 
-The news from the coast came at the end of May, from a trader who had it from a boatman, and three days later from a letter. Antony had come down to the river by Forum Julii, where Lepidus lay in camp, and had not attacked. He had stood on the far bank in a dark cloak with the beard he had let grow since Mutina and talked across the water to Lepidus’s soldiers, many of whom had served Caesar beside him. In the night they pulled down their own palisade and brought him over. Laterensis, the legate who had sworn to hold them, fell on his sword. Lepidus wrote to the Senate that his soldiers had made him do it, and begged the fathers not to count it a crime.
+The news from the coast came at the end of May. Antony had come down to the river by Forum Julii, where Lepidus lay in camp, and had not attacked. He had stood on the far bank in a dark cloak with the beard he had let grow since Mutina and talked across the water to Lepidus’s soldiers, many of whom had served Caesar beside him. In the night they pulled down their own palisade and brought him over. Laterensis, the legate who had sworn to hold them, fell on his sword. Lepidus wrote to the Senate that his soldiers had made him do it, and begged the fathers not to count it a crime.
 
 Decimus read the copy twice and gave it to his aide. “He means it as an apology,” he said.
 
@@ -98,13 +98,13 @@ Decimus brought his army over the passes to meet him at Cularo, a town of the Al
 
 They camped side by side on the plain below the town, Plancus’s veterans on the higher ground by the river, Decimus’s army on the lower. Decimus had recruits from the levy, boys who had learned to dig at Mutina and little else, and a few cohorts of veterans who had stayed with him through the siege because they had nowhere else to go. Plancus had more, and the best of them were old ones from Caesar’s Gaul, well fed, who looked at Decimus with interest and without warmth.
 
-They wrote to Rome together; that was the work of June. Decimus had read Plancus’s letters to Cicero over the winter and thought them the best prose in the army and the least committed. Now he watched them being made. Plancus dictated walking up and down the tent with a cup in his hand, pausing for the right word, sending the secretary back two lines to change *our* to *the Republic’s*. He wrote that he and Decimus were of one mind. He wrote that Antony and Lepidus together were too strong to be attacked by the two of them alone, and that they would hold the line of the Isara and wait. He wrote, every week, that the young Caesar must be sent north with his legions, and the Senate must make him come.
+They wrote to Rome together through June. Plancus dictated walking up and down the tent with a cup in his hand, sending the secretary back two lines to change *our* to *the Republic’s*, and wrote every week that the young Caesar must be sent north with his legions.
 
 “He won’t come,” Decimus said, the first time.
 
 “Then the Senate will look foolish, and we will look patient.” Plancus sealed the letter, and poured, and changed the subject to his brother Plotius in Rome, who wore too much of the same scent.
 
-Decimus wrote his own letters too, shorter. He asked for pay. He asked for grain. He wrote to Cicero that the recruits were good boys and would be soldiers by the autumn if anybody fed them till then. He wrote, in one letter he did not send, that he had spent his life being trusted by men he was not sure of, and that he had never before been on the other side of it.
+Decimus wrote shorter letters, for pay and for grain.
 
 The valley went brown. The foragers went further every week and came back with less, and with stories about Antony’s cavalry seen across the river. Across the river, a day’s march south, Antony and Lepidus sat together in one camp with more legions than the two of them could count, and did not attack, and did not need to.
 
@@ -130,7 +130,7 @@ The fever had come in the spring and stayed, the way a guest stays who has been 
 
 Servilia came at the tenth hour, as she had every second day since April. She sat on the chair by the window and did not take off her mantle, which meant she would not stay, and told Porcia the news in the order she had decided it should be heard.
 
-Mutina was relieved; Porcia knew that. Both consuls dead; she knew that too. Decimus had not pursued Antony, or could not, and Antony had gone over the Alps toward Lepidus, and Lepidus was writing to the Senate that he was loyal in letters that were each a little shorter than the last. In Macedonia Brutus held Gaius Antonius under guard in a good house and would not kill him, though Cicero wrote to him every month that he should.
+Mutina was relieved and both consuls were dead; Porcia knew that. Antony had gone over the Alps toward Lepidus, and Lepidus was writing to the Senate that he was loyal in letters that were each a little shorter than the last. In Macedonia Brutus held Gaius Antonius under guard in a good house and would not kill him, though Cicero wrote to him every month that he should.
 
 “And Marcus?” Porcia said. “Not the legions. Him.”
 
@@ -262,9 +262,7 @@ That summer Smyrna sent its treasurer to Cassius in Syria, because there was not
 
 Amyntas went by sea in the hot months, with a letter from the council and the books, down the coast past Rhodes and Cyprus to where the Syrian shore ran flat and white under the sun and a town sat on its headland with the sea on three sides and an army on the fourth: Laodicea. Dolabella had gone in there in the spring, when Cassius came against him with more legions than he had, and the town had opened its gates to him, because he had been consul of Rome last year and had good teeth. Now it had walls round it on the land side, Cassius’s walls, a double ditch and a rampart across the neck of the headland, and on the sea side Cassius’s ships rode at anchor in a line, and nothing went in.
 
-Amyntas was given a tent in the lines and told to wait. He waited nine days.
-
-He spent them as he spent everything, counting. The siege works: so many feet of ditch, so many towers. The ships. The bread ration in the camp, which was better than Smyrna’s had been since January. The men who came out of Laodicea by night, swimming or on rafts or let down from the wall on ropes, to sell what they knew for a loaf: that the town was eating its horses; that Dolabella paid his soldiers in promises now and in silver plate cut up with chisels; that his guards were Gauls, and loved him, and that the rest did not.
+Amyntas was given a tent in the lines and told to wait. The men who came out of Laodicea by night, let down from the wall on ropes to sell what they knew for a loaf, said that the town was eating its horses, and that Dolabella’s guards were Gauls and loved him, and that the rest did not.
 
 On the tenth day Amyntas was brought to Cassius.
 
@@ -290,7 +288,7 @@ Amyntas did not see the gate open. Nobody in the lines did; it happened in the d
 
 He was taken in at noon with the officers, because Cassius had told him to watch.
 
-The town smelled of horse. The streets were full of soldiers sitting down, Dolabella’s men, with their shields at their feet, waiting to be told whose they were now. Nobody was fighting. Amyntas had begun to understand that this was how cities fell, in these wars between Romans: not with a storm but with a gate and a price and men sitting down in the street.
+The town smelled of horse. The streets were full of soldiers sitting down, Dolabella’s men, with their shields at their feet, waiting to be told whose they were now. Nobody was fighting.
 
 Dolabella was in a house near the harbour.
 
@@ -324,3 +322,6 @@ He went home to Smyrna on the next ship with Cassius’s receipt for nothing, an
 
 ## Voice pass 2026-11-11
 - **Decisions:** SC-82 light edit.
+
+## Continuity: second review edit 2026-12-29
+- SC-82: Lepidus’s defection without the courier chain; the June letter-writing cut to Plancus’s tent and “we will look patient”; Decimus’s unsent-letter line cut. SC-87a: the nine days of counting cut to one sentence of deserters; the narrator’s “how cities fell” cut. Log: archive/pass_logs/second_review_edit_2026-12-29.md.

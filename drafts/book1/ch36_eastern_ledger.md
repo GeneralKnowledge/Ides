@@ -46,7 +46,7 @@ The silver began to come in before the hall had emptied. He had it weighed in fr
 
 A courier from the west came in while the scales were working. He had salt on him, and a packet whose seal had been through too many hands. Cassius read it at the table. There were lists in Italy, with prices. The boy had been made consul. A court had sat, and had condemned every man of the Ides in his absence, Cassius among them, by name.
 
-There was one more line. Decimus Brutus had been killed in Gaul, at a ford, by a chieftain whose people he had once paid for remounts. His head had gone to Antony.
+There was one more line, about Decimus Brutus, and a ford in Gaul.
 
 He read that line a second time. There was nothing wrong with his eyes at that distance.
 
@@ -122,7 +122,7 @@ Overhear risk: Officers
 
 The mint travelled with the army, and that winter in the camps of Macedonia it struck silver for the legions. The dies showed two daggers either side of a felt cap, and under them *EID MAR*.
 
-“The cap they set on a slave’s head the day he’s freed,” the mint-master said, tilting the die to the lamp as though Brutus had not drawn it himself. “Between the knives. The men like it. They say it means the Ides bought them out.”
+“The men like it,” the mint-master said, tilting the die to the lamp as though Brutus had not drawn it himself. “They say it means the Ides bought them out.”
 
 “It means the Ides bought Rome out,” Brutus said. The mint-master nodded the way men nod at a correction they will not pass on.
 
@@ -132,7 +132,7 @@ Brutus held a fresh coin. The metal still held the heat of striking. His own hea
 
 “We are paying an army,” Brutus answered. “Call it what you must. The men still need grain and miles.”
 
-News from Italy had reached the mint tent as gossip: lists, fasces, a boy paid in fear. Brutus didn’t ask which version was true. One honest doubt crossed him, and it came with a number. Four in the hundred a month: his rate on the loan to Salamis in Cyprus, years ago, made in his agents’ names. Scaptius had collected it with cavalry, and kept the town council shut in their own meeting-house until five of them starved. Cicero, governing Cilicia then, had refused to enforce the bond, and Brutus had been offended by the refusal. *If Cato could see the ledgers.* He shut it down and felt the shutting as shame, and kept the coin. He walked out into the camp.
+One honest doubt crossed him, and it came with a number. Four in the hundred a month, from Salamis in Cyprus, years ago, collected by his agent with cavalry while the town council starved in their own meeting-house. He shut it down and felt the shutting as shame, and kept the coin. He walked out into the camp.
 
 A mint worker burned his finger and cursed without poetry. Brutus stopped, and asked to see the finger, and told him to put it in cold water, and walked on.
 
@@ -166,7 +166,7 @@ Brutus took that letter out now and read it again by the lamp, in the cold, with
 
 Cicero was dead.
 
-The news had come up from the coast the week before, from Italy, wrong at first as everything came wrong, and then right. Cicero dead in December on the road to the sea, and what had been done afterwards in the Forum, on Antony’s orders, told by every rider a little differently. Brutus had not asked for the details, as he had not asked which story about Decimus was true. Decimus dead in the autumn at some ford in Gaul. Cicero dead on the coast road. Both on lists their friends had signed. Both while their friends’ brothers were alive and well and being fed on Brutus’s grain.
+The news had come up from the coast the week before, from Italy, wrong at first as everything came wrong, and then right. Cicero dead in December on the road to the sea, and what had been done afterwards in the Forum, on Antony’s orders, told by every rider a little differently. Brutus had not asked for the details, as he had not asked which story about Decimus was true. Both of them on lists their friends had signed. Both dead while their friends’ brothers were alive and well and being fed on Brutus’s grain.
 
 In a garden in Rome, with Trebonius against the wall, Trebonius who was dead now too, he had said that Antony was not Caesar, and that a man like that would go where the honour was. Antony had gone where the honour was. It had turned out to be a list, and Brutus had argued for the life of the man who wrote it.
 
@@ -212,7 +212,7 @@ Then they let go, and smiled for the legions, and went up into the city to the g
 
 Cassius had known the room would be like this. He had not known it would happen so quickly.
 
-He did not afterwards remember who began. Brutus, probably. Brutus had been composing the speech on the road for weeks; Cassius could hear the periods in it, the balanced clauses, *you* and *I* weighed against each other like ingots. Rhodes: a free city, an old ally, a city of philosophers, and Cassius had taken its harbour by storm and its treasury by force and some of its leading men by name, and left it thousands of talents poorer. The Lycians, fined until they sold their temple plate. Laodicea stripped after Dolabella was dead, the dead man’s town made to pay for the dead man. *We are not pirates*, Brutus said. Cassius had been told that one of Brutus’s own officers said the same words in the mint tent in the winter, too loud, and had thought then what he thought now: that men who were not pirates did not need to say so.
+He did not afterwards remember who began. Brutus, probably. Brutus had been composing the speech on the road for weeks; Cassius could hear the periods in it, the balanced clauses, *you* and *I* weighed against each other like ingots. Rhodes: a free city, an old ally, a city of philosophers, and Cassius had taken its harbour by storm and its treasury by force and some of its leading men by name, and left it thousands of talents poorer. The Lycians, fined until they sold their temple plate. Laodicea stripped after Dolabella was dead, the dead man’s town made to pay for the dead man. *We are not pirates*, Brutus said.
 
 “And Xanthus?” he said.
 
@@ -224,7 +224,7 @@ Brutus’s face had gone white. Cassius had seen it go white like that once befo
 
 “I did not want them to die,” Brutus said.
 
-“No. You wanted them to be grateful. They preferred the fire.” Cassius sat down. His hands were shaking. He put them flat on the table. “Neither of us is clean, Brutus. We stopped being clean the morning we went into the Curia with knives. The difference between us is that I know it.”
+“No. You wanted them to be grateful. They preferred the fire.” Cassius sat down. His hands were shaking. He put them flat on the table.
 
 Brutus said something. Cassius said something worse. After a while neither of them was making periods any more. Brutus was crying, which he did easily and without shame, as he had in Athens over a line of Plato; Cassius was not, which cost him more. They said everything. The money Brutus had asked for at Smyrna, which Cassius had given, a third, against the advice of his officers. The letters each had written to Rome about the other. Antony, and the night in the small room. Porcia, once, from Cassius, and he was sorry the moment it was out, and did not say so.
 
@@ -264,7 +264,7 @@ Cassius waited.
 
 “We killed Caesar,” Brutus said, “not because he stole himself, but because he let his friends steal, and protected them. That was the charge. That was the whole charge, under the rest. If we let our own friends rob the cities in the name of the Republic, we had better have let Caesar live.”
 
-He said it quietly. He was not making a period. He meant it, Cassius saw, entirely, the way he had meant *Go*, and it was unanswerable, and it was also exactly the kind of sentence that loses wars.
+He said it quietly. He was not making a period. He meant it, Cassius saw, entirely, the way he had meant *Go*.
 
 Cassius did not answer it. He went back to his own quarters and sat for a long time with the accounts for the march into Thrace, the grain and the pay and the ships, and found that every column came out the same whichever way he added it, and that none of them had a line for what Brutus had said.
 
@@ -273,7 +273,7 @@ Cassius did not answer it. He went back to his own quarters and sat for a long t
 ## Continuity
 - **Full revision 2026-12-27 (independent review M7, B6):** new SC-87b, Amyntas at Smyrna, early 42: Cassius gets down off his horse forty paces off and walks; the embrace in the gateway; Cassius choosing Brutus’s food at the council’s dinner; Cassius’s son with his cavalry (pays Ch 8, 16); the two of them at Trebonius’s chair, Trebonius’s letter (“Bring Brutus. Do not let him bring a book”, Ch 25) and the laughing; the third of the treasure given over Cassius’s officers’ objection and counted by Amyntas (Plut. *Brut.* 28, 30). The Sardis quarrel now has history.
 - **SC-87 (Cassius):** liberty as a tax. An elder refuses to hand over all at once; the sack weighs short; Cassius imposes half now and sureties. His hungry legions: Syria’s garrison came over, and Dolabella’s men after Laodicea (Dolabella dead by his own soldier’s sword). West tablets, incomplete: Mutina, lists, fasces; the court in the boy’s consulship that condemned the men of March to empty benches; the three looking east (why the silver now); Trebonius killed at Smyrna before dawn (Dolabella), above Decimus in Cassius’s ledger.
-- **SC-88 (Brutus):** *EID MAR*: two daggers and the freedman’s cap, glossed by the mint-master; Brutus corrects it to Rome. His own head on the obverse against his winter jab at Caesar’s living-face coins.
+- **SC-88 (Brutus):** *EID MAR*: two daggers and the freedman’s cap (mint-master’s gloss cut 2026-12-29; Salamis two sentences); Brutus corrects it to Rome. His own head on the obverse against his winter jab at Caesar’s living-face coins.
 - **SC-88b (Brutus, early 42, T8):** Cicero’s letters in a cedar box. April 43: kill Gaius “out of arithmetic”; Brutus refuses, the Senate has not condemned him. Summer 43: Gaius works on the legions with wine and lictors; a three-day standing mutiny, ended without a death; Gaius moved to an anchored ship under guard, lictors ashore. August: “Do you think he would spare you?” News of Cicero’s death (details not asked) and Decimus’s. Brutus dictates the order to Hortensius: quick, without insult, burial fitting his rank (Plut. *Brut.* 26, 28). No warmth comes; the seal of Lucius Brutus who watched his sons die “seemed like a letter”. **T13:** at the bottom of the box, the two June letters (Cicero’s consolation, *Ad Brut.* 1.9; Servilia’s, still sealed), callback to Ch 31 SC-82a (trimmed 2026-10-24). Manner of death left open in three versions (illness; a shut room and brazier; coals by her own hand) (Plut. *Brut.* 53); Brutus asks no one. His hand flat on the letters; the clasp.
 - **SC-88c (Cassius, early 42, S1):** both hailed *Imperator* below Sardis; “Rhodes” / “Xanthus” in the embrace. Closed room: Rhodes, the Lycians, Laodicea stripped; Cassius throws back Xanthus (the burning; 150 saved for the reward) (Plut. *Brut.* 31); the third at Smyrna (Plut. *Brut.* 30); Porcia, once, and Cassius is sorry. Favonius forces in with Nestor’s line (*Iliad* 1.259); Cassius laughs into his arms; Brutus: dog and counterfeit Cynic; Favonius dines at the top couch (Plut. *Brut.* 34). Next day Lucius Pella condemned on the tribunal; Cassius had kept two friends; “Remember the Ides… we had better have let Caesar live” (Plut. *Brut.* 35).
 - **Plants → pays:** Gaius dead pays at Ch 38 SC-93 (Hortensius on the grave); GO night and the Decimus rumour as callbacks; Philippi as a place, not a prophecy.
@@ -288,3 +288,6 @@ Cassius did not answer it. He went back to his own quarters and sat for a long t
 ## Continuity audit 2026-11-11
 - **Full revision 2026-12-27, voice and motif pass (review C3, M8, O9):** Cassius “heard his own voice” cut; 36.3 Cato/Utica link cut (M8).
 - **Decisions:** SC-87 place line names Tarsus, Cilicia, to match the prose. SC-88c dated summer 42 (after Rhodes and Xanthus, before the march to Abydos).
+
+## Continuity: second review edit 2026-12-29
+- SC-87: Decimus’s death reported in one line. SC-88: Salamis in two sentences; the mint-master’s gloss cut. SC-88b: the Decimus recap cut; Porcia’s three versions kept (first telling). SC-88c: “Neither of us is clean…”, “the kind of sentence that loses wars” and Cassius’s impossible knowledge of the mint tent cut. Log: archive/pass_logs/second_review_edit_2026-12-29.md.

@@ -158,15 +158,7 @@ They had it sealed when the man from Hirtius came. Cicero had taught Hirtius to 
 
 “The title and the expedition. He will know which is which.”
 
-The man moved his lips. “Delighted by both. He will know which is which.”
-
-“No. You don’t say that part. He will simply know.”
-
-“I’m to say he will know?”
-
-“You are to say *delighted by both* and then stop talking.”
-
-“Delighted by both.” The man looked unhappy. “And if he asks me which is which?”
+The man moved his lips over it, and looked unhappy. “And if he asks me which is which?”
 
 “Then he is not the man I taught,” said Cicero, and had him given something hot in the kitchen before the hill.
 
@@ -218,11 +210,7 @@ The young man across the board had not come about the list. He had come about a 
 
 “You are not listening. My master’s father stood three times. He bought half the Velabrum doing it, and lost twice, and he never once complained, because he could stand again. That is the whole, that is what it is *for*. You lay it out, and the tribes take it, and you have your chance. Now there is a list.” He hit the leaf with the backs of his fingers. “It is not fair.”
 
-Sosia was on his stool behind the strongbox with his dinner in his lap. “The men on the list think it very fair.”
-
-“Sosia,” said Hordeonius.
-
-“I only say what they would say,” said Sosia, with his mouth full.
+Sosia was on his stool behind the strongbox with his dinner in his lap, and said nothing, and went on eating.
 
 Hordeonius turned the tablet round so that the young man could read his own master’s seal. He did it gently. He felt for the boy, and he felt for the father more.
 
@@ -256,7 +244,7 @@ Hordeonius watched all three as far as the corner.
 
 “Why?”
 
-“Because they are going to want money. Men with a grievance always do, and three of them together are a better risk than one.” He wiped his fingers on the cloth, and under *leather* he wrote *the list: enquiries*, and felt, for the first time that day, that some good might come of it.
+“Because they are going to want money. Men with a grievance always do, and three of them together are a better risk than one.” Under *leather* he wrote *the list: enquiries*, and felt, for the first time that day, that some good might come of it.
 
 ---
 

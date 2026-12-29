@@ -50,7 +50,7 @@ Antony’s stylus paused on a lesser enemy first, a man who had borrowed money a
 
 “No,” Octavian said.
 
-He had not meant to say it first. It came out before the count, and it came out young, and he heard Antony hear that. Lepidus looked at his hands.
+He had not meant to say it first. It came out before the count, and it came out young, and he heard Antony hear that. Lepidus straightened the edge of a tablet that was already straight.
 
 “No,” Antony agreed, pleasantly. “Go on. Tell me why not.”
 
