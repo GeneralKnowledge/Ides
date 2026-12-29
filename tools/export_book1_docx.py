@@ -54,7 +54,8 @@ ACTS = [
     (7, "Act 2: Conspiracy"),
     (14, "Act 3: The Ides"),
     (21, "Act 4: Aftermath & Name-War"),
-    (30, "Act 5: Mutina to Philippi"),
+    (30, "Act 5: Mutina"),
+    (33, "Act 6: Lists"),
 ]
 
 # Chapter / scene title separators after author-voice em-dash purge (colon),

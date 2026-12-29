@@ -396,7 +396,7 @@ Edit `tools/print/meta.json` and rebuild. Nothing below was invented; the pages 
 == Decisions taken (all reversible)
 - *Title page:* “The Ides of March”, “Book 1” and “Reuben Dennison”, as on the existing DOCX reading copy.
 - *Copyright page:* {"the copyright, rights and edition lines from `meta.json`, then “Set in EB Garamond”" if m.get("copyright_line") else "carries only “Set in EB Garamond”"}{", and a line giving the manuscript revision the interior was set from (`show_revision_line`)" if m.get("show_revision_line") else ". The manuscript revision is not printed on the page (`show_revision_line` is false); it is recorded in this report, the specification, `spec.json` and `README.txt`"}.
-- *Contents:* included; the book has five acts and 37 titled chapters, which a reader of a book this long will use.
+- *Contents:* included; the book has six acts and 37 titled chapters, which a reader of a book this long will use.
 - *Scene titles:* the manuscript titles every scene as a working label; since 2026-11-03 (Gate 3 reader 1) the reader sees only an unnamed break, in the print interior and the DOCX alike.
 - *Act pages:* one recto per act, as in the DOCX reading copy.
 - *Recto starts:* every chapter, act page, the cast list and the historical note start on a right-hand page; this adds blank versos, typical for a hardcover.

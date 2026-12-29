@@ -32,7 +32,7 @@ Then comes the morning in Pompey’s hall, and after it a city that has to decid
 
 There is no single hero. The book is told through more than a dozen viewpoints, some of them famous names and some of them people history never recorded, and most chapters move between two or three of them. Each sees only part of what is happening. News arrives late and in pieces, rumour usually gets there first, and people act on what they have.
 
-The novel is divided into five acts.
+The novel is divided into six acts.
 
 **Foundations.** It opens at Utica in Africa in 46 BC, where Cato, the Republic’s most unbending defender, refuses Caesar’s pardon in the most violent way open to him. The story of his death goes round Rome’s dinner tables like a joke nobody can finish, and it hangs over the pardoned men learning to live as Caesar’s guests. Cicero wins a pardon for an exile with the best speech he has made in years, and finds out what the gift will cost the man he saved. Caesar’s veterans finish the last war in Spain and ask when the land is coming. A great-nephew nobody has noticed is sent to the Illyrian coast to study.
 
@@ -42,7 +42,9 @@ The novel is divided into five acts.
 
 **Aftermath and the war over a name.** The killers find that Rome will neither thank them nor let them stay. The heir takes the name and sells his own land to pay the dead man’s legacies. Antony holds the money. Cicero finds his voice again. The soldiers learn what their loyalty is worth, and who is bidding for it. The quarrel spreads out of Italy, to the schools of Athens and to a city in Asia whose hospitality is about to be tested.
 
-**Mutina to Philippi.** Two consuls march north to break a siege. Allies make and unmake themselves. Three men meet on an island in a river with a draft of names, and the city learns what a list can do: in back rooms and country villas, in kitchens and in tombs along the Appian Way, people decide whom to hide and whom to sell. The armies of the East and the West meet at last at Philippi in Macedonia, and the book follows its survivors into the season after.
+**Mutina.** Two consuls march north to break a siege. Allies make and unmake themselves, and the men who killed Caesar find their friends going over the bridge one legion at a time. The year ends with a boy of nineteen as consul, choosing whom to make peace with.
+
+**Lists.** Three men meet on an island in a river with a draft of names, and the city learns what a list can do: in back rooms and country villas, in kitchens and in tombs along the Appian Way, people decide whom to hide and whom to sell. The armies of the East and the West meet at last at Philippi in Macedonia, and the book follows its survivors into the season after.
 
 ---
 
@@ -138,7 +140,7 @@ The Roman texture is kept: dates by the Kalends, Nones and Ides, offices and tit
 | **Genre** | Historical fiction: a political ensemble novel |
 | **Period** | 46–41 BC, the last years of the Roman Republic |
 | **Settings** | Rome; Utica in Africa; Spain; Campania; Apollonia, Athens and Macedonia; Smyrna, Laodicea, Tarsus and Sardis; Mutina and the Alpine valleys of Gaul |
-| **Length** | About 92,000 words: a prologue and 38 chapters in five acts |
+| **Length** | About 106,500 words: a prologue and 38 chapters in six acts |
 | **Also in the book** | Cast list (invented characters marked), offices and terms, historical note, timeline |
 | **Language** | British English |
 | **Status** | Unpublished manuscript |
